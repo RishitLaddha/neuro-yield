@@ -1,0 +1,946 @@
+cell,crash_multiplier,encapsulation_weight,seed,endpoint,model,metric,value
+grid_x0_enc0,0.0,0.0,1,-,-,Achieved crash share (%),0.0
+grid_x0_enc0,0.0,0.0,1,event_any,Cox,Penalizer used,0.0
+grid_x0_enc0,0.0,0.0,1,event_any,-,Events on test arrays (n),2130.0
+grid_x0_enc0,0.0,0.0,1,event_any,Cox,Uno C,0.48602515242174377
+grid_x0_enc0,0.0,0.0,1,event_any,Cox,Harrell C,0.4862615155531556
+grid_x0_enc0,0.0,0.0,1,event_any,Band percentile,Uno C,0.4972100567938527
+grid_x0_enc0,0.0,0.0,1,event_any,Band percentile,Harrell C,0.4971936624989167
+grid_x0_enc0,0.0,0.0,1,event_any,Band fixed,Uno C,0.5002537897549029
+grid_x0_enc0,0.0,0.0,1,event_any,Band fixed,Harrell C,0.5002093268632303
+grid_x0_enc0,0.0,0.0,1,event_any,Continuous,Uno C,0.5042136139393569
+grid_x0_enc0,0.0,0.0,1,event_any,Continuous,Harrell C,0.5045113151048058
+grid_x0_enc0,0.0,0.0,1,event_slow,Cox,Penalizer used,0.0
+grid_x0_enc0,0.0,0.0,1,event_slow,-,Events on test arrays (n),2069.0
+grid_x0_enc0,0.0,0.0,1,event_slow,Cox,Uno C,0.48862450124927415
+grid_x0_enc0,0.0,0.0,1,event_slow,Cox,Harrell C,0.48887327602124325
+grid_x0_enc0,0.0,0.0,1,event_slow,Band percentile,Uno C,0.4965961724767388
+grid_x0_enc0,0.0,0.0,1,event_slow,Band percentile,Harrell C,0.4964697671944094
+grid_x0_enc0,0.0,0.0,1,event_slow,Band fixed,Uno C,0.5002848962611849
+grid_x0_enc0,0.0,0.0,1,event_slow,Band fixed,Harrell C,0.5002375937684838
+grid_x0_enc0,0.0,0.0,1,event_slow,Continuous,Uno C,0.5039660384734264
+grid_x0_enc0,0.0,0.0,1,event_slow,Continuous,Harrell C,0.5042346895664664
+grid_x0_enc0,0.0,0.0,2,-,-,Achieved crash share (%),0.0
+grid_x0_enc0,0.0,0.0,2,event_any,Cox,Penalizer used,0.0
+grid_x0_enc0,0.0,0.0,2,event_any,-,Events on test arrays (n),2166.0
+grid_x0_enc0,0.0,0.0,2,event_any,Cox,Uno C,0.4712139553203546
+grid_x0_enc0,0.0,0.0,2,event_any,Cox,Harrell C,0.4712148057381619
+grid_x0_enc0,0.0,0.0,2,event_any,Band percentile,Uno C,0.5003429549590824
+grid_x0_enc0,0.0,0.0,2,event_any,Band percentile,Harrell C,0.5006865261380007
+grid_x0_enc0,0.0,0.0,2,event_any,Band fixed,Uno C,0.50051522032502
+grid_x0_enc0,0.0,0.0,2,event_any,Band fixed,Harrell C,0.5005987095207344
+grid_x0_enc0,0.0,0.0,2,event_any,Continuous,Uno C,0.49577617900215487
+grid_x0_enc0,0.0,0.0,2,event_any,Continuous,Harrell C,0.49598312110524195
+grid_x0_enc0,0.0,0.0,2,event_slow,Cox,Penalizer used,0.0
+grid_x0_enc0,0.0,0.0,2,event_slow,-,Events on test arrays (n),2109.0
+grid_x0_enc0,0.0,0.0,2,event_slow,Cox,Uno C,0.4707732320639496
+grid_x0_enc0,0.0,0.0,2,event_slow,Cox,Harrell C,0.4706781639672307
+grid_x0_enc0,0.0,0.0,2,event_slow,Band percentile,Uno C,0.500452623796636
+grid_x0_enc0,0.0,0.0,2,event_slow,Band percentile,Harrell C,0.5008582935751912
+grid_x0_enc0,0.0,0.0,2,event_slow,Band fixed,Uno C,0.5005475637852386
+grid_x0_enc0,0.0,0.0,2,event_slow,Band fixed,Harrell C,0.5006487677961835
+grid_x0_enc0,0.0,0.0,2,event_slow,Continuous,Uno C,0.4960973965083346
+grid_x0_enc0,0.0,0.0,2,event_slow,Continuous,Harrell C,0.4962692581433809
+grid_x0_enc0,0.0,0.0,3,-,-,Achieved crash share (%),0.0
+grid_x0_enc0,0.0,0.0,3,event_any,Cox,Penalizer used,0.0
+grid_x0_enc0,0.0,0.0,3,event_any,-,Events on test arrays (n),2302.0
+grid_x0_enc0,0.0,0.0,3,event_any,Cox,Uno C,0.4983974029356933
+grid_x0_enc0,0.0,0.0,3,event_any,Cox,Harrell C,0.4978766196494803
+grid_x0_enc0,0.0,0.0,3,event_any,Band percentile,Uno C,0.4982359446163275
+grid_x0_enc0,0.0,0.0,3,event_any,Band percentile,Harrell C,0.4981870068439627
+grid_x0_enc0,0.0,0.0,3,event_any,Band fixed,Uno C,0.4997410125223131
+grid_x0_enc0,0.0,0.0,3,event_any,Band fixed,Harrell C,0.49970015882419383
+grid_x0_enc0,0.0,0.0,3,event_any,Continuous,Uno C,0.4980032288788439
+grid_x0_enc0,0.0,0.0,3,event_any,Continuous,Harrell C,0.4984083003506119
+grid_x0_enc0,0.0,0.0,3,event_slow,Cox,Penalizer used,0.0
+grid_x0_enc0,0.0,0.0,3,event_slow,-,Events on test arrays (n),2242.0
+grid_x0_enc0,0.0,0.0,3,event_slow,Cox,Uno C,0.49875840176442826
+grid_x0_enc0,0.0,0.0,3,event_slow,Cox,Harrell C,0.4981075306062958
+grid_x0_enc0,0.0,0.0,3,event_slow,Band percentile,Uno C,0.49817985333836556
+grid_x0_enc0,0.0,0.0,3,event_slow,Band percentile,Harrell C,0.49812208212377557
+grid_x0_enc0,0.0,0.0,3,event_slow,Band fixed,Uno C,0.49976111748904806
+grid_x0_enc0,0.0,0.0,3,event_slow,Band fixed,Harrell C,0.4997191260156662
+grid_x0_enc0,0.0,0.0,3,event_slow,Continuous,Uno C,0.497604402652432
+grid_x0_enc0,0.0,0.0,3,event_slow,Continuous,Harrell C,0.49788688208614357
+grid_x0_enc0,0.0,0.0,4,-,-,Achieved crash share (%),0.0
+grid_x0_enc0,0.0,0.0,4,event_any,Cox,Penalizer used,0.0
+grid_x0_enc0,0.0,0.0,4,event_any,-,Events on test arrays (n),2472.0
+grid_x0_enc0,0.0,0.0,4,event_any,Cox,Uno C,0.49830062952205
+grid_x0_enc0,0.0,0.0,4,event_any,Cox,Harrell C,0.4991012769853211
+grid_x0_enc0,0.0,0.0,4,event_any,Band percentile,Uno C,0.49848293493480056
+grid_x0_enc0,0.0,0.0,4,event_any,Band percentile,Harrell C,0.49848228024528973
+grid_x0_enc0,0.0,0.0,4,event_any,Band fixed,Uno C,0.4997178414124807
+grid_x0_enc0,0.0,0.0,4,event_any,Band fixed,Harrell C,0.49967093999856244
+grid_x0_enc0,0.0,0.0,4,event_any,Continuous,Uno C,0.5039009951019806
+grid_x0_enc0,0.0,0.0,4,event_any,Continuous,Harrell C,0.5035346907589134
+grid_x0_enc0,0.0,0.0,4,event_slow,Cox,Penalizer used,0.0
+grid_x0_enc0,0.0,0.0,4,event_slow,-,Events on test arrays (n),2389.0
+grid_x0_enc0,0.0,0.0,4,event_slow,Cox,Uno C,0.49771695192321647
+grid_x0_enc0,0.0,0.0,4,event_slow,Cox,Harrell C,0.49846782017771374
+grid_x0_enc0,0.0,0.0,4,event_slow,Band percentile,Uno C,0.4972836447140675
+grid_x0_enc0,0.0,0.0,4,event_slow,Band percentile,Harrell C,0.49716925850042165
+grid_x0_enc0,0.0,0.0,4,event_slow,Band fixed,Uno C,0.499565144986066
+grid_x0_enc0,0.0,0.0,4,event_slow,Band fixed,Harrell C,0.4995304516995799
+grid_x0_enc0,0.0,0.0,4,event_slow,Continuous,Uno C,0.5029723709107533
+grid_x0_enc0,0.0,0.0,4,event_slow,Continuous,Harrell C,0.5024029144783138
+grid_x0_enc0,0.0,0.0,5,-,-,Achieved crash share (%),0.0
+grid_x0_enc0,0.0,0.0,5,event_any,Cox,Penalizer used,0.0
+grid_x0_enc0,0.0,0.0,5,event_any,-,Events on test arrays (n),2090.0
+grid_x0_enc0,0.0,0.0,5,event_any,Cox,Uno C,0.5012022014129643
+grid_x0_enc0,0.0,0.0,5,event_any,Cox,Harrell C,0.5005644524942617
+grid_x0_enc0,0.0,0.0,5,event_any,Band percentile,Uno C,0.49773089088543576
+grid_x0_enc0,0.0,0.0,5,event_any,Band percentile,Harrell C,0.49801695694139964
+grid_x0_enc0,0.0,0.0,5,event_any,Band fixed,Uno C,0.5002929483815568
+grid_x0_enc0,0.0,0.0,5,event_any,Band fixed,Harrell C,0.5002609866325235
+grid_x0_enc0,0.0,0.0,5,event_any,Continuous,Uno C,0.49293043868603215
+grid_x0_enc0,0.0,0.0,5,event_any,Continuous,Harrell C,0.492068067422745
+grid_x0_enc0,0.0,0.0,5,event_slow,Cox,Penalizer used,0.0
+grid_x0_enc0,0.0,0.0,5,event_slow,-,Events on test arrays (n),2024.0
+grid_x0_enc0,0.0,0.0,5,event_slow,Cox,Uno C,0.49580891211510114
+grid_x0_enc0,0.0,0.0,5,event_slow,Cox,Harrell C,0.4958387579113305
+grid_x0_enc0,0.0,0.0,5,event_slow,Band percentile,Uno C,0.4974378337647986
+grid_x0_enc0,0.0,0.0,5,event_slow,Band percentile,Harrell C,0.4977056163068251
+grid_x0_enc0,0.0,0.0,5,event_slow,Band fixed,Uno C,0.5003303793610068
+grid_x0_enc0,0.0,0.0,5,event_slow,Band fixed,Harrell C,0.5002970496218877
+grid_x0_enc0,0.0,0.0,5,event_slow,Continuous,Uno C,0.495576856054958
+grid_x0_enc0,0.0,0.0,5,event_slow,Continuous,Harrell C,0.4947330076246257
+grid_x0_enc0p3,0.0,0.3,1,-,-,Achieved crash share (%),0.0
+grid_x0_enc0p3,0.0,0.3,1,event_any,Cox,Penalizer used,0.0
+grid_x0_enc0p3,0.0,0.3,1,event_any,-,Events on test arrays (n),2119.0
+grid_x0_enc0p3,0.0,0.3,1,event_any,Cox,Uno C,0.5364408082793217
+grid_x0_enc0p3,0.0,0.3,1,event_any,Cox,Harrell C,0.537442107371332
+grid_x0_enc0p3,0.0,0.3,1,event_any,Band percentile,Uno C,0.498485477942003
+grid_x0_enc0p3,0.0,0.3,1,event_any,Band percentile,Harrell C,0.49857994566632324
+grid_x0_enc0p3,0.0,0.3,1,event_any,Band fixed,Uno C,0.5004001285951392
+grid_x0_enc0p3,0.0,0.3,1,event_any,Band fixed,Harrell C,0.5004071803336458
+grid_x0_enc0p3,0.0,0.3,1,event_any,Continuous,Uno C,0.5049377890453197
+grid_x0_enc0p3,0.0,0.3,1,event_any,Continuous,Harrell C,0.5053571847659957
+grid_x0_enc0p3,0.0,0.3,1,event_slow,Cox,Penalizer used,0.0
+grid_x0_enc0p3,0.0,0.3,1,event_slow,-,Events on test arrays (n),2066.0
+grid_x0_enc0p3,0.0,0.3,1,event_slow,Cox,Uno C,0.5374093162971966
+grid_x0_enc0p3,0.0,0.3,1,event_slow,Cox,Harrell C,0.5385534899524864
+grid_x0_enc0p3,0.0,0.3,1,event_slow,Band percentile,Uno C,0.49805246910514595
+grid_x0_enc0p3,0.0,0.3,1,event_slow,Band percentile,Harrell C,0.4980994432856556
+grid_x0_enc0p3,0.0,0.3,1,event_slow,Band fixed,Uno C,0.5004253611005679
+grid_x0_enc0p3,0.0,0.3,1,event_slow,Band fixed,Harrell C,0.5004348842664246
+grid_x0_enc0p3,0.0,0.3,1,event_slow,Continuous,Uno C,0.5047958263426743
+grid_x0_enc0p3,0.0,0.3,1,event_slow,Continuous,Harrell C,0.5052309204213029
+grid_x0_enc0p3,0.0,0.3,2,-,-,Achieved crash share (%),0.0
+grid_x0_enc0p3,0.0,0.3,2,event_any,Cox,Penalizer used,0.0
+grid_x0_enc0p3,0.0,0.3,2,event_any,-,Events on test arrays (n),2190.0
+grid_x0_enc0p3,0.0,0.3,2,event_any,Cox,Uno C,0.5274341887198565
+grid_x0_enc0p3,0.0,0.3,2,event_any,Cox,Harrell C,0.5275426097690453
+grid_x0_enc0p3,0.0,0.3,2,event_any,Band percentile,Uno C,0.49864111957508406
+grid_x0_enc0p3,0.0,0.3,2,event_any,Band percentile,Harrell C,0.4990414093037454
+grid_x0_enc0p3,0.0,0.3,2,event_any,Band fixed,Uno C,0.5005394411753769
+grid_x0_enc0p3,0.0,0.3,2,event_any,Band fixed,Harrell C,0.5006295516117013
+grid_x0_enc0p3,0.0,0.3,2,event_any,Continuous,Uno C,0.49999376034988763
+grid_x0_enc0p3,0.0,0.3,2,event_any,Continuous,Harrell C,0.5004683383083577
+grid_x0_enc0p3,0.0,0.3,2,event_slow,Cox,Penalizer used,0.0
+grid_x0_enc0p3,0.0,0.3,2,event_slow,-,Events on test arrays (n),2136.0
+grid_x0_enc0p3,0.0,0.3,2,event_slow,Cox,Uno C,0.5307324347559551
+grid_x0_enc0p3,0.0,0.3,2,event_slow,Cox,Harrell C,0.5310306040311892
+grid_x0_enc0p3,0.0,0.3,2,event_slow,Band percentile,Uno C,0.4989372266321842
+grid_x0_enc0p3,0.0,0.3,2,event_slow,Band percentile,Harrell C,0.49939938229241243
+grid_x0_enc0p3,0.0,0.3,2,event_slow,Band fixed,Uno C,0.5005698904032047
+grid_x0_enc0p3,0.0,0.3,2,event_slow,Band fixed,Harrell C,0.5006764041903802
+grid_x0_enc0p3,0.0,0.3,2,event_slow,Continuous,Uno C,0.5008791269451242
+grid_x0_enc0p3,0.0,0.3,2,event_slow,Continuous,Harrell C,0.5013643252295168
+grid_x0_enc0p3,0.0,0.3,3,-,-,Achieved crash share (%),0.0
+grid_x0_enc0p3,0.0,0.3,3,event_any,Cox,Penalizer used,0.0
+grid_x0_enc0p3,0.0,0.3,3,event_any,-,Events on test arrays (n),2325.0
+grid_x0_enc0p3,0.0,0.3,3,event_any,Cox,Uno C,0.5295146757412039
+grid_x0_enc0p3,0.0,0.3,3,event_any,Cox,Harrell C,0.5305458411016781
+grid_x0_enc0p3,0.0,0.3,3,event_any,Band percentile,Uno C,0.49938868188843055
+grid_x0_enc0p3,0.0,0.3,3,event_any,Band percentile,Harrell C,0.4993497589972948
+grid_x0_enc0p3,0.0,0.3,3,event_any,Band fixed,Uno C,0.5001657815051749
+grid_x0_enc0p3,0.0,0.3,3,event_any,Band fixed,Harrell C,0.5001574412589244
+grid_x0_enc0p3,0.0,0.3,3,event_any,Continuous,Uno C,0.5044284130553084
+grid_x0_enc0p3,0.0,0.3,3,event_any,Continuous,Harrell C,0.5044019314170963
+grid_x0_enc0p3,0.0,0.3,3,event_slow,Cox,Penalizer used,0.0
+grid_x0_enc0p3,0.0,0.3,3,event_slow,-,Events on test arrays (n),2265.0
+grid_x0_enc0p3,0.0,0.3,3,event_slow,Cox,Uno C,0.5322277700411124
+grid_x0_enc0p3,0.0,0.3,3,event_slow,Cox,Harrell C,0.5336307655329662
+grid_x0_enc0p3,0.0,0.3,3,event_slow,Band percentile,Uno C,0.4993590690155299
+grid_x0_enc0p3,0.0,0.3,3,event_slow,Band percentile,Harrell C,0.4993124556265897
+grid_x0_enc0p3,0.0,0.3,3,event_slow,Band fixed,Uno C,0.5001931957442284
+grid_x0_enc0p3,0.0,0.3,3,event_slow,Band fixed,Harrell C,0.5001869379318845
+grid_x0_enc0p3,0.0,0.3,3,event_slow,Continuous,Uno C,0.5041765163722668
+grid_x0_enc0p3,0.0,0.3,3,event_slow,Continuous,Harrell C,0.5040324170561059
+grid_x0_enc0p3,0.0,0.3,4,-,-,Achieved crash share (%),0.0
+grid_x0_enc0p3,0.0,0.3,4,event_any,Cox,Penalizer used,0.0
+grid_x0_enc0p3,0.0,0.3,4,event_any,-,Events on test arrays (n),2444.0
+grid_x0_enc0p3,0.0,0.3,4,event_any,Cox,Uno C,0.5313854719247828
+grid_x0_enc0p3,0.0,0.3,4,event_any,Cox,Harrell C,0.5318646636508864
+grid_x0_enc0p3,0.0,0.3,4,event_any,Band percentile,Uno C,0.4981285554541724
+grid_x0_enc0p3,0.0,0.3,4,event_any,Band percentile,Harrell C,0.4980935360446941
+grid_x0_enc0p3,0.0,0.3,4,event_any,Band fixed,Uno C,0.4997421888247337
+grid_x0_enc0p3,0.0,0.3,4,event_any,Band fixed,Harrell C,0.4996945764315052
+grid_x0_enc0p3,0.0,0.3,4,event_any,Continuous,Uno C,0.5056221479152189
+grid_x0_enc0p3,0.0,0.3,4,event_any,Continuous,Harrell C,0.5058745626121389
+grid_x0_enc0p3,0.0,0.3,4,event_slow,Cox,Penalizer used,0.0
+grid_x0_enc0p3,0.0,0.3,4,event_slow,-,Events on test arrays (n),2371.0
+grid_x0_enc0p3,0.0,0.3,4,event_slow,Cox,Uno C,0.5329408083249401
+grid_x0_enc0p3,0.0,0.3,4,event_slow,Cox,Harrell C,0.5336843643943919
+grid_x0_enc0p3,0.0,0.3,4,event_slow,Band percentile,Uno C,0.49705816901502736
+grid_x0_enc0p3,0.0,0.3,4,event_slow,Band percentile,Harrell C,0.49693869985043576
+grid_x0_enc0p3,0.0,0.3,4,event_slow,Band fixed,Uno C,0.49958835641487365
+grid_x0_enc0p3,0.0,0.3,4,event_slow,Band fixed,Harrell C,0.4995549616768142
+grid_x0_enc0p3,0.0,0.3,4,event_slow,Continuous,Uno C,0.5051083910317762
+grid_x0_enc0p3,0.0,0.3,4,event_slow,Continuous,Harrell C,0.5053150381960775
+grid_x0_enc0p3,0.0,0.3,5,-,-,Achieved crash share (%),0.0
+grid_x0_enc0p3,0.0,0.3,5,event_any,Cox,Penalizer used,0.0
+grid_x0_enc0p3,0.0,0.3,5,event_any,-,Events on test arrays (n),2095.0
+grid_x0_enc0p3,0.0,0.3,5,event_any,Cox,Uno C,0.5318507217868623
+grid_x0_enc0p3,0.0,0.3,5,event_any,Cox,Harrell C,0.534519836493544
+grid_x0_enc0p3,0.0,0.3,5,event_any,Band percentile,Uno C,0.49834074934365097
+grid_x0_enc0p3,0.0,0.3,5,event_any,Band percentile,Harrell C,0.4990490001128214
+grid_x0_enc0p3,0.0,0.3,5,event_any,Band fixed,Uno C,0.5001070316586874
+grid_x0_enc0p3,0.0,0.3,5,event_any,Band fixed,Harrell C,0.5001498725785244
+grid_x0_enc0p3,0.0,0.3,5,event_any,Continuous,Uno C,0.4933383841608499
+grid_x0_enc0p3,0.0,0.3,5,event_any,Continuous,Harrell C,0.4943706048645208
+grid_x0_enc0p3,0.0,0.3,5,event_slow,Cox,Penalizer used,0.0
+grid_x0_enc0p3,0.0,0.3,5,event_slow,-,Events on test arrays (n),2033.0
+grid_x0_enc0p3,0.0,0.3,5,event_slow,Cox,Uno C,0.5342328727460519
+grid_x0_enc0p3,0.0,0.3,5,event_slow,Cox,Harrell C,0.5376107661179933
+grid_x0_enc0p3,0.0,0.3,5,event_slow,Band percentile,Uno C,0.4982249661223205
+grid_x0_enc0p3,0.0,0.3,5,event_slow,Band percentile,Harrell C,0.498954219504989
+grid_x0_enc0p3,0.0,0.3,5,event_slow,Band fixed,Uno C,0.5001283428511688
+grid_x0_enc0p3,0.0,0.3,5,event_slow,Band fixed,Harrell C,0.5001781572332453
+grid_x0_enc0p3,0.0,0.3,5,event_slow,Continuous,Uno C,0.4960184466914583
+grid_x0_enc0p3,0.0,0.3,5,event_slow,Continuous,Harrell C,0.4972121349963642
+grid_x0_enc0p7,0.0,0.7,1,-,-,Achieved crash share (%),0.0
+grid_x0_enc0p7,0.0,0.7,1,event_any,Cox,Penalizer used,0.0
+grid_x0_enc0p7,0.0,0.7,1,event_any,-,Events on test arrays (n),2127.0
+grid_x0_enc0p7,0.0,0.7,1,event_any,Cox,Uno C,0.5914217736412568
+grid_x0_enc0p7,0.0,0.7,1,event_any,Cox,Harrell C,0.5921118059637465
+grid_x0_enc0p7,0.0,0.7,1,event_any,Band percentile,Uno C,0.5008716045104792
+grid_x0_enc0p7,0.0,0.7,1,event_any,Band percentile,Harrell C,0.5011996779232148
+grid_x0_enc0p7,0.0,0.7,1,event_any,Band fixed,Uno C,0.5005527907243504
+grid_x0_enc0p7,0.0,0.7,1,event_any,Band fixed,Harrell C,0.5006290108291782
+grid_x0_enc0p7,0.0,0.7,1,event_any,Continuous,Uno C,0.5124420854439855
+grid_x0_enc0p7,0.0,0.7,1,event_any,Continuous,Harrell C,0.5132670264449637
+grid_x0_enc0p7,0.0,0.7,1,event_slow,Cox,Penalizer used,0.0
+grid_x0_enc0p7,0.0,0.7,1,event_slow,-,Events on test arrays (n),2081.0
+grid_x0_enc0p7,0.0,0.7,1,event_slow,Cox,Uno C,0.5934534291618556
+grid_x0_enc0p7,0.0,0.7,1,event_slow,Cox,Harrell C,0.5943032813988839
+grid_x0_enc0p7,0.0,0.7,1,event_slow,Band percentile,Uno C,0.5006312987997773
+grid_x0_enc0p7,0.0,0.7,1,event_slow,Band percentile,Harrell C,0.5009578105150108
+grid_x0_enc0p7,0.0,0.7,1,event_slow,Band fixed,Uno C,0.5005715452349575
+grid_x0_enc0p7,0.0,0.7,1,event_slow,Band fixed,Harrell C,0.5006559404438524
+grid_x0_enc0p7,0.0,0.7,1,event_slow,Continuous,Uno C,0.5125373617459262
+grid_x0_enc0p7,0.0,0.7,1,event_slow,Continuous,Harrell C,0.5134663155107592
+grid_x0_enc0p7,0.0,0.7,2,-,-,Achieved crash share (%),0.0
+grid_x0_enc0p7,0.0,0.7,2,event_any,Cox,Penalizer used,0.0
+grid_x0_enc0p7,0.0,0.7,2,event_any,-,Events on test arrays (n),2142.0
+grid_x0_enc0p7,0.0,0.7,2,event_any,Cox,Uno C,0.5898238377867964
+grid_x0_enc0p7,0.0,0.7,2,event_any,Cox,Harrell C,0.591464920566615
+grid_x0_enc0p7,0.0,0.7,2,event_any,Band percentile,Uno C,0.49968119963019486
+grid_x0_enc0p7,0.0,0.7,2,event_any,Band percentile,Harrell C,0.5002792804295827
+grid_x0_enc0p7,0.0,0.7,2,event_any,Band fixed,Uno C,0.5006377194339231
+grid_x0_enc0p7,0.0,0.7,2,event_any,Band fixed,Harrell C,0.5007198774766878
+grid_x0_enc0p7,0.0,0.7,2,event_any,Continuous,Uno C,0.5042466690540892
+grid_x0_enc0p7,0.0,0.7,2,event_any,Continuous,Harrell C,0.5057073830324741
+grid_x0_enc0p7,0.0,0.7,2,event_slow,Cox,Penalizer used,0.0
+grid_x0_enc0p7,0.0,0.7,2,event_slow,-,Events on test arrays (n),2088.0
+grid_x0_enc0p7,0.0,0.7,2,event_slow,Cox,Uno C,0.5943048260308538
+grid_x0_enc0p7,0.0,0.7,2,event_slow,Cox,Harrell C,0.5963298982366221
+grid_x0_enc0p7,0.0,0.7,2,event_slow,Band percentile,Uno C,0.4999588909756963
+grid_x0_enc0p7,0.0,0.7,2,event_slow,Band percentile,Harrell C,0.5006645132230639
+grid_x0_enc0p7,0.0,0.7,2,event_slow,Band fixed,Uno C,0.5006683086478415
+grid_x0_enc0p7,0.0,0.7,2,event_slow,Band fixed,Harrell C,0.5007669032003792
+grid_x0_enc0p7,0.0,0.7,2,event_slow,Continuous,Uno C,0.5051692377859751
+grid_x0_enc0p7,0.0,0.7,2,event_slow,Continuous,Harrell C,0.5067768656770634
+grid_x0_enc0p7,0.0,0.7,3,-,-,Achieved crash share (%),0.0
+grid_x0_enc0p7,0.0,0.7,3,event_any,Cox,Penalizer used,0.0
+grid_x0_enc0p7,0.0,0.7,3,event_any,-,Events on test arrays (n),2306.0
+grid_x0_enc0p7,0.0,0.7,3,event_any,Cox,Uno C,0.5815976758993627
+grid_x0_enc0p7,0.0,0.7,3,event_any,Cox,Harrell C,0.5827156588443281
+grid_x0_enc0p7,0.0,0.7,3,event_any,Band percentile,Uno C,0.49995604229593726
+grid_x0_enc0p7,0.0,0.7,3,event_any,Band percentile,Harrell C,0.499925819070521
+grid_x0_enc0p7,0.0,0.7,3,event_any,Band fixed,Uno C,0.5001363584591302
+grid_x0_enc0p7,0.0,0.7,3,event_any,Band fixed,Harrell C,0.5001076950197023
+grid_x0_enc0p7,0.0,0.7,3,event_any,Continuous,Uno C,0.5103432899485127
+grid_x0_enc0p7,0.0,0.7,3,event_any,Continuous,Harrell C,0.5103387795748867
+grid_x0_enc0p7,0.0,0.7,3,event_slow,Cox,Penalizer used,0.0
+grid_x0_enc0p7,0.0,0.7,3,event_slow,-,Events on test arrays (n),2248.0
+grid_x0_enc0p7,0.0,0.7,3,event_slow,Cox,Uno C,0.5860102154097857
+grid_x0_enc0p7,0.0,0.7,3,event_slow,Cox,Harrell C,0.5874631720668332
+grid_x0_enc0p7,0.0,0.7,3,event_slow,Band percentile,Uno C,0.4999339350607809
+grid_x0_enc0p7,0.0,0.7,3,event_slow,Band percentile,Harrell C,0.4998969268076076
+grid_x0_enc0p7,0.0,0.7,3,event_slow,Band fixed,Uno C,0.5001647639299633
+grid_x0_enc0p7,0.0,0.7,3,event_slow,Band fixed,Harrell C,0.5001347059997128
+grid_x0_enc0p7,0.0,0.7,3,event_slow,Continuous,Uno C,0.5101496219409185
+grid_x0_enc0p7,0.0,0.7,3,event_slow,Continuous,Harrell C,0.5100335829047306
+grid_x0_enc0p7,0.0,0.7,4,-,-,Achieved crash share (%),0.0
+grid_x0_enc0p7,0.0,0.7,4,event_any,Cox,Penalizer used,0.0
+grid_x0_enc0p7,0.0,0.7,4,event_any,-,Events on test arrays (n),2438.0
+grid_x0_enc0p7,0.0,0.7,4,event_any,Cox,Uno C,0.5767802307824978
+grid_x0_enc0p7,0.0,0.7,4,event_any,Cox,Harrell C,0.576981557776552
+grid_x0_enc0p7,0.0,0.7,4,event_any,Band percentile,Uno C,0.5017601098961129
+grid_x0_enc0p7,0.0,0.7,4,event_any,Band percentile,Harrell C,0.5020549560757013
+grid_x0_enc0p7,0.0,0.7,4,event_any,Band fixed,Uno C,0.4998398566477904
+grid_x0_enc0p7,0.0,0.7,4,event_any,Band fixed,Harrell C,0.49981036340487933
+grid_x0_enc0p7,0.0,0.7,4,event_any,Continuous,Uno C,0.5018915273409743
+grid_x0_enc0p7,0.0,0.7,4,event_any,Continuous,Harrell C,0.5026665353864159
+grid_x0_enc0p7,0.0,0.7,4,event_slow,Cox,Penalizer used,0.0
+grid_x0_enc0p7,0.0,0.7,4,event_slow,-,Events on test arrays (n),2376.0
+grid_x0_enc0p7,0.0,0.7,4,event_slow,Cox,Uno C,0.5799922064095013
+grid_x0_enc0p7,0.0,0.7,4,event_slow,Cox,Harrell C,0.5804113464137289
+grid_x0_enc0p7,0.0,0.7,4,event_slow,Band percentile,Uno C,0.5007996331192479
+grid_x0_enc0p7,0.0,0.7,4,event_slow,Band percentile,Harrell C,0.5010558833482502
+grid_x0_enc0p7,0.0,0.7,4,event_slow,Band fixed,Uno C,0.4998581039210254
+grid_x0_enc0p7,0.0,0.7,4,event_slow,Band fixed,Harrell C,0.49982516975735175
+grid_x0_enc0p7,0.0,0.7,4,event_slow,Continuous,Uno C,0.5017486595791253
+grid_x0_enc0p7,0.0,0.7,4,event_slow,Continuous,Harrell C,0.5025276322569815
+grid_x0_enc0p7,0.0,0.7,5,-,-,Achieved crash share (%),0.0
+grid_x0_enc0p7,0.0,0.7,5,event_any,Cox,Penalizer used,0.0
+grid_x0_enc0p7,0.0,0.7,5,event_any,-,Events on test arrays (n),2096.0
+grid_x0_enc0p7,0.0,0.7,5,event_any,Cox,Uno C,0.583426049218646
+grid_x0_enc0p7,0.0,0.7,5,event_any,Cox,Harrell C,0.5876468652907485
+grid_x0_enc0p7,0.0,0.7,5,event_any,Band percentile,Uno C,0.49863946187304625
+grid_x0_enc0p7,0.0,0.7,5,event_any,Band percentile,Harrell C,0.4993930922061646
+grid_x0_enc0p7,0.0,0.7,5,event_any,Band fixed,Uno C,0.5000639470341461
+grid_x0_enc0p7,0.0,0.7,5,event_any,Band fixed,Harrell C,0.5000879954123953
+grid_x0_enc0p7,0.0,0.7,5,event_any,Continuous,Uno C,0.49341843923242135
+grid_x0_enc0p7,0.0,0.7,5,event_any,Continuous,Harrell C,0.4962514309617366
+grid_x0_enc0p7,0.0,0.7,5,event_slow,Cox,Penalizer used,0.0
+grid_x0_enc0p7,0.0,0.7,5,event_slow,-,Events on test arrays (n),2035.0
+grid_x0_enc0p7,0.0,0.7,5,event_slow,Cox,Uno C,0.5876738677776373
+grid_x0_enc0p7,0.0,0.7,5,event_slow,Cox,Harrell C,0.5927139702001116
+grid_x0_enc0p7,0.0,0.7,5,event_slow,Band percentile,Uno C,0.4985187424440518
+grid_x0_enc0p7,0.0,0.7,5,event_slow,Band percentile,Harrell C,0.4993000539097268
+grid_x0_enc0p7,0.0,0.7,5,event_slow,Band fixed,Uno C,0.5000854963766111
+grid_x0_enc0p7,0.0,0.7,5,event_slow,Band fixed,Harrell C,0.5001134684202592
+grid_x0_enc0p7,0.0,0.7,5,event_slow,Continuous,Uno C,0.4953050402041815
+grid_x0_enc0p7,0.0,0.7,5,event_slow,Continuous,Harrell C,0.49846487498237757
+grid_x1_enc0,1.0,0.0,1,-,-,Achieved crash share (%),55.7315383092457
+grid_x1_enc0,1.0,0.0,1,event_any,Cox,Penalizer used,0.0
+grid_x1_enc0,1.0,0.0,1,event_any,-,Events on test arrays (n),3094.0
+grid_x1_enc0,1.0,0.0,1,event_any,Cox,Uno C,0.5096695827758047
+grid_x1_enc0,1.0,0.0,1,event_any,Cox,Harrell C,0.5097586172651924
+grid_x1_enc0,1.0,0.0,1,event_any,Band percentile,Uno C,0.49928291167690775
+grid_x1_enc0,1.0,0.0,1,event_any,Band percentile,Harrell C,0.4990830720032405
+grid_x1_enc0,1.0,0.0,1,event_any,Band fixed,Uno C,0.4998157759511694
+grid_x1_enc0,1.0,0.0,1,event_any,Band fixed,Harrell C,0.4997728595832177
+grid_x1_enc0,1.0,0.0,1,event_any,Continuous,Uno C,0.5030669830170977
+grid_x1_enc0,1.0,0.0,1,event_any,Continuous,Harrell C,0.5025193517550495
+grid_x1_enc0,1.0,0.0,1,event_slow,Cox,Penalizer used,0.0
+grid_x1_enc0,1.0,0.0,1,event_slow,-,Events on test arrays (n),1087.0
+grid_x1_enc0,1.0,0.0,1,event_slow,Cox,Uno C,0.5032981644090101
+grid_x1_enc0,1.0,0.0,1,event_slow,Cox,Harrell C,0.5081005739917385
+grid_x1_enc0,1.0,0.0,1,event_slow,Band percentile,Uno C,0.5045934833122717
+grid_x1_enc0,1.0,0.0,1,event_slow,Band percentile,Harrell C,0.5029097450395082
+grid_x1_enc0,1.0,0.0,1,event_slow,Band fixed,Uno C,0.49996824579156135
+grid_x1_enc0,1.0,0.0,1,event_slow,Band fixed,Harrell C,0.4995850062939791
+grid_x1_enc0,1.0,0.0,1,event_slow,Continuous,Uno C,0.5172029063397933
+grid_x1_enc0,1.0,0.0,1,event_slow,Continuous,Harrell C,0.5114431797543488
+grid_x1_enc0,1.0,0.0,2,-,-,Achieved crash share (%),54.43865563387475
+grid_x1_enc0,1.0,0.0,2,event_any,Cox,Penalizer used,0.0
+grid_x1_enc0,1.0,0.0,2,event_any,-,Events on test arrays (n),3223.0
+grid_x1_enc0,1.0,0.0,2,event_any,Cox,Uno C,0.45569614644007317
+grid_x1_enc0,1.0,0.0,2,event_any,Cox,Harrell C,0.4547653567530918
+grid_x1_enc0,1.0,0.0,2,event_any,Band percentile,Uno C,0.5001055425417598
+grid_x1_enc0,1.0,0.0,2,event_any,Band percentile,Harrell C,0.5001883676810234
+grid_x1_enc0,1.0,0.0,2,event_any,Band fixed,Uno C,0.500390040359117
+grid_x1_enc0,1.0,0.0,2,event_any,Band fixed,Harrell C,0.50037486584822
+grid_x1_enc0,1.0,0.0,2,event_any,Continuous,Uno C,0.49153026823839696
+grid_x1_enc0,1.0,0.0,2,event_any,Continuous,Harrell C,0.4911960061746076
+grid_x1_enc0,1.0,0.0,2,event_slow,Cox,Penalizer used,0.0
+grid_x1_enc0,1.0,0.0,2,event_slow,-,Events on test arrays (n),1160.0
+grid_x1_enc0,1.0,0.0,2,event_slow,Cox,Uno C,0.47158198892278486
+grid_x1_enc0,1.0,0.0,2,event_slow,Cox,Harrell C,0.46849244540798746
+grid_x1_enc0,1.0,0.0,2,event_slow,Band percentile,Uno C,0.5033074475045214
+grid_x1_enc0,1.0,0.0,2,event_slow,Band percentile,Harrell C,0.5045894629664203
+grid_x1_enc0,1.0,0.0,2,event_slow,Band fixed,Uno C,0.500840778312986
+grid_x1_enc0,1.0,0.0,2,event_slow,Band fixed,Harrell C,0.5008676821700773
+grid_x1_enc0,1.0,0.0,2,event_slow,Continuous,Uno C,0.48738805749837344
+grid_x1_enc0,1.0,0.0,2,event_slow,Continuous,Harrell C,0.48414485604289226
+grid_x1_enc0,1.0,0.0,3,-,-,Achieved crash share (%),58.3573353154325
+grid_x1_enc0,1.0,0.0,3,event_any,Cox,Penalizer used,0.0
+grid_x1_enc0,1.0,0.0,3,event_any,-,Events on test arrays (n),3274.0
+grid_x1_enc0,1.0,0.0,3,event_any,Cox,Uno C,0.4896109411639545
+grid_x1_enc0,1.0,0.0,3,event_any,Cox,Harrell C,0.4902733531543596
+grid_x1_enc0,1.0,0.0,3,event_any,Band percentile,Uno C,0.500765612610527
+grid_x1_enc0,1.0,0.0,3,event_any,Band percentile,Harrell C,0.5005580608700435
+grid_x1_enc0,1.0,0.0,3,event_any,Band fixed,Uno C,0.5007399738163901
+grid_x1_enc0,1.0,0.0,3,event_any,Band fixed,Harrell C,0.5007634500165635
+grid_x1_enc0,1.0,0.0,3,event_any,Continuous,Uno C,0.5007479328185095
+grid_x1_enc0,1.0,0.0,3,event_any,Continuous,Harrell C,0.5002499513021454
+grid_x1_enc0,1.0,0.0,3,event_slow,Cox,Penalizer used,0.0
+grid_x1_enc0,1.0,0.0,3,event_slow,-,Events on test arrays (n),1097.0
+grid_x1_enc0,1.0,0.0,3,event_slow,Cox,Uno C,0.5025110858539388
+grid_x1_enc0,1.0,0.0,3,event_slow,Cox,Harrell C,0.49818195667245857
+grid_x1_enc0,1.0,0.0,3,event_slow,Band percentile,Uno C,0.5076655335183827
+grid_x1_enc0,1.0,0.0,3,event_slow,Band percentile,Harrell C,0.5064574425521651
+grid_x1_enc0,1.0,0.0,3,event_slow,Band fixed,Uno C,0.5007479571834131
+grid_x1_enc0,1.0,0.0,3,event_slow,Band fixed,Harrell C,0.501224246092507
+grid_x1_enc0,1.0,0.0,3,event_slow,Continuous,Uno C,0.5168256017529718
+grid_x1_enc0,1.0,0.0,3,event_slow,Continuous,Harrell C,0.5178419688514446
+grid_x1_enc0,1.0,0.0,4,-,-,Achieved crash share (%),53.853826623141096
+grid_x1_enc0,1.0,0.0,4,event_any,Cox,Penalizer used,0.0
+grid_x1_enc0,1.0,0.0,4,event_any,-,Events on test arrays (n),3329.0
+grid_x1_enc0,1.0,0.0,4,event_any,Cox,Uno C,0.49801323002510023
+grid_x1_enc0,1.0,0.0,4,event_any,Cox,Harrell C,0.49755764430252
+grid_x1_enc0,1.0,0.0,4,event_any,Band percentile,Uno C,0.49653477034835325
+grid_x1_enc0,1.0,0.0,4,event_any,Band percentile,Harrell C,0.49642865763849725
+grid_x1_enc0,1.0,0.0,4,event_any,Band fixed,Uno C,0.5002716038395907
+grid_x1_enc0,1.0,0.0,4,event_any,Band fixed,Harrell C,0.5002585941535078
+grid_x1_enc0,1.0,0.0,4,event_any,Continuous,Uno C,0.4972527593512584
+grid_x1_enc0,1.0,0.0,4,event_any,Continuous,Harrell C,0.4972700237657254
+grid_x1_enc0,1.0,0.0,4,event_slow,Cox,Penalizer used,0.0
+grid_x1_enc0,1.0,0.0,4,event_slow,-,Events on test arrays (n),1359.0
+grid_x1_enc0,1.0,0.0,4,event_slow,Cox,Uno C,0.5225488405411576
+grid_x1_enc0,1.0,0.0,4,event_slow,Cox,Harrell C,0.5213551196304518
+grid_x1_enc0,1.0,0.0,4,event_slow,Band percentile,Uno C,0.49370542180392535
+grid_x1_enc0,1.0,0.0,4,event_slow,Band percentile,Harrell C,0.4920276870856925
+grid_x1_enc0,1.0,0.0,4,event_slow,Band fixed,Uno C,0.4998709448634373
+grid_x1_enc0,1.0,0.0,4,event_slow,Band fixed,Harrell C,0.4997678962851414
+grid_x1_enc0,1.0,0.0,4,event_slow,Continuous,Uno C,0.49963674817311804
+grid_x1_enc0,1.0,0.0,4,event_slow,Continuous,Harrell C,0.4978118189546844
+grid_x1_enc0,1.0,0.0,5,-,-,Achieved crash share (%),62.56679389312977
+grid_x1_enc0,1.0,0.0,5,event_any,Cox,Penalizer used,0.0
+grid_x1_enc0,1.0,0.0,5,event_any,-,Events on test arrays (n),3110.0
+grid_x1_enc0,1.0,0.0,5,event_any,Cox,Uno C,0.4897473379059804
+grid_x1_enc0,1.0,0.0,5,event_any,Cox,Harrell C,0.4891663514801718
+grid_x1_enc0,1.0,0.0,5,event_any,Band percentile,Uno C,0.4976813519945589
+grid_x1_enc0,1.0,0.0,5,event_any,Band percentile,Harrell C,0.4977279523497873
+grid_x1_enc0,1.0,0.0,5,event_any,Band fixed,Uno C,0.49970923429320424
+grid_x1_enc0,1.0,0.0,5,event_any,Band fixed,Harrell C,0.49972686394924115
+grid_x1_enc0,1.0,0.0,5,event_any,Continuous,Uno C,0.49851894794424706
+grid_x1_enc0,1.0,0.0,5,event_any,Continuous,Harrell C,0.4983464506931302
+grid_x1_enc0,1.0,0.0,5,event_slow,Cox,Penalizer used,0.0
+grid_x1_enc0,1.0,0.0,5,event_slow,-,Events on test arrays (n),1221.0
+grid_x1_enc0,1.0,0.0,5,event_slow,Cox,Uno C,0.5115040293989439
+grid_x1_enc0,1.0,0.0,5,event_slow,Cox,Harrell C,0.5054658903690893
+grid_x1_enc0,1.0,0.0,5,event_slow,Band percentile,Uno C,0.4959420153410516
+grid_x1_enc0,1.0,0.0,5,event_slow,Band percentile,Harrell C,0.49697165668960275
+grid_x1_enc0,1.0,0.0,5,event_slow,Band fixed,Uno C,0.49955196020845327
+grid_x1_enc0,1.0,0.0,5,event_slow,Band fixed,Harrell C,0.49962800336958874
+grid_x1_enc0,1.0,0.0,5,event_slow,Continuous,Uno C,0.499035083010776
+grid_x1_enc0,1.0,0.0,5,event_slow,Continuous,Harrell C,0.5001121953765069
+grid_x1_enc0p3,1.0,0.3,1,-,-,Achieved crash share (%),54.85441717181755
+grid_x1_enc0p3,1.0,0.3,1,event_any,Cox,Penalizer used,0.0
+grid_x1_enc0p3,1.0,0.3,1,event_any,-,Events on test arrays (n),3088.0
+grid_x1_enc0p3,1.0,0.3,1,event_any,Cox,Uno C,0.5161675506110355
+grid_x1_enc0p3,1.0,0.3,1,event_any,Cox,Harrell C,0.5158803723863775
+grid_x1_enc0p3,1.0,0.3,1,event_any,Band percentile,Uno C,0.4987726869513876
+grid_x1_enc0p3,1.0,0.3,1,event_any,Band percentile,Harrell C,0.49871162277413916
+grid_x1_enc0p3,1.0,0.3,1,event_any,Band fixed,Uno C,0.5000172991928392
+grid_x1_enc0p3,1.0,0.3,1,event_any,Band fixed,Harrell C,0.4999982008950384
+grid_x1_enc0p3,1.0,0.3,1,event_any,Continuous,Uno C,0.5042702166377134
+grid_x1_enc0p3,1.0,0.3,1,event_any,Continuous,Harrell C,0.5037725050312243
+grid_x1_enc0p3,1.0,0.3,1,event_slow,Cox,Penalizer used,0.0
+grid_x1_enc0p3,1.0,0.3,1,event_slow,-,Events on test arrays (n),1115.0
+grid_x1_enc0p3,1.0,0.3,1,event_slow,Cox,Uno C,0.5494153027242654
+grid_x1_enc0p3,1.0,0.3,1,event_slow,Cox,Harrell C,0.5566653082829276
+grid_x1_enc0p3,1.0,0.3,1,event_slow,Band percentile,Uno C,0.5023053055417707
+grid_x1_enc0p3,1.0,0.3,1,event_slow,Band percentile,Harrell C,0.5022296749657997
+grid_x1_enc0p3,1.0,0.3,1,event_slow,Band fixed,Uno C,0.5001395577004574
+grid_x1_enc0p3,1.0,0.3,1,event_slow,Band fixed,Harrell C,0.5001169300434695
+grid_x1_enc0p3,1.0,0.3,1,event_slow,Continuous,Uno C,0.51825710391302
+grid_x1_enc0p3,1.0,0.3,1,event_slow,Continuous,Harrell C,0.5133750917431033
+grid_x1_enc0p3,1.0,0.3,2,-,-,Achieved crash share (%),53.1253218000206
+grid_x1_enc0p3,1.0,0.3,2,event_any,Cox,Penalizer used,0.0
+grid_x1_enc0p3,1.0,0.3,2,event_any,-,Events on test arrays (n),3186.0
+grid_x1_enc0p3,1.0,0.3,2,event_any,Cox,Uno C,0.4907976429920541
+grid_x1_enc0p3,1.0,0.3,2,event_any,Cox,Harrell C,0.4900826071718815
+grid_x1_enc0p3,1.0,0.3,2,event_any,Band percentile,Uno C,0.5004766639763015
+grid_x1_enc0p3,1.0,0.3,2,event_any,Band percentile,Harrell C,0.5006099444822513
+grid_x1_enc0p3,1.0,0.3,2,event_any,Band fixed,Uno C,0.5002685858084863
+grid_x1_enc0p3,1.0,0.3,2,event_any,Band fixed,Harrell C,0.5002721627865594
+grid_x1_enc0p3,1.0,0.3,2,event_any,Continuous,Uno C,0.49126855633244093
+grid_x1_enc0p3,1.0,0.3,2,event_any,Continuous,Harrell C,0.4911522876493104
+grid_x1_enc0p3,1.0,0.3,2,event_slow,Cox,Penalizer used,0.0
+grid_x1_enc0p3,1.0,0.3,2,event_slow,-,Events on test arrays (n),1203.0
+grid_x1_enc0p3,1.0,0.3,2,event_slow,Cox,Uno C,0.5314921390481513
+grid_x1_enc0p3,1.0,0.3,2,event_slow,Cox,Harrell C,0.5336762326336828
+grid_x1_enc0p3,1.0,0.3,2,event_slow,Band percentile,Uno C,0.5047241599996174
+grid_x1_enc0p3,1.0,0.3,2,event_slow,Band percentile,Harrell C,0.507584325676196
+grid_x1_enc0p3,1.0,0.3,2,event_slow,Band fixed,Uno C,0.5002538187850246
+grid_x1_enc0p3,1.0,0.3,2,event_slow,Band fixed,Harrell C,0.5003988145162395
+grid_x1_enc0p3,1.0,0.3,2,event_slow,Continuous,Uno C,0.4877179212762138
+grid_x1_enc0p3,1.0,0.3,2,event_slow,Continuous,Harrell C,0.48953149949691527
+grid_x1_enc0p3,1.0,0.3,3,-,-,Achieved crash share (%),57.04697986577181
+grid_x1_enc0p3,1.0,0.3,3,event_any,Cox,Penalizer used,0.0
+grid_x1_enc0p3,1.0,0.3,3,event_any,-,Events on test arrays (n),3258.0
+grid_x1_enc0p3,1.0,0.3,3,event_any,Cox,Uno C,0.5144258371618671
+grid_x1_enc0p3,1.0,0.3,3,event_any,Cox,Harrell C,0.5142098546644954
+grid_x1_enc0p3,1.0,0.3,3,event_any,Band percentile,Uno C,0.5019308205725552
+grid_x1_enc0p3,1.0,0.3,3,event_any,Band percentile,Harrell C,0.5018438941494446
+grid_x1_enc0p3,1.0,0.3,3,event_any,Band fixed,Uno C,0.5006806274470512
+grid_x1_enc0p3,1.0,0.3,3,event_any,Band fixed,Harrell C,0.5007055682863748
+grid_x1_enc0p3,1.0,0.3,3,event_any,Continuous,Uno C,0.5014775711535231
+grid_x1_enc0p3,1.0,0.3,3,event_any,Continuous,Harrell C,0.5013776992921817
+grid_x1_enc0p3,1.0,0.3,3,event_slow,Cox,Penalizer used,0.0
+grid_x1_enc0p3,1.0,0.3,3,event_slow,-,Events on test arrays (n),1143.0
+grid_x1_enc0p3,1.0,0.3,3,event_slow,Cox,Uno C,0.5439254467902553
+grid_x1_enc0p3,1.0,0.3,3,event_slow,Cox,Harrell C,0.5488441035550742
+grid_x1_enc0p3,1.0,0.3,3,event_slow,Band percentile,Uno C,0.5095736404592692
+grid_x1_enc0p3,1.0,0.3,3,event_slow,Band percentile,Harrell C,0.5106489631642419
+grid_x1_enc0p3,1.0,0.3,3,event_slow,Band fixed,Uno C,0.5007339928666166
+grid_x1_enc0p3,1.0,0.3,3,event_slow,Band fixed,Harrell C,0.5011151168484359
+grid_x1_enc0p3,1.0,0.3,3,event_slow,Continuous,Uno C,0.5133454781732208
+grid_x1_enc0p3,1.0,0.3,3,event_slow,Continuous,Harrell C,0.517063554354875
+grid_x1_enc0p3,1.0,0.3,4,-,-,Achieved crash share (%),52.71843770055927
+grid_x1_enc0p3,1.0,0.3,4,event_any,Cox,Penalizer used,0.0
+grid_x1_enc0p3,1.0,0.3,4,event_any,-,Events on test arrays (n),3308.0
+grid_x1_enc0p3,1.0,0.3,4,event_any,Cox,Uno C,0.5173805822717646
+grid_x1_enc0p3,1.0,0.3,4,event_any,Cox,Harrell C,0.5168690000332289
+grid_x1_enc0p3,1.0,0.3,4,event_any,Band percentile,Uno C,0.4966439242589136
+grid_x1_enc0p3,1.0,0.3,4,event_any,Band percentile,Harrell C,0.4965996570092301
+grid_x1_enc0p3,1.0,0.3,4,event_any,Band fixed,Uno C,0.5003356707699866
+grid_x1_enc0p3,1.0,0.3,4,event_any,Band fixed,Harrell C,0.5003229028306928
+grid_x1_enc0p3,1.0,0.3,4,event_any,Continuous,Uno C,0.49724004316478065
+grid_x1_enc0p3,1.0,0.3,4,event_any,Continuous,Harrell C,0.4974894091585944
+grid_x1_enc0p3,1.0,0.3,4,event_slow,Cox,Penalizer used,0.0
+grid_x1_enc0p3,1.0,0.3,4,event_slow,-,Events on test arrays (n),1370.0
+grid_x1_enc0p3,1.0,0.3,4,event_slow,Cox,Uno C,0.5543800233355789
+grid_x1_enc0p3,1.0,0.3,4,event_slow,Cox,Harrell C,0.5589496341220462
+grid_x1_enc0p3,1.0,0.3,4,event_slow,Band percentile,Uno C,0.49415376398695326
+grid_x1_enc0p3,1.0,0.3,4,event_slow,Band percentile,Harrell C,0.4937629668320088
+grid_x1_enc0p3,1.0,0.3,4,event_slow,Band fixed,Uno C,0.5003345980438005
+grid_x1_enc0p3,1.0,0.3,4,event_slow,Band fixed,Harrell C,0.5002449311170318
+grid_x1_enc0p3,1.0,0.3,4,event_slow,Continuous,Uno C,0.49677012569392337
+grid_x1_enc0p3,1.0,0.3,4,event_slow,Continuous,Harrell C,0.49886914782136377
+grid_x1_enc0p3,1.0,0.3,5,-,-,Achieved crash share (%),61.13511956208585
+grid_x1_enc0p3,1.0,0.3,5,event_any,Cox,Penalizer used,0.0
+grid_x1_enc0p3,1.0,0.3,5,event_any,-,Events on test arrays (n),3102.0
+grid_x1_enc0p3,1.0,0.3,5,event_any,Cox,Uno C,0.5066920378227517
+grid_x1_enc0p3,1.0,0.3,5,event_any,Cox,Harrell C,0.5062938522513019
+grid_x1_enc0p3,1.0,0.3,5,event_any,Band percentile,Uno C,0.49681744588929133
+grid_x1_enc0p3,1.0,0.3,5,event_any,Band percentile,Harrell C,0.4968954446012613
+grid_x1_enc0p3,1.0,0.3,5,event_any,Band fixed,Uno C,0.4996984488621206
+grid_x1_enc0p3,1.0,0.3,5,event_any,Band fixed,Harrell C,0.4997150713720384
+grid_x1_enc0p3,1.0,0.3,5,event_any,Continuous,Uno C,0.496800515858782
+grid_x1_enc0p3,1.0,0.3,5,event_any,Continuous,Harrell C,0.4967836555327231
+grid_x1_enc0p3,1.0,0.3,5,event_slow,Cox,Penalizer used,0.0
+grid_x1_enc0p3,1.0,0.3,5,event_slow,-,Events on test arrays (n),1269.0
+grid_x1_enc0p3,1.0,0.3,5,event_slow,Cox,Uno C,0.5349780653890719
+grid_x1_enc0p3,1.0,0.3,5,event_slow,Cox,Harrell C,0.5362860835016066
+grid_x1_enc0p3,1.0,0.3,5,event_slow,Band percentile,Uno C,0.49507882301246176
+grid_x1_enc0p3,1.0,0.3,5,event_slow,Band percentile,Harrell C,0.49667779461466066
+grid_x1_enc0p3,1.0,0.3,5,event_slow,Band fixed,Uno C,0.49954389633731516
+grid_x1_enc0p3,1.0,0.3,5,event_slow,Band fixed,Harrell C,0.4995979343187155
+grid_x1_enc0p3,1.0,0.3,5,event_slow,Continuous,Uno C,0.4952220579665473
+grid_x1_enc0p3,1.0,0.3,5,event_slow,Continuous,Harrell C,0.4986953519417225
+grid_x1_enc0p7,1.0,0.7,1,-,-,Achieved crash share (%),53.755610972568576
+grid_x1_enc0p7,1.0,0.7,1,event_any,Cox,Penalizer used,0.0
+grid_x1_enc0p7,1.0,0.7,1,event_any,-,Events on test arrays (n),3096.0
+grid_x1_enc0p7,1.0,0.7,1,event_any,Cox,Uno C,0.5386960869565433
+grid_x1_enc0p7,1.0,0.7,1,event_any,Cox,Harrell C,0.5386605825243143
+grid_x1_enc0p7,1.0,0.7,1,event_any,Band percentile,Uno C,0.5008392203511175
+grid_x1_enc0p7,1.0,0.7,1,event_any,Band percentile,Harrell C,0.5009467715058896
+grid_x1_enc0p7,1.0,0.7,1,event_any,Band fixed,Uno C,0.49998015744290164
+grid_x1_enc0p7,1.0,0.7,1,event_any,Band fixed,Harrell C,0.4999587861804113
+grid_x1_enc0p7,1.0,0.7,1,event_any,Continuous,Uno C,0.5052529533090152
+grid_x1_enc0p7,1.0,0.7,1,event_any,Continuous,Harrell C,0.5053189845919269
+grid_x1_enc0p7,1.0,0.7,1,event_slow,Cox,Penalizer used,0.0
+grid_x1_enc0p7,1.0,0.7,1,event_slow,-,Events on test arrays (n),1160.0
+grid_x1_enc0p7,1.0,0.7,1,event_slow,Cox,Uno C,0.6017611287038594
+grid_x1_enc0p7,1.0,0.7,1,event_slow,Cox,Harrell C,0.6127572593154571
+grid_x1_enc0p7,1.0,0.7,1,event_slow,Band percentile,Uno C,0.5039129097765443
+grid_x1_enc0p7,1.0,0.7,1,event_slow,Band percentile,Harrell C,0.5065585521154983
+grid_x1_enc0p7,1.0,0.7,1,event_slow,Band fixed,Uno C,0.5000926259935714
+grid_x1_enc0p7,1.0,0.7,1,event_slow,Band fixed,Harrell C,0.5000093424373775
+grid_x1_enc0p7,1.0,0.7,1,event_slow,Continuous,Uno C,0.5168445864325291
+grid_x1_enc0p7,1.0,0.7,1,event_slow,Continuous,Harrell C,0.5187079086953931
+grid_x1_enc0p7,1.0,0.7,2,-,-,Achieved crash share (%),51.36572143452878
+grid_x1_enc0p7,1.0,0.7,2,event_any,Cox,Penalizer used,0.0
+grid_x1_enc0p7,1.0,0.7,2,event_any,-,Events on test arrays (n),3159.0
+grid_x1_enc0p7,1.0,0.7,2,event_any,Cox,Uno C,0.5224898122458661
+grid_x1_enc0p7,1.0,0.7,2,event_any,Cox,Harrell C,0.5218143081884666
+grid_x1_enc0p7,1.0,0.7,2,event_any,Band percentile,Uno C,0.5024759035892394
+grid_x1_enc0p7,1.0,0.7,2,event_any,Band percentile,Harrell C,0.5026906005413874
+grid_x1_enc0p7,1.0,0.7,2,event_any,Band fixed,Uno C,0.49998052540891386
+grid_x1_enc0p7,1.0,0.7,2,event_any,Band fixed,Harrell C,0.499976428948332
+grid_x1_enc0p7,1.0,0.7,2,event_any,Continuous,Uno C,0.49320504171794577
+grid_x1_enc0p7,1.0,0.7,2,event_any,Continuous,Harrell C,0.49354579096864654
+grid_x1_enc0p7,1.0,0.7,2,event_slow,Cox,Penalizer used,0.0
+grid_x1_enc0p7,1.0,0.7,2,event_slow,-,Events on test arrays (n),1281.0
+grid_x1_enc0p7,1.0,0.7,2,event_slow,Cox,Uno C,0.6018444797355754
+grid_x1_enc0p7,1.0,0.7,2,event_slow,Cox,Harrell C,0.6072143254902932
+grid_x1_enc0p7,1.0,0.7,2,event_slow,Band percentile,Uno C,0.5069475604070762
+grid_x1_enc0p7,1.0,0.7,2,event_slow,Band percentile,Harrell C,0.5116373060265184
+grid_x1_enc0p7,1.0,0.7,2,event_slow,Band fixed,Uno C,0.4992865726524741
+grid_x1_enc0p7,1.0,0.7,2,event_slow,Band fixed,Harrell C,0.49927397272825064
+grid_x1_enc0p7,1.0,0.7,2,event_slow,Continuous,Uno C,0.4935148549941908
+grid_x1_enc0p7,1.0,0.7,2,event_slow,Continuous,Harrell C,0.502935159096516
+grid_x1_enc0p7,1.0,0.7,3,-,-,Achieved crash share (%),55.439684329199544
+grid_x1_enc0p7,1.0,0.7,3,event_any,Cox,Penalizer used,0.0
+grid_x1_enc0p7,1.0,0.7,3,event_any,-,Events on test arrays (n),3252.0
+grid_x1_enc0p7,1.0,0.7,3,event_any,Cox,Uno C,0.5356082767526092
+grid_x1_enc0p7,1.0,0.7,3,event_any,Cox,Harrell C,0.533930907925812
+grid_x1_enc0p7,1.0,0.7,3,event_any,Band percentile,Uno C,0.5019838638673018
+grid_x1_enc0p7,1.0,0.7,3,event_any,Band percentile,Harrell C,0.502051254801422
+grid_x1_enc0p7,1.0,0.7,3,event_any,Band fixed,Uno C,0.5006666047802427
+grid_x1_enc0p7,1.0,0.7,3,event_any,Band fixed,Harrell C,0.5006887321194546
+grid_x1_enc0p7,1.0,0.7,3,event_any,Continuous,Uno C,0.5069196241808056
+grid_x1_enc0p7,1.0,0.7,3,event_any,Continuous,Harrell C,0.5071167582713881
+grid_x1_enc0p7,1.0,0.7,3,event_slow,Cox,Penalizer used,0.0
+grid_x1_enc0p7,1.0,0.7,3,event_slow,-,Events on test arrays (n),1219.0
+grid_x1_enc0p7,1.0,0.7,3,event_slow,Cox,Uno C,0.5992041355239682
+grid_x1_enc0p7,1.0,0.7,3,event_slow,Cox,Harrell C,0.6033364377151481
+grid_x1_enc0p7,1.0,0.7,3,event_slow,Band percentile,Uno C,0.5063988444376915
+grid_x1_enc0p7,1.0,0.7,3,event_slow,Band percentile,Harrell C,0.5083761193749038
+grid_x1_enc0p7,1.0,0.7,3,event_slow,Band fixed,Uno C,0.5006675222151161
+grid_x1_enc0p7,1.0,0.7,3,event_slow,Band fixed,Harrell C,0.5009304746142873
+grid_x1_enc0p7,1.0,0.7,3,event_slow,Continuous,Uno C,0.520638984082681
+grid_x1_enc0p7,1.0,0.7,3,event_slow,Continuous,Harrell C,0.531199037238471
+grid_x1_enc0p7,1.0,0.7,4,-,-,Achieved crash share (%),50.58638840151445
+grid_x1_enc0p7,1.0,0.7,4,event_any,Cox,Penalizer used,0.0
+grid_x1_enc0p7,1.0,0.7,4,event_any,-,Events on test arrays (n),3326.0
+grid_x1_enc0p7,1.0,0.7,4,event_any,Cox,Uno C,0.5415266669971808
+grid_x1_enc0p7,1.0,0.7,4,event_any,Cox,Harrell C,0.5407017178038338
+grid_x1_enc0p7,1.0,0.7,4,event_any,Band percentile,Uno C,0.4976728979283031
+grid_x1_enc0p7,1.0,0.7,4,event_any,Band percentile,Harrell C,0.49776852436649055
+grid_x1_enc0p7,1.0,0.7,4,event_any,Band fixed,Uno C,0.5003744600242841
+grid_x1_enc0p7,1.0,0.7,4,event_any,Band fixed,Harrell C,0.5003737456769648
+grid_x1_enc0p7,1.0,0.7,4,event_any,Continuous,Uno C,0.49931208068338195
+grid_x1_enc0p7,1.0,0.7,4,event_any,Continuous,Harrell C,0.49978917168074466
+grid_x1_enc0p7,1.0,0.7,4,event_slow,Cox,Penalizer used,0.0
+grid_x1_enc0p7,1.0,0.7,4,event_slow,-,Events on test arrays (n),1445.0
+grid_x1_enc0p7,1.0,0.7,4,event_slow,Cox,Uno C,0.6046184108636544
+grid_x1_enc0p7,1.0,0.7,4,event_slow,Cox,Harrell C,0.6097705029601509
+grid_x1_enc0p7,1.0,0.7,4,event_slow,Band percentile,Uno C,0.49598491618275586
+grid_x1_enc0p7,1.0,0.7,4,event_slow,Band percentile,Harrell C,0.49840125840280813
+grid_x1_enc0p7,1.0,0.7,4,event_slow,Band fixed,Uno C,0.500614718466897
+grid_x1_enc0p7,1.0,0.7,4,event_slow,Band fixed,Harrell C,0.500762253767785
+grid_x1_enc0p7,1.0,0.7,4,event_slow,Continuous,Uno C,0.4982765998351984
+grid_x1_enc0p7,1.0,0.7,4,event_slow,Continuous,Harrell C,0.5045380311392924
+grid_x1_enc0p7,1.0,0.7,5,-,-,Achieved crash share (%),59.19674039580908
+grid_x1_enc0p7,1.0,0.7,5,event_any,Cox,Penalizer used,0.0
+grid_x1_enc0p7,1.0,0.7,5,event_any,-,Events on test arrays (n),3096.0
+grid_x1_enc0p7,1.0,0.7,5,event_any,Cox,Uno C,0.5352434600857555
+grid_x1_enc0p7,1.0,0.7,5,event_any,Cox,Harrell C,0.5349906160057856
+grid_x1_enc0p7,1.0,0.7,5,event_any,Band percentile,Uno C,0.4987140120417155
+grid_x1_enc0p7,1.0,0.7,5,event_any,Band percentile,Harrell C,0.4988116144861934
+grid_x1_enc0p7,1.0,0.7,5,event_any,Band fixed,Uno C,0.4998708818981689
+grid_x1_enc0p7,1.0,0.7,5,event_any,Band fixed,Harrell C,0.4998821218074656
+grid_x1_enc0p7,1.0,0.7,5,event_any,Continuous,Uno C,0.500959213108054
+grid_x1_enc0p7,1.0,0.7,5,event_any,Continuous,Harrell C,0.5009392192399696
+grid_x1_enc0p7,1.0,0.7,5,event_slow,Cox,Penalizer used,0.0
+grid_x1_enc0p7,1.0,0.7,5,event_slow,-,Events on test arrays (n),1334.0
+grid_x1_enc0p7,1.0,0.7,5,event_slow,Cox,Uno C,0.5789518604015277
+grid_x1_enc0p7,1.0,0.7,5,event_slow,Cox,Harrell C,0.5863701691825063
+grid_x1_enc0p7,1.0,0.7,5,event_slow,Band percentile,Uno C,0.4966424093989427
+grid_x1_enc0p7,1.0,0.7,5,event_slow,Band percentile,Harrell C,0.4997797681602048
+grid_x1_enc0p7,1.0,0.7,5,event_slow,Band fixed,Uno C,0.4997897682300484
+grid_x1_enc0p7,1.0,0.7,5,event_slow,Band fixed,Harrell C,0.4997755419628527
+grid_x1_enc0p7,1.0,0.7,5,event_slow,Continuous,Uno C,0.5032188095659975
+grid_x1_enc0p7,1.0,0.7,5,event_slow,Continuous,Harrell C,0.5084181155479922
+grid_x4_enc0,4.0,0.0,1,-,-,Achieved crash share (%),90.14800088358737
+grid_x4_enc0,4.0,0.0,1,event_any,Cox,Penalizer used,0.0
+grid_x4_enc0,4.0,0.0,1,event_any,-,Events on test arrays (n),2646.0
+grid_x4_enc0,4.0,0.0,1,event_any,Cox,Uno C,0.513446165091612
+grid_x4_enc0,4.0,0.0,1,event_any,Cox,Harrell C,0.5135571592746682
+grid_x4_enc0,4.0,0.0,1,event_any,Band percentile,Uno C,0.49839613815232703
+grid_x4_enc0,4.0,0.0,1,event_any,Band percentile,Harrell C,0.4983644591358913
+grid_x4_enc0,4.0,0.0,1,event_any,Band fixed,Uno C,0.5007093548708055
+grid_x4_enc0,4.0,0.0,1,event_any,Band fixed,Harrell C,0.5007031149608143
+grid_x4_enc0,4.0,0.0,1,event_any,Continuous,Uno C,0.4901945204554616
+grid_x4_enc0,4.0,0.0,1,event_any,Continuous,Harrell C,0.4899342455730721
+grid_x4_enc0,4.0,0.0,1,event_slow,Cox,Penalizer used,0.0
+grid_x4_enc0,4.0,0.0,1,event_slow,-,Events on test arrays (n),224.0
+grid_x4_enc0,4.0,0.0,1,event_slow,Cox,Uno C,0.531436555616836
+grid_x4_enc0,4.0,0.0,1,event_slow,Cox,Harrell C,0.49527323621095487
+grid_x4_enc0,4.0,0.0,1,event_slow,Band percentile,Uno C,0.5100481071766544
+grid_x4_enc0,4.0,0.0,1,event_slow,Band percentile,Harrell C,0.49401997582543417
+grid_x4_enc0,4.0,0.0,1,event_slow,Band fixed,Uno C,0.49997209922944613
+grid_x4_enc0,4.0,0.0,1,event_slow,Band fixed,Harrell C,0.4997359882944208
+grid_x4_enc0,4.0,0.0,1,event_slow,Continuous,Uno C,0.5225462520027047
+grid_x4_enc0,4.0,0.0,1,event_slow,Continuous,Harrell C,0.5017494751574527
+grid_x4_enc0,4.0,0.0,2,-,-,Achieved crash share (%),90.2194927783464
+grid_x4_enc0,4.0,0.0,2,event_any,Cox,Penalizer used,0.0
+grid_x4_enc0,4.0,0.0,2,event_any,-,Events on test arrays (n),2566.0
+grid_x4_enc0,4.0,0.0,2,event_any,Cox,Uno C,0.4727378156081597
+grid_x4_enc0,4.0,0.0,2,event_any,Cox,Harrell C,0.4730779939590361
+grid_x4_enc0,4.0,0.0,2,event_any,Band percentile,Uno C,0.4980378514923191
+grid_x4_enc0,4.0,0.0,2,event_any,Band percentile,Harrell C,0.4980735316200184
+grid_x4_enc0,4.0,0.0,2,event_any,Band fixed,Uno C,0.49965227003225965
+grid_x4_enc0,4.0,0.0,2,event_any,Band fixed,Harrell C,0.49965511850246735
+grid_x4_enc0,4.0,0.0,2,event_any,Continuous,Uno C,0.4902768075369223
+grid_x4_enc0,4.0,0.0,2,event_any,Continuous,Harrell C,0.4903310836619667
+grid_x4_enc0,4.0,0.0,2,event_slow,Cox,Penalizer used,0.0
+grid_x4_enc0,4.0,0.0,2,event_slow,-,Events on test arrays (n),261.0
+grid_x4_enc0,4.0,0.0,2,event_slow,Cox,Uno C,0.5199997761559396
+grid_x4_enc0,4.0,0.0,2,event_slow,Cox,Harrell C,0.5464052287581699
+grid_x4_enc0,4.0,0.0,2,event_slow,Band percentile,Uno C,0.4967698572030734
+grid_x4_enc0,4.0,0.0,2,event_slow,Band percentile,Harrell C,0.49753757129178633
+grid_x4_enc0,4.0,0.0,2,event_slow,Band fixed,Uno C,0.498737931988476
+grid_x4_enc0,4.0,0.0,2,event_slow,Band fixed,Harrell C,0.4988947171225178
+grid_x4_enc0,4.0,0.0,2,event_slow,Continuous,Uno C,0.5089970077101538
+grid_x4_enc0,4.0,0.0,2,event_slow,Continuous,Harrell C,0.5054160942508639
+grid_x4_enc0,4.0,0.0,3,-,-,Achieved crash share (%),89.91907514450868
+grid_x4_enc0,4.0,0.0,3,event_any,Cox,Penalizer used,0.0
+grid_x4_enc0,4.0,0.0,3,event_any,-,Events on test arrays (n),2822.0
+grid_x4_enc0,4.0,0.0,3,event_any,Cox,Uno C,0.5301047396506473
+grid_x4_enc0,4.0,0.0,3,event_any,Cox,Harrell C,0.531848705899782
+grid_x4_enc0,4.0,0.0,3,event_any,Band percentile,Uno C,0.49923509884678
+grid_x4_enc0,4.0,0.0,3,event_any,Band percentile,Harrell C,0.499161475620262
+grid_x4_enc0,4.0,0.0,3,event_any,Band fixed,Uno C,0.5001116244199618
+grid_x4_enc0,4.0,0.0,3,event_any,Band fixed,Harrell C,0.5001114903841763
+grid_x4_enc0,4.0,0.0,3,event_any,Continuous,Uno C,0.48916831143436235
+grid_x4_enc0,4.0,0.0,3,event_any,Continuous,Harrell C,0.4887095374886734
+grid_x4_enc0,4.0,0.0,3,event_slow,Cox,Penalizer used,0.0
+grid_x4_enc0,4.0,0.0,3,event_slow,-,Events on test arrays (n),190.0
+grid_x4_enc0,4.0,0.0,3,event_slow,Cox,Uno C,0.48246363625845373
+grid_x4_enc0,4.0,0.0,3,event_slow,Cox,Harrell C,0.4308235423906448
+grid_x4_enc0,4.0,0.0,3,event_slow,Band percentile,Uno C,0.50294538132573
+grid_x4_enc0,4.0,0.0,3,event_slow,Band percentile,Harrell C,0.4948866457057753
+grid_x4_enc0,4.0,0.0,3,event_slow,Band fixed,Uno C,0.49986262933764714
+grid_x4_enc0,4.0,0.0,3,event_slow,Band fixed,Harrell C,0.4993435931380661
+grid_x4_enc0,4.0,0.0,3,event_slow,Continuous,Uno C,0.5023354813559984
+grid_x4_enc0,4.0,0.0,3,event_slow,Continuous,Harrell C,0.4569915604832037
+grid_x4_enc0,4.0,0.0,4,-,-,Achieved crash share (%),90.634280865507
+grid_x4_enc0,4.0,0.0,4,event_any,Cox,Penalizer used,0.0
+grid_x4_enc0,4.0,0.0,4,event_any,-,Events on test arrays (n),2902.0
+grid_x4_enc0,4.0,0.0,4,event_any,Cox,Uno C,0.5113811716365976
+grid_x4_enc0,4.0,0.0,4,event_any,Cox,Harrell C,0.5113794316794538
+grid_x4_enc0,4.0,0.0,4,event_any,Band percentile,Uno C,0.5009733750980002
+grid_x4_enc0,4.0,0.0,4,event_any,Band percentile,Harrell C,0.5009709099050083
+grid_x4_enc0,4.0,0.0,4,event_any,Band fixed,Uno C,0.5002969294089051
+grid_x4_enc0,4.0,0.0,4,event_any,Band fixed,Harrell C,0.5002969529439197
+grid_x4_enc0,4.0,0.0,4,event_any,Continuous,Uno C,0.5007671674448015
+grid_x4_enc0,4.0,0.0,4,event_any,Continuous,Harrell C,0.5007561117278254
+grid_x4_enc0,4.0,0.0,4,event_slow,Cox,Penalizer used,0.0
+grid_x4_enc0,4.0,0.0,4,event_slow,-,Events on test arrays (n),184.0
+grid_x4_enc0,4.0,0.0,4,event_slow,Cox,Uno C,0.46137105345160945
+grid_x4_enc0,4.0,0.0,4,event_slow,Cox,Harrell C,0.5015479589188387
+grid_x4_enc0,4.0,0.0,4,event_slow,Band percentile,Uno C,0.5148062869192525
+grid_x4_enc0,4.0,0.0,4,event_slow,Band percentile,Harrell C,0.5050609914352453
+grid_x4_enc0,4.0,0.0,4,event_slow,Band fixed,Uno C,0.49993210229222484
+grid_x4_enc0,4.0,0.0,4,event_slow,Band fixed,Harrell C,0.4996941159022654
+grid_x4_enc0,4.0,0.0,4,event_slow,Continuous,Uno C,0.5730870687609114
+grid_x4_enc0,4.0,0.0,4,event_slow,Continuous,Harrell C,0.5279466834748433
+grid_x4_enc0,4.0,0.0,5,-,-,Achieved crash share (%),89.08880606605834
+grid_x4_enc0,4.0,0.0,5,event_any,Cox,Penalizer used,0.0
+grid_x4_enc0,4.0,0.0,5,event_any,-,Events on test arrays (n),2318.0
+grid_x4_enc0,4.0,0.0,5,event_any,Cox,Uno C,0.49365044077444903
+grid_x4_enc0,4.0,0.0,5,event_any,Cox,Harrell C,0.49372100599817315
+grid_x4_enc0,4.0,0.0,5,event_any,Band percentile,Uno C,0.5005212568270498
+grid_x4_enc0,4.0,0.0,5,event_any,Band percentile,Harrell C,0.5004145688384144
+grid_x4_enc0,4.0,0.0,5,event_any,Band fixed,Uno C,0.49892495226629274
+grid_x4_enc0,4.0,0.0,5,event_any,Band fixed,Harrell C,0.49891136121820945
+grid_x4_enc0,4.0,0.0,5,event_any,Continuous,Uno C,0.5038301859787845
+grid_x4_enc0,4.0,0.0,5,event_any,Continuous,Harrell C,0.5034054939615192
+grid_x4_enc0,4.0,0.0,5,event_slow,Cox,Penalizer used,0.0
+grid_x4_enc0,4.0,0.0,5,event_slow,-,Events on test arrays (n),424.0
+grid_x4_enc0,4.0,0.0,5,event_slow,Cox,Uno C,0.48359813119595274
+grid_x4_enc0,4.0,0.0,5,event_slow,Cox,Harrell C,0.49657311882259575
+grid_x4_enc0,4.0,0.0,5,event_slow,Band percentile,Uno C,0.5031676479416166
+grid_x4_enc0,4.0,0.0,5,event_slow,Band percentile,Harrell C,0.5033926123656302
+grid_x4_enc0,4.0,0.0,5,event_slow,Band fixed,Uno C,0.4977180544367605
+grid_x4_enc0,4.0,0.0,5,event_slow,Band fixed,Harrell C,0.4985769425005411
+grid_x4_enc0,4.0,0.0,5,event_slow,Continuous,Uno C,0.48233264656886643
+grid_x4_enc0,4.0,0.0,5,event_slow,Continuous,Harrell C,0.4910468220186134
+grid_x4_enc0p3,4.0,0.3,1,-,-,Achieved crash share (%),88.87033945464663
+grid_x4_enc0p3,4.0,0.3,1,event_any,Cox,Penalizer used,0.0
+grid_x4_enc0p3,4.0,0.3,1,event_any,-,Events on test arrays (n),2626.0
+grid_x4_enc0p3,4.0,0.3,1,event_any,Cox,Uno C,0.5100772093055194
+grid_x4_enc0p3,4.0,0.3,1,event_any,Cox,Harrell C,0.51017895414923
+grid_x4_enc0p3,4.0,0.3,1,event_any,Band percentile,Uno C,0.49906791114961047
+grid_x4_enc0p3,4.0,0.3,1,event_any,Band percentile,Harrell C,0.49903090399648103
+grid_x4_enc0p3,4.0,0.3,1,event_any,Band fixed,Uno C,0.5006969907124992
+grid_x4_enc0p3,4.0,0.3,1,event_any,Band fixed,Harrell C,0.5006900839842178
+grid_x4_enc0p3,4.0,0.3,1,event_any,Continuous,Uno C,0.4912161275586218
+grid_x4_enc0p3,4.0,0.3,1,event_any,Continuous,Harrell C,0.4909747550121857
+grid_x4_enc0p3,4.0,0.3,1,event_slow,Cox,Penalizer used,0.0
+grid_x4_enc0p3,4.0,0.3,1,event_slow,-,Events on test arrays (n),264.0
+grid_x4_enc0p3,4.0,0.3,1,event_slow,Cox,Uno C,0.5770359101163185
+grid_x4_enc0p3,4.0,0.3,1,event_slow,Cox,Harrell C,0.5476741756902614
+grid_x4_enc0p3,4.0,0.3,1,event_slow,Band percentile,Uno C,0.5007836253012238
+grid_x4_enc0p3,4.0,0.3,1,event_slow,Band percentile,Harrell C,0.4940679293896452
+grid_x4_enc0p3,4.0,0.3,1,event_slow,Band fixed,Uno C,0.4999399436172575
+grid_x4_enc0p3,4.0,0.3,1,event_slow,Band fixed,Harrell C,0.49960177222241564
+grid_x4_enc0p3,4.0,0.3,1,event_slow,Continuous,Uno C,0.5283091000571105
+grid_x4_enc0p3,4.0,0.3,1,event_slow,Continuous,Harrell C,0.49935151979387904
+grid_x4_enc0p3,4.0,0.3,2,-,-,Achieved crash share (%),88.76288659793813
+grid_x4_enc0p3,4.0,0.3,2,event_any,Cox,Penalizer used,0.0
+grid_x4_enc0p3,4.0,0.3,2,event_any,-,Events on test arrays (n),2542.0
+grid_x4_enc0p3,4.0,0.3,2,event_any,Cox,Uno C,0.4655048801463438
+grid_x4_enc0p3,4.0,0.3,2,event_any,Cox,Harrell C,0.465758124822275
+grid_x4_enc0p3,4.0,0.3,2,event_any,Band percentile,Uno C,0.49935457621478535
+grid_x4_enc0p3,4.0,0.3,2,event_any,Band percentile,Harrell C,0.4994005984354196
+grid_x4_enc0p3,4.0,0.3,2,event_any,Band fixed,Uno C,0.49962562101125846
+grid_x4_enc0p3,4.0,0.3,2,event_any,Band fixed,Harrell C,0.4996280341848204
+grid_x4_enc0p3,4.0,0.3,2,event_any,Continuous,Uno C,0.49314777876417637
+grid_x4_enc0p3,4.0,0.3,2,event_any,Continuous,Harrell C,0.4932287598902564
+grid_x4_enc0p3,4.0,0.3,2,event_slow,Cox,Penalizer used,0.0
+grid_x4_enc0p3,4.0,0.3,2,event_slow,-,Events on test arrays (n),279.0
+grid_x4_enc0p3,4.0,0.3,2,event_slow,Cox,Uno C,0.5170633188127671
+grid_x4_enc0p3,4.0,0.3,2,event_slow,Cox,Harrell C,0.5532940456810881
+grid_x4_enc0p3,4.0,0.3,2,event_slow,Band percentile,Uno C,0.49181909780653765
+grid_x4_enc0p3,4.0,0.3,2,event_slow,Band percentile,Harrell C,0.5100297164403114
+grid_x4_enc0p3,4.0,0.3,2,event_slow,Band fixed,Uno C,0.4987316886082748
+grid_x4_enc0p3,4.0,0.3,2,event_slow,Band fixed,Harrell C,0.49888521565310984
+grid_x4_enc0p3,4.0,0.3,2,event_slow,Continuous,Uno C,0.5034115431529591
+grid_x4_enc0p3,4.0,0.3,2,event_slow,Continuous,Harrell C,0.5276590197251647
+grid_x4_enc0p3,4.0,0.3,3,-,-,Achieved crash share (%),88.79682576730073
+grid_x4_enc0p3,4.0,0.3,3,event_any,Cox,Penalizer used,0.0
+grid_x4_enc0p3,4.0,0.3,3,event_any,-,Events on test arrays (n),2798.0
+grid_x4_enc0p3,4.0,0.3,3,event_any,Cox,Uno C,0.5272767117497867
+grid_x4_enc0p3,4.0,0.3,3,event_any,Cox,Harrell C,0.5289255235563126
+grid_x4_enc0p3,4.0,0.3,3,event_any,Band percentile,Uno C,0.49921650970967985
+grid_x4_enc0p3,4.0,0.3,3,event_any,Band percentile,Harrell C,0.49921041015956186
+grid_x4_enc0p3,4.0,0.3,3,event_any,Band fixed,Uno C,0.5001083618268595
+grid_x4_enc0p3,4.0,0.3,3,event_any,Band fixed,Harrell C,0.5001086009632996
+grid_x4_enc0p3,4.0,0.3,3,event_any,Continuous,Uno C,0.4895412200726276
+grid_x4_enc0p3,4.0,0.3,3,event_any,Continuous,Harrell C,0.4893206032466381
+grid_x4_enc0p3,4.0,0.3,3,event_slow,Cox,Penalizer used,0.0
+grid_x4_enc0p3,4.0,0.3,3,event_slow,-,Events on test arrays (n),209.0
+grid_x4_enc0p3,4.0,0.3,3,event_slow,Cox,Uno C,0.5285110019582218
+grid_x4_enc0p3,4.0,0.3,3,event_slow,Cox,Harrell C,0.5971281516311393
+grid_x4_enc0p3,4.0,0.3,3,event_slow,Band percentile,Uno C,0.501242600364679
+grid_x4_enc0p3,4.0,0.3,3,event_slow,Band percentile,Harrell C,0.5101136006259157
+grid_x4_enc0p3,4.0,0.3,3,event_slow,Band fixed,Uno C,0.49980829737639904
+grid_x4_enc0p3,4.0,0.3,3,event_slow,Band fixed,Harrell C,0.4992751344261289
+grid_x4_enc0p3,4.0,0.3,3,event_slow,Continuous,Uno C,0.48502384690309197
+grid_x4_enc0p3,4.0,0.3,3,event_slow,Continuous,Harrell C,0.4785646894583835
+grid_x4_enc0p3,4.0,0.3,4,-,-,Achieved crash share (%),89.44664454671947
+grid_x4_enc0p3,4.0,0.3,4,event_any,Cox,Penalizer used,0.0
+grid_x4_enc0p3,4.0,0.3,4,event_any,-,Events on test arrays (n),2879.0
+grid_x4_enc0p3,4.0,0.3,4,event_any,Cox,Uno C,0.5153954555948579
+grid_x4_enc0p3,4.0,0.3,4,event_any,Cox,Harrell C,0.5153982770058237
+grid_x4_enc0p3,4.0,0.3,4,event_any,Band percentile,Uno C,0.5021256009945051
+grid_x4_enc0p3,4.0,0.3,4,event_any,Band percentile,Harrell C,0.5021259157206232
+grid_x4_enc0p3,4.0,0.3,4,event_any,Band fixed,Uno C,0.5002898809494523
+grid_x4_enc0p3,4.0,0.3,4,event_any,Band fixed,Harrell C,0.5002898925184932
+grid_x4_enc0p3,4.0,0.3,4,event_any,Continuous,Uno C,0.5027981535155526
+grid_x4_enc0p3,4.0,0.3,4,event_any,Continuous,Harrell C,0.5027963340777708
+grid_x4_enc0p3,4.0,0.3,4,event_slow,Cox,Penalizer used,0.0
+grid_x4_enc0p3,4.0,0.3,4,event_slow,-,Events on test arrays (n),206.0
+grid_x4_enc0p3,4.0,0.3,4,event_slow,Cox,Uno C,0.5209915930722424
+grid_x4_enc0p3,4.0,0.3,4,event_slow,Cox,Harrell C,0.5602108836794369
+grid_x4_enc0p3,4.0,0.3,4,event_slow,Band percentile,Uno C,0.5239629967150754
+grid_x4_enc0p3,4.0,0.3,4,event_slow,Band percentile,Harrell C,0.5289314566090103
+grid_x4_enc0p3,4.0,0.3,4,event_slow,Band fixed,Uno C,0.4998823872923631
+grid_x4_enc0p3,4.0,0.3,4,event_slow,Band fixed,Harrell C,0.4996375823957972
+grid_x4_enc0p3,4.0,0.3,4,event_slow,Continuous,Uno C,0.5743291811725306
+grid_x4_enc0p3,4.0,0.3,4,event_slow,Continuous,Harrell C,0.565817514992318
+grid_x4_enc0p3,4.0,0.3,5,-,-,Achieved crash share (%),88.07766990291263
+grid_x4_enc0p3,4.0,0.3,5,event_any,Cox,Penalizer used,0.0
+grid_x4_enc0p3,4.0,0.3,5,event_any,-,Events on test arrays (n),2312.0
+grid_x4_enc0p3,4.0,0.3,5,event_any,Cox,Uno C,0.498385936063998
+grid_x4_enc0p3,4.0,0.3,5,event_any,Cox,Harrell C,0.4984562546997493
+grid_x4_enc0p3,4.0,0.3,5,event_any,Band percentile,Uno C,0.5001010697354458
+grid_x4_enc0p3,4.0,0.3,5,event_any,Band percentile,Harrell C,0.49999122488460723
+grid_x4_enc0p3,4.0,0.3,5,event_any,Band fixed,Uno C,0.49890024466579086
+grid_x4_enc0p3,4.0,0.3,5,event_any,Band fixed,Harrell C,0.49889096041612946
+grid_x4_enc0p3,4.0,0.3,5,event_any,Continuous,Uno C,0.5030270720060193
+grid_x4_enc0p3,4.0,0.3,5,event_any,Continuous,Harrell C,0.5027968992792256
+grid_x4_enc0p3,4.0,0.3,5,event_slow,Cox,Penalizer used,0.0
+grid_x4_enc0p3,4.0,0.3,5,event_slow,-,Events on test arrays (n),449.0
+grid_x4_enc0p3,4.0,0.3,5,event_slow,Cox,Uno C,0.5246218035707636
+grid_x4_enc0p3,4.0,0.3,5,event_slow,Cox,Harrell C,0.5505679792478578
+grid_x4_enc0p3,4.0,0.3,5,event_slow,Band percentile,Uno C,0.5043807468827214
+grid_x4_enc0p3,4.0,0.3,5,event_slow,Band percentile,Harrell C,0.5031057523266249
+grid_x4_enc0p3,4.0,0.3,5,event_slow,Band fixed,Uno C,0.49790283064821483
+grid_x4_enc0p3,4.0,0.3,5,event_slow,Band fixed,Harrell C,0.5005762776459596
+grid_x4_enc0p3,4.0,0.3,5,event_slow,Continuous,Uno C,0.4781663446365371
+grid_x4_enc0p3,4.0,0.3,5,event_slow,Continuous,Harrell C,0.49735065956897506
+grid_x4_enc0p7,4.0,0.7,1,-,-,Achieved crash share (%),87.26293345303557
+grid_x4_enc0p7,4.0,0.7,1,event_any,Cox,Penalizer used,0.0
+grid_x4_enc0p7,4.0,0.7,1,event_any,-,Events on test arrays (n),2597.0
+grid_x4_enc0p7,4.0,0.7,1,event_any,Cox,Uno C,0.5147474459397263
+grid_x4_enc0p7,4.0,0.7,1,event_any,Cox,Harrell C,0.5146663734822751
+grid_x4_enc0p7,4.0,0.7,1,event_any,Band percentile,Uno C,0.4997879679518647
+grid_x4_enc0p7,4.0,0.7,1,event_any,Band percentile,Harrell C,0.4997573949361935
+grid_x4_enc0p7,4.0,0.7,1,event_any,Band fixed,Uno C,0.500685783472105
+grid_x4_enc0p7,4.0,0.7,1,event_any,Band fixed,Harrell C,0.5006783654267326
+grid_x4_enc0p7,4.0,0.7,1,event_any,Continuous,Uno C,0.49266546277651263
+grid_x4_enc0p7,4.0,0.7,1,event_any,Continuous,Harrell C,0.4925269356884474
+grid_x4_enc0p7,4.0,0.7,1,event_slow,Cox,Penalizer used,0.0
+grid_x4_enc0p7,4.0,0.7,1,event_slow,-,Events on test arrays (n),303.0
+grid_x4_enc0p7,4.0,0.7,1,event_slow,Cox,Uno C,0.6243629830892945
+grid_x4_enc0p7,4.0,0.7,1,event_slow,Cox,Harrell C,0.6099245687502912
+grid_x4_enc0p7,4.0,0.7,1,event_slow,Band percentile,Uno C,0.5177909282782752
+grid_x4_enc0p7,4.0,0.7,1,event_slow,Band percentile,Harrell C,0.5035318868464678
+grid_x4_enc0p7,4.0,0.7,1,event_slow,Band fixed,Uno C,0.49990773415048945
+grid_x4_enc0p7,4.0,0.7,1,event_slow,Band fixed,Harrell C,0.49952897079286035
+grid_x4_enc0p7,4.0,0.7,1,event_slow,Continuous,Uno C,0.5230694957340837
+grid_x4_enc0p7,4.0,0.7,1,event_slow,Continuous,Harrell C,0.5303622430976744
+grid_x4_enc0p7,4.0,0.7,2,-,-,Achieved crash share (%),86.80161943319838
+grid_x4_enc0p7,4.0,0.7,2,event_any,Cox,Penalizer used,0.0
+grid_x4_enc0p7,4.0,0.7,2,event_any,-,Events on test arrays (n),2528.0
+grid_x4_enc0p7,4.0,0.7,2,event_any,Cox,Uno C,0.46759612496370984
+grid_x4_enc0p7,4.0,0.7,2,event_any,Cox,Harrell C,0.4677694717825539
+grid_x4_enc0p7,4.0,0.7,2,event_any,Band percentile,Uno C,0.49920530106402
+grid_x4_enc0p7,4.0,0.7,2,event_any,Band percentile,Harrell C,0.499245830074289
+grid_x4_enc0p7,4.0,0.7,2,event_any,Band fixed,Uno C,0.49959161540963143
+grid_x4_enc0p7,4.0,0.7,2,event_any,Band fixed,Harrell C,0.499593461465615
+grid_x4_enc0p7,4.0,0.7,2,event_any,Continuous,Uno C,0.4940174455859032
+grid_x4_enc0p7,4.0,0.7,2,event_any,Continuous,Harrell C,0.49411179519122234
+grid_x4_enc0p7,4.0,0.7,2,event_slow,Cox,Penalizer used,0.0
+grid_x4_enc0p7,4.0,0.7,2,event_slow,-,Events on test arrays (n),329.0
+grid_x4_enc0p7,4.0,0.7,2,event_slow,Cox,Uno C,0.5834743716474414
+grid_x4_enc0p7,4.0,0.7,2,event_slow,Cox,Harrell C,0.6037597379179203
+grid_x4_enc0p7,4.0,0.7,2,event_slow,Band percentile,Uno C,0.49881996617003893
+grid_x4_enc0p7,4.0,0.7,2,event_slow,Band percentile,Harrell C,0.5036417101914924
+grid_x4_enc0p7,4.0,0.7,2,event_slow,Band fixed,Uno C,0.4987032305953423
+grid_x4_enc0p7,4.0,0.7,2,event_slow,Band fixed,Harrell C,0.49887646683496545
+grid_x4_enc0p7,4.0,0.7,2,event_slow,Continuous,Uno C,0.5110503035721816
+grid_x4_enc0p7,4.0,0.7,2,event_slow,Continuous,Harrell C,0.5296670760648345
+grid_x4_enc0p7,4.0,0.7,3,-,-,Achieved crash share (%),86.80851063829788
+grid_x4_enc0p7,4.0,0.7,3,event_any,Cox,Penalizer used,0.0
+grid_x4_enc0p7,4.0,0.7,3,event_any,-,Events on test arrays (n),2774.0
+grid_x4_enc0p7,4.0,0.7,3,event_any,Cox,Uno C,0.5244836213914271
+grid_x4_enc0p7,4.0,0.7,3,event_any,Cox,Harrell C,0.525828068911001
+grid_x4_enc0p7,4.0,0.7,3,event_any,Band percentile,Uno C,0.4992568085460544
+grid_x4_enc0p7,4.0,0.7,3,event_any,Band percentile,Harrell C,0.4992776911597979
+grid_x4_enc0p7,4.0,0.7,3,event_any,Band fixed,Uno C,0.5000932980042914
+grid_x4_enc0p7,4.0,0.7,3,event_any,Band fixed,Harrell C,0.5000946319344215
+grid_x4_enc0p7,4.0,0.7,3,event_any,Continuous,Uno C,0.4895959171240129
+grid_x4_enc0p7,4.0,0.7,3,event_any,Continuous,Harrell C,0.4893164626135419
+grid_x4_enc0p7,4.0,0.7,3,event_slow,Cox,Penalizer used,0.0
+grid_x4_enc0p7,4.0,0.7,3,event_slow,-,Events on test arrays (n),250.0
+grid_x4_enc0p7,4.0,0.7,3,event_slow,Cox,Uno C,0.6046012086813503
+grid_x4_enc0p7,4.0,0.7,3,event_slow,Cox,Harrell C,0.6357418571798086
+grid_x4_enc0p7,4.0,0.7,3,event_slow,Band percentile,Uno C,0.49991640533668785
+grid_x4_enc0p7,4.0,0.7,3,event_slow,Band percentile,Harrell C,0.5044196064386478
+grid_x4_enc0p7,4.0,0.7,3,event_slow,Band fixed,Uno C,0.49970343022343655
+grid_x4_enc0p7,4.0,0.7,3,event_slow,Band fixed,Harrell C,0.4992190453451123
+grid_x4_enc0p7,4.0,0.7,3,event_slow,Continuous,Uno C,0.4948337355544893
+grid_x4_enc0p7,4.0,0.7,3,event_slow,Continuous,Harrell C,0.4940309198352534
+grid_x4_enc0p7,4.0,0.7,4,-,-,Achieved crash share (%),87.1841934787303
+grid_x4_enc0p7,4.0,0.7,4,event_any,Cox,Penalizer used,0.0
+grid_x4_enc0p7,4.0,0.7,4,event_any,-,Events on test arrays (n),2874.0
+grid_x4_enc0p7,4.0,0.7,4,event_any,Cox,Uno C,0.5164452337700154
+grid_x4_enc0p7,4.0,0.7,4,event_any,Cox,Harrell C,0.5164378998542659
+grid_x4_enc0p7,4.0,0.7,4,event_any,Band percentile,Uno C,0.5029154867134431
+grid_x4_enc0p7,4.0,0.7,4,event_any,Band percentile,Harrell C,0.50291614384344
+grid_x4_enc0p7,4.0,0.7,4,event_any,Band fixed,Uno C,0.5002787214740386
+grid_x4_enc0p7,4.0,0.7,4,event_any,Band fixed,Harrell C,0.5002787515262687
+grid_x4_enc0p7,4.0,0.7,4,event_any,Continuous,Uno C,0.5034451200373076
+grid_x4_enc0p7,4.0,0.7,4,event_any,Continuous,Harrell C,0.5034475385576268
+grid_x4_enc0p7,4.0,0.7,4,event_slow,Cox,Penalizer used,0.0
+grid_x4_enc0p7,4.0,0.7,4,event_slow,-,Events on test arrays (n),278.0
+grid_x4_enc0p7,4.0,0.7,4,event_slow,Cox,Uno C,0.5825703484614673
+grid_x4_enc0p7,4.0,0.7,4,event_slow,Cox,Harrell C,0.5904542539587373
+grid_x4_enc0p7,4.0,0.7,4,event_slow,Band percentile,Uno C,0.5162841110370928
+grid_x4_enc0p7,4.0,0.7,4,event_slow,Band percentile,Harrell C,0.529290671685684
+grid_x4_enc0p7,4.0,0.7,4,event_slow,Band fixed,Uno C,0.49981880973663023
+grid_x4_enc0p7,4.0,0.7,4,event_slow,Band fixed,Harrell C,0.49960156490128294
+grid_x4_enc0p7,4.0,0.7,4,event_slow,Continuous,Uno C,0.537520154115425
+grid_x4_enc0p7,4.0,0.7,4,event_slow,Continuous,Harrell C,0.548777942632935
+grid_x4_enc0p7,4.0,0.7,5,-,-,Achieved crash share (%),87.10351129095419
+grid_x4_enc0p7,4.0,0.7,5,event_any,Cox,Penalizer used,0.0
+grid_x4_enc0p7,4.0,0.7,5,event_any,-,Events on test arrays (n),2301.0
+grid_x4_enc0p7,4.0,0.7,5,event_any,Cox,Uno C,0.5099893879959012
+grid_x4_enc0p7,4.0,0.7,5,event_any,Cox,Harrell C,0.5099559130386664
+grid_x4_enc0p7,4.0,0.7,5,event_any,Band percentile,Uno C,0.5002742187404895
+grid_x4_enc0p7,4.0,0.7,5,event_any,Band percentile,Harrell C,0.500149167702649
+grid_x4_enc0p7,4.0,0.7,5,event_any,Band fixed,Uno C,0.49925855004047237
+grid_x4_enc0p7,4.0,0.7,5,event_any,Band fixed,Harrell C,0.49922769624918845
+grid_x4_enc0p7,4.0,0.7,5,event_any,Continuous,Uno C,0.5008635444426304
+grid_x4_enc0p7,4.0,0.7,5,event_any,Continuous,Harrell C,0.5006679894702725
+grid_x4_enc0p7,4.0,0.7,5,event_slow,Cox,Penalizer used,0.0
+grid_x4_enc0p7,4.0,0.7,5,event_slow,-,Events on test arrays (n),471.0
+grid_x4_enc0p7,4.0,0.7,5,event_slow,Cox,Uno C,0.5808573042415209
+grid_x4_enc0p7,4.0,0.7,5,event_slow,Cox,Harrell C,0.5942729148121833
+grid_x4_enc0p7,4.0,0.7,5,event_slow,Band percentile,Uno C,0.5003068542103577
+grid_x4_enc0p7,4.0,0.7,5,event_slow,Band percentile,Harrell C,0.5048667809512741
+grid_x4_enc0p7,4.0,0.7,5,event_slow,Band fixed,Uno C,0.49986052801691855
+grid_x4_enc0p7,4.0,0.7,5,event_slow,Band fixed,Harrell C,0.5007554406252724
+grid_x4_enc0p7,4.0,0.7,5,event_slow,Continuous,Uno C,0.4776895015664964
+grid_x4_enc0p7,4.0,0.7,5,event_slow,Continuous,Harrell C,0.4907194383325365

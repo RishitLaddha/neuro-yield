@@ -1,0 +1,25 @@
+config,part,feature,mean,sd,n_seeds
+original_mix,train,A_hat,107.2,3.346640106136301,5
+original_mix,train,dZdt_early,107.2,3.346640106136301,5
+original_mix,train,either feature,177.0,7.516648189186452,5
+original_mix,test,A_hat,45.6,13.08816259067712,5
+original_mix,test,dZdt_early,46.4,12.934450123604018,5
+original_mix,test,either feature,76.0,19.710403344427025,5
+calibrated,train,A_hat,106.4,2.9664793948382666,5
+calibrated,train,dZdt_early,106.4,2.9664793948382666,5
+calibrated,train,either feature,175.8,8.348652585896719,5
+calibrated,test,A_hat,46.2,13.386560424545209,5
+calibrated,test,dZdt_early,47.6,13.794926603646719,5
+calibrated,test,either feature,77.2,20.51097267318154,5
+positive_control,train,A_hat,127.6,0.8944271909999173,5
+positive_control,train,dZdt_early,127.6,0.8944271909999173,5
+positive_control,train,either feature,212.2,2.949576240750522,5
+positive_control,test,A_hat,61.4,5.683308895353129,5
+positive_control,test,dZdt_early,50.6,5.770615218501404,5
+positive_control,test,either feature,93.8,11.189280584559492,5
+positive_control_strong,train,A_hat,91.2,1.0954451150103304,5
+positive_control_strong,train,dZdt_early,91.2,1.0954451150103304,5
+positive_control_strong,train,either feature,157.6,4.037325847637271,5
+positive_control_strong,test,A_hat,46.2,2.588435821108956,5
+positive_control_strong,test,dZdt_early,34.8,5.890670590009256,5
+positive_control_strong,test,either feature,71.2,5.06951674225463,5

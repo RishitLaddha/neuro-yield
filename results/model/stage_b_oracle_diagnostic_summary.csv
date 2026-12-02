@@ -1,0 +1,13 @@
+config,endpoint,input,mean,sd,n_seeds
+positive_control,event_any,"Cox, fitted features",0.6310512791659912,0.007933341597128577,5
+positive_control,event_any,Oracle Cox (truth),0.6407473604626412,0.008990190858741372,5
+positive_control_strong,event_any,"Cox, fitted features",0.8270022551084952,0.00745159854234384,5
+positive_control_strong,event_any,Oracle Cox (truth),0.9075957736456068,0.004865888613443435,5
+original_mix,event_any,"Cox, fitted features",0.5086671373014571,0.01119196442200914,5
+original_mix,event_any,Oracle Cox (truth),0.5121894731679564,0.009255417392194579,5
+original_mix,event_slow,"Cox, fitted features",0.5468842724190675,0.011531006861696653,5
+original_mix,event_slow,Oracle Cox (truth),0.5519289944735195,0.010429357891495104,5
+calibrated,event_any,"Cox, fitted features",0.5188032982311584,0.007612206645721872,5
+calibrated,event_any,Oracle Cox (truth),0.5230781475987429,0.0056230441080785,5
+calibrated,event_slow,"Cox, fitted features",0.5721826878485057,0.010029890204449263,5
+calibrated,event_slow,Oracle Cox (truth),0.5797688983215266,0.010843417085927742,5

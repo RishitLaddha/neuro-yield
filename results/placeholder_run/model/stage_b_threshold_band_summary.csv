@@ -1,0 +1,10 @@
+config,quantity,mean,sd,n_seeds
+original_mix,Lower limit (kOhm),238.59254203796385,1.1990428045665211,5
+original_mix,Upper limit (kOhm),1029.421743774414,8.451630416779665,5
+original_mix,Test channels outside the band (%),4.970024605195853,0.29809117067852675,5
+calibrated,Lower limit (kOhm),238.54411659240722,1.1593223920393918,5
+calibrated,Upper limit (kOhm),1027.3395501708985,8.57652179230108,5
+calibrated,Test channels outside the band (%),5.005553518095726,0.3246638467514405,5
+positive_control,Lower limit (kOhm),238.5484729003906,2.443399225417435,5
+positive_control,Upper limit (kOhm),1018.8188027954102,2.6713843065645393,5
+positive_control,Test channels outside the band (%),5.133966566077147,0.22149513795999468,5

@@ -1,0 +1,59 @@
+config,quantity,mean,sd,n_seeds
+original_mix,Landmark channels (n),15240.2,474.1431218524635,5
+original_mix,Landmark arrays (n),166.6,5.319774431308154,5
+original_mix,Train arrays (n),116.4,3.8470768123342705,5
+original_mix,Test arrays (n),50.2,1.4832396974191333,5
+original_mix,Train channels (n),10623.4,320.326864312065,5
+original_mix,Test channels (n),4616.8,154.3994818644157,5
+original_mix,Primary events: any failure (n),10364.4,486.5067317108776,5
+original_mix,Primary events on test arrays (n),3188.4,95.78517630614871,5
+original_mix,Secondary events: slow failure (n),4435.0,386.2201444772139,5
+original_mix,Secondary events on test arrays (n),1220.0,102.6450193628507,5
+original_mix,Failed: abrupt_array (n),5783.0,477.77923772386754,5
+original_mix,Failed: abrupt_channel (n),146.4,14.449913494550755,5
+original_mix,Failed: slow (n),4435.0,386.2201444772139,5
+original_mix,Censored: day_365 (n),3631.6,290.3253347539619,5
+original_mix,Censored: end_of_followup (n),1237.2,240.20657776172575,5
+original_mix,Censored: array_retired (n),7.0,3.605551275463989,5
+original_mix,Fit failure rate (%),0.027707646690406568,0.016783282873666698,5
+original_mix,tau_at_bound rate (%),9.13106490777161,0.14754429171866235,5
+original_mix,"tau_at_bound, lower bound (%)",8.915442928011498,0.13057998637080687,5
+original_mix,"tau_at_bound, upper bound (%)",0.21562197976011044,0.025260906382204896,5
+original_mix,"Fit R^2, 25th percentile",0.6345629127319412,0.004628962717236712,5
+original_mix,"Fit R^2, median",0.7809610189695481,0.0019302054181690698,5
+original_mix,"Fit R^2, 75th percentile",0.8627069534579086,0.001485836376003852,5
+original_mix,"Fit rmse (kOhm), 25th percentile",45.62079095353197,0.3134059039082323,5
+original_mix,"Fit rmse (kOhm), median",63.078960200250734,0.5348787758147018,5
+original_mix,"Fit rmse (kOhm), 75th percentile",89.46102792315962,0.7276941261213176,5
+original_mix,99.9th percentile of |A_hat| (kOhm),2985.1785774948294,195.11532710362263,5
+original_mix,Channels with A_hat < 0 (%),0.4213489982239388,0.024185476572261142,5
+original_mix,Feature extraction time (s),15.092266516608651,1.2381458579642286,5
+calibrated,Landmark channels (n),15203.8,474.363995261023,5
+calibrated,Landmark arrays (n),166.6,5.319774431308154,5
+calibrated,Train arrays (n),116.4,3.8470768123342705,5
+calibrated,Test arrays (n),50.2,1.4832396974191333,5
+calibrated,Train channels (n),10592.6,318.3807469053366,5
+calibrated,Test channels (n),4611.2,156.43433127034496,5
+calibrated,Primary events: any failure (n),10345.2,483.9077391404277,5
+calibrated,Primary events on test arrays (n),3194.8,95.06155900257473,5
+calibrated,Secondary events: slow failure (n),4468.4,361.7821167498471,5
+calibrated,Secondary events on test arrays (n),1238.4,110.08769231844221,5
+calibrated,Failed: abrupt_array (n),5735.8,469.651679439135,5
+calibrated,Failed: abrupt_channel (n),141.0,14.053469322555197,5
+calibrated,Failed: slow (n),4468.4,361.7821167498471,5
+calibrated,Censored: day_365 (n),3619.2,290.2631564632342,5
+calibrated,Censored: end_of_followup (n),1227.6,233.090754857416,5
+calibrated,Censored: array_retired (n),11.8,2.8635642126552705,5
+calibrated,Fit failure rate (%),0.027778710241176025,0.016833264951091748,5
+calibrated,tau_at_bound rate (%),9.147836294582163,0.146743447114914,5
+calibrated,"tau_at_bound, lower bound (%)",8.92907888864531,0.131060610496847,5
+calibrated,"tau_at_bound, upper bound (%)",0.21875740593685014,0.02379017863029886,5
+calibrated,"Fit R^2, 25th percentile",0.6343553561006604,0.004753703734081121,5
+calibrated,"Fit R^2, median",0.7807193415342077,0.0020029391613953108,5
+calibrated,"Fit R^2, 75th percentile",0.862455980720633,0.0015650285907382552,5
+calibrated,"Fit rmse (kOhm), 25th percentile",45.58280912118378,0.3172276177113862,5
+calibrated,"Fit rmse (kOhm), median",63.03283143713968,0.5242183386713556,5
+calibrated,"Fit rmse (kOhm), 75th percentile",89.42265969086324,0.7560782090613248,5
+calibrated,99.9th percentile of |A_hat| (kOhm),2990.973212769234,190.9740931305384,5
+calibrated,Channels with A_hat < 0 (%),0.41972383973348276,0.025869703650764287,5
+calibrated,Feature extraction time (s),16.134314150200225,1.840364965175191,5

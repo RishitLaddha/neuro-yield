@@ -1,0 +1,701 @@
+config,endpoint,seed,model,metric,value
+original_mix,event_any,1,Cox,Harrell C,0.5158803723863775
+original_mix,event_any,1,Cox,Uno C,0.5161675506110355
+original_mix,event_any,1,Cox,AUC at 60 d,0.5282433235895733
+original_mix,event_any,1,Cox,AUC at 90 d,0.5215181709175457
+original_mix,event_any,1,Cox,AUC at 152 d,0.5159131429296353
+original_mix,event_any,1,Cox,AUC at 180 d,0.5117127544648072
+original_mix,event_any,1,Cox,AUC at 334 d,0.5382730999667059
+original_mix,event_any,1,RSF,Harrell C,0.5168704798169318
+original_mix,event_any,1,RSF,Uno C,0.5166543911155922
+original_mix,event_any,1,RSF,AUC at 60 d,0.5353178808905252
+original_mix,event_any,1,RSF,AUC at 90 d,0.5205219370826932
+original_mix,event_any,1,RSF,AUC at 152 d,0.5235466732448502
+original_mix,event_any,1,RSF,AUC at 180 d,0.5183694409130153
+original_mix,event_any,1,RSF,AUC at 334 d,0.5269127946963463
+original_mix,event_any,1,Band percentile,Harrell C,0.49871162277413916
+original_mix,event_any,1,Band percentile,Uno C,0.4987726869513876
+original_mix,event_any,1,Band percentile,AUC at 60 d,0.4943516778097409
+original_mix,event_any,1,Band percentile,AUC at 90 d,0.4991374804183205
+original_mix,event_any,1,Band percentile,AUC at 152 d,0.4971829728027126
+original_mix,event_any,1,Band percentile,AUC at 180 d,0.49770305695864847
+original_mix,event_any,1,Band percentile,AUC at 334 d,0.4978868315009767
+original_mix,event_any,1,Band fixed,Harrell C,0.4999982008950384
+original_mix,event_any,1,Band fixed,Uno C,0.5000172991928392
+original_mix,event_any,1,Band fixed,AUC at 60 d,0.4999437801537821
+original_mix,event_any,1,Band fixed,AUC at 90 d,0.500121660929304
+original_mix,event_any,1,Band fixed,AUC at 152 d,0.5003585356688489
+original_mix,event_any,1,Band fixed,AUC at 180 d,0.5001959697740301
+original_mix,event_any,1,Band fixed,AUC at 334 d,0.5004459584176384
+original_mix,event_any,1,Continuous,Harrell C,0.5037725050312243
+original_mix,event_any,1,Continuous,Uno C,0.5042702166377134
+original_mix,event_any,1,Continuous,AUC at 60 d,0.49718219121510954
+original_mix,event_any,1,Continuous,AUC at 90 d,0.5023704629787371
+original_mix,event_any,1,Continuous,AUC at 152 d,0.5035339003856854
+original_mix,event_any,1,Continuous,AUC at 180 d,0.5072297322899256
+original_mix,event_any,1,Continuous,AUC at 334 d,0.5116742323935015
+original_mix,event_slow,1,Cox,Harrell C,0.5566653082829276
+original_mix,event_slow,1,Cox,Uno C,0.5494153027242654
+original_mix,event_slow,1,Cox,AUC at 60 d,0.5871909901564716
+original_mix,event_slow,1,Cox,AUC at 90 d,0.5785882242576481
+original_mix,event_slow,1,Cox,AUC at 152 d,0.5646014772390844
+original_mix,event_slow,1,Cox,AUC at 180 d,0.5627847129809809
+original_mix,event_slow,1,Cox,AUC at 334 d,0.5595360499590623
+original_mix,event_slow,1,RSF,Harrell C,0.5357593649306616
+original_mix,event_slow,1,RSF,Uno C,0.5291003980318713
+original_mix,event_slow,1,RSF,AUC at 60 d,0.581987659976027
+original_mix,event_slow,1,RSF,AUC at 90 d,0.5496509001356733
+original_mix,event_slow,1,RSF,AUC at 152 d,0.542550596454012
+original_mix,event_slow,1,RSF,AUC at 180 d,0.5478374603765284
+original_mix,event_slow,1,RSF,AUC at 334 d,0.5306435858491648
+original_mix,event_slow,1,Band percentile,Harrell C,0.5022296749657997
+original_mix,event_slow,1,Band percentile,Uno C,0.5023053055417707
+original_mix,event_slow,1,Band percentile,AUC at 60 d,0.4876548930641786
+original_mix,event_slow,1,Band percentile,AUC at 90 d,0.4999125240541613
+original_mix,event_slow,1,Band percentile,AUC at 152 d,0.5050102461433638
+original_mix,event_slow,1,Band percentile,AUC at 180 d,0.5033819464959242
+original_mix,event_slow,1,Band percentile,AUC at 334 d,0.5016543039543531
+original_mix,event_slow,1,Band fixed,Harrell C,0.5001169300434695
+original_mix,event_slow,1,Band fixed,Uno C,0.5001395577004574
+original_mix,event_slow,1,Band fixed,AUC at 60 d,0.49923586347427407
+original_mix,event_slow,1,Band fixed,AUC at 90 d,0.5013181120685846
+original_mix,event_slow,1,Band fixed,AUC at 152 d,0.50028680733552
+original_mix,event_slow,1,Band fixed,AUC at 180 d,0.5000019986776684
+original_mix,event_slow,1,Band fixed,AUC at 334 d,0.5005652256263358
+original_mix,event_slow,1,Continuous,Harrell C,0.5133750917431033
+original_mix,event_slow,1,Continuous,Uno C,0.51825710391302
+original_mix,event_slow,1,Continuous,AUC at 60 d,0.49067621366238245
+original_mix,event_slow,1,Continuous,AUC at 90 d,0.4904410633964773
+original_mix,event_slow,1,Continuous,AUC at 152 d,0.5168955134110857
+original_mix,event_slow,1,Continuous,AUC at 180 d,0.5221595963396266
+original_mix,event_slow,1,Continuous,AUC at 334 d,0.5247448658892068
+original_mix,event_any,2,Cox,Harrell C,0.4900826071718815
+original_mix,event_any,2,Cox,Uno C,0.4907976429920541
+original_mix,event_any,2,Cox,AUC at 60 d,0.49039651225587
+original_mix,event_any,2,Cox,AUC at 90 d,0.47556259394693506
+original_mix,event_any,2,Cox,AUC at 152 d,0.492925551359583
+original_mix,event_any,2,Cox,AUC at 180 d,0.48678251767891323
+original_mix,event_any,2,Cox,AUC at 334 d,0.5069701209397941
+original_mix,event_any,2,RSF,Harrell C,0.49980862112529856
+original_mix,event_any,2,RSF,Uno C,0.5000995225442705
+original_mix,event_any,2,RSF,AUC at 60 d,0.4931871811095976
+original_mix,event_any,2,RSF,AUC at 90 d,0.49566707490303485
+original_mix,event_any,2,RSF,AUC at 152 d,0.5062906414037998
+original_mix,event_any,2,RSF,AUC at 180 d,0.49998559604465076
+original_mix,event_any,2,RSF,AUC at 334 d,0.511772781825195
+original_mix,event_any,2,Band percentile,Harrell C,0.5006099444822513
+original_mix,event_any,2,Band percentile,Uno C,0.5004766639763015
+original_mix,event_any,2,Band percentile,AUC at 60 d,0.5021732909892556
+original_mix,event_any,2,Band percentile,AUC at 90 d,0.5002133995792918
+original_mix,event_any,2,Band percentile,AUC at 152 d,0.5014163519908872
+original_mix,event_any,2,Band percentile,AUC at 180 d,0.5017079155804003
+original_mix,event_any,2,Band percentile,AUC at 334 d,0.49611110800662345
+original_mix,event_any,2,Band fixed,Harrell C,0.5002721627865594
+original_mix,event_any,2,Band fixed,Uno C,0.5002685858084863
+original_mix,event_any,2,Band fixed,AUC at 60 d,0.5000448360913406
+original_mix,event_any,2,Band fixed,AUC at 90 d,0.5000152272890422
+original_mix,event_any,2,Band fixed,AUC at 152 d,0.5003246214766006
+original_mix,event_any,2,Band fixed,AUC at 180 d,0.5006068345451421
+original_mix,event_any,2,Band fixed,AUC at 334 d,0.5001858921581278
+original_mix,event_any,2,Continuous,Harrell C,0.4911522876493104
+original_mix,event_any,2,Continuous,Uno C,0.49126855633244093
+original_mix,event_any,2,Continuous,AUC at 60 d,0.4914557019417555
+original_mix,event_any,2,Continuous,AUC at 90 d,0.49183773800796604
+original_mix,event_any,2,Continuous,AUC at 152 d,0.4862199591088481
+original_mix,event_any,2,Continuous,AUC at 180 d,0.4796741148481186
+original_mix,event_any,2,Continuous,AUC at 334 d,0.4898730421805011
+original_mix,event_slow,2,Cox,Harrell C,0.5336762326336828
+original_mix,event_slow,2,Cox,Uno C,0.5314921390481513
+original_mix,event_slow,2,Cox,AUC at 60 d,0.5548203301406647
+original_mix,event_slow,2,Cox,AUC at 90 d,0.5374043848566497
+original_mix,event_slow,2,Cox,AUC at 152 d,0.5453863475971796
+original_mix,event_slow,2,Cox,AUC at 180 d,0.5295410328866919
+original_mix,event_slow,2,Cox,AUC at 334 d,0.5419469952938099
+original_mix,event_slow,2,RSF,Harrell C,0.5185444944569348
+original_mix,event_slow,2,RSF,Uno C,0.5165176721195622
+original_mix,event_slow,2,RSF,AUC at 60 d,0.5324557208921508
+original_mix,event_slow,2,RSF,AUC at 90 d,0.5288534223718981
+original_mix,event_slow,2,RSF,AUC at 152 d,0.5302285426700144
+original_mix,event_slow,2,RSF,AUC at 180 d,0.508418141745902
+original_mix,event_slow,2,RSF,AUC at 334 d,0.5201922916207693
+original_mix,event_slow,2,Band percentile,Harrell C,0.507584325676196
+original_mix,event_slow,2,Band percentile,Uno C,0.5047241599996174
+original_mix,event_slow,2,Band percentile,AUC at 60 d,0.5151271005739259
+original_mix,event_slow,2,Band percentile,AUC at 90 d,0.5168669212242227
+original_mix,event_slow,2,Band percentile,AUC at 152 d,0.5103906057991027
+original_mix,event_slow,2,Band percentile,AUC at 180 d,0.5083699222715117
+original_mix,event_slow,2,Band percentile,AUC at 334 d,0.4995228044674506
+original_mix,event_slow,2,Band fixed,Harrell C,0.5003988145162395
+original_mix,event_slow,2,Band fixed,Uno C,0.5002538187850246
+original_mix,event_slow,2,Band fixed,AUC at 60 d,0.4988724226804124
+original_mix,event_slow,2,Band fixed,AUC at 90 d,0.5003800286398276
+original_mix,event_slow,2,Band fixed,AUC at 152 d,0.5015332237713863
+original_mix,event_slow,2,Band fixed,AUC at 180 d,0.5012579259014628
+original_mix,event_slow,2,Band fixed,AUC at 334 d,0.5000542972292319
+original_mix,event_slow,2,Continuous,Harrell C,0.48953149949691527
+original_mix,event_slow,2,Continuous,Uno C,0.4877179212762138
+original_mix,event_slow,2,Continuous,AUC at 60 d,0.504415052354751
+original_mix,event_slow,2,Continuous,AUC at 90 d,0.5102148211728825
+original_mix,event_slow,2,Continuous,AUC at 152 d,0.48762012564812884
+original_mix,event_slow,2,Continuous,AUC at 180 d,0.4741995631956428
+original_mix,event_slow,2,Continuous,AUC at 334 d,0.48832914295182916
+original_mix,event_any,3,Cox,Harrell C,0.5142098546644954
+original_mix,event_any,3,Cox,Uno C,0.5144258371618671
+original_mix,event_any,3,Cox,AUC at 60 d,0.5291393576788752
+original_mix,event_any,3,Cox,AUC at 90 d,0.5249176840869697
+original_mix,event_any,3,Cox,AUC at 152 d,0.5221855273531855
+original_mix,event_any,3,Cox,AUC at 180 d,0.5228260531653238
+original_mix,event_any,3,Cox,AUC at 334 d,0.522824562284611
+original_mix,event_any,3,RSF,Harrell C,0.5056992855151055
+original_mix,event_any,3,RSF,Uno C,0.505729029738612
+original_mix,event_any,3,RSF,AUC at 60 d,0.5082000444148413
+original_mix,event_any,3,RSF,AUC at 90 d,0.5177092001029564
+original_mix,event_any,3,RSF,AUC at 152 d,0.5165161160963769
+original_mix,event_any,3,RSF,AUC at 180 d,0.5130631657895498
+original_mix,event_any,3,RSF,AUC at 334 d,0.5025159798407682
+original_mix,event_any,3,Band percentile,Harrell C,0.5018438941494446
+original_mix,event_any,3,Band percentile,Uno C,0.5019308205725552
+original_mix,event_any,3,Band percentile,AUC at 60 d,0.5043920355361025
+original_mix,event_any,3,Band percentile,AUC at 90 d,0.5024052857547436
+original_mix,event_any,3,Band percentile,AUC at 152 d,0.5003732552789807
+original_mix,event_any,3,Band percentile,AUC at 180 d,0.5014964916076666
+original_mix,event_any,3,Band percentile,AUC at 334 d,0.5057919646769303
+original_mix,event_any,3,Band fixed,Harrell C,0.5007055682863748
+original_mix,event_any,3,Band fixed,Uno C,0.5006806274470512
+original_mix,event_any,3,Band fixed,AUC at 60 d,0.5011063979887902
+original_mix,event_any,3,Band fixed,AUC at 90 d,0.5010495856748264
+original_mix,event_any,3,Band fixed,AUC at 152 d,0.5010416083398418
+original_mix,event_any,3,Band fixed,AUC at 180 d,0.5009883389035521
+original_mix,event_any,3,Band fixed,AUC at 334 d,0.5007410830726734
+original_mix,event_any,3,Continuous,Harrell C,0.5013776992921817
+original_mix,event_any,3,Continuous,Uno C,0.5014775711535231
+original_mix,event_any,3,Continuous,AUC at 60 d,0.4979847229694145
+original_mix,event_any,3,Continuous,AUC at 90 d,0.5002985215860571
+original_mix,event_any,3,Continuous,AUC at 152 d,0.5089433418957918
+original_mix,event_any,3,Continuous,AUC at 180 d,0.5097958080666896
+original_mix,event_any,3,Continuous,AUC at 334 d,0.5075153673054487
+original_mix,event_slow,3,Cox,Harrell C,0.5488441035550742
+original_mix,event_slow,3,Cox,Uno C,0.5439254467902553
+original_mix,event_slow,3,Cox,AUC at 60 d,0.5820734748244509
+original_mix,event_slow,3,Cox,AUC at 90 d,0.5605675930370102
+original_mix,event_slow,3,Cox,AUC at 152 d,0.5633371601083428
+original_mix,event_slow,3,Cox,AUC at 180 d,0.5600175747784275
+original_mix,event_slow,3,Cox,AUC at 334 d,0.5547915858775008
+original_mix,event_slow,3,RSF,Harrell C,0.5310061677032339
+original_mix,event_slow,3,RSF,Uno C,0.5249806965677897
+original_mix,event_slow,3,RSF,AUC at 60 d,0.563031648515278
+original_mix,event_slow,3,RSF,AUC at 90 d,0.5472958229031745
+original_mix,event_slow,3,RSF,AUC at 152 d,0.5486150981609391
+original_mix,event_slow,3,RSF,AUC at 180 d,0.5424732642589535
+original_mix,event_slow,3,RSF,AUC at 334 d,0.525147730806026
+original_mix,event_slow,3,Band percentile,Harrell C,0.5106489631642419
+original_mix,event_slow,3,Band percentile,Uno C,0.5095736404592692
+original_mix,event_slow,3,Band percentile,AUC at 60 d,0.521612362595846
+original_mix,event_slow,3,Band percentile,AUC at 90 d,0.5127979953854556
+original_mix,event_slow,3,Band percentile,AUC at 152 d,0.5075438946997011
+original_mix,event_slow,3,Band percentile,AUC at 180 d,0.5082580737434809
+original_mix,event_slow,3,Band percentile,AUC at 334 d,0.5125477053847686
+original_mix,event_slow,3,Band fixed,Harrell C,0.5011151168484359
+original_mix,event_slow,3,Band fixed,Uno C,0.5007339928666166
+original_mix,event_slow,3,Band fixed,AUC at 60 d,0.5023054715886831
+original_mix,event_slow,3,Band fixed,AUC at 90 d,0.501220369775343
+original_mix,event_slow,3,Band fixed,AUC at 152 d,0.5019114394733524
+original_mix,event_slow,3,Band fixed,AUC at 180 d,0.5014724251944018
+original_mix,event_slow,3,Band fixed,AUC at 334 d,0.5006892335922675
+original_mix,event_slow,3,Continuous,Harrell C,0.517063554354875
+original_mix,event_slow,3,Continuous,Uno C,0.5133454781732208
+original_mix,event_slow,3,Continuous,AUC at 60 d,0.5425253633888442
+original_mix,event_slow,3,Continuous,AUC at 90 d,0.5173159771625335
+original_mix,event_slow,3,Continuous,AUC at 152 d,0.5268927229770404
+original_mix,event_slow,3,Continuous,AUC at 180 d,0.5211736604424374
+original_mix,event_slow,3,Continuous,AUC at 334 d,0.5169031560982615
+original_mix,event_any,4,Cox,Harrell C,0.5168690000332289
+original_mix,event_any,4,Cox,Uno C,0.5173805822717646
+original_mix,event_any,4,Cox,AUC at 60 d,0.49789725784676264
+original_mix,event_any,4,Cox,AUC at 90 d,0.5092467985765883
+original_mix,event_any,4,Cox,AUC at 152 d,0.5299467236117308
+original_mix,event_any,4,Cox,AUC at 180 d,0.5352582219613857
+original_mix,event_any,4,Cox,AUC at 334 d,0.5388438313288552
+original_mix,event_any,4,RSF,Harrell C,0.5123097104455577
+original_mix,event_any,4,RSF,Uno C,0.5124151056502185
+original_mix,event_any,4,RSF,AUC at 60 d,0.5079645931972807
+original_mix,event_any,4,RSF,AUC at 90 d,0.5122585057493374
+original_mix,event_any,4,RSF,AUC at 152 d,0.5181868416199109
+original_mix,event_any,4,RSF,AUC at 180 d,0.5210602537049522
+original_mix,event_any,4,RSF,AUC at 334 d,0.5188137155634864
+original_mix,event_any,4,Band percentile,Harrell C,0.4965996570092301
+original_mix,event_any,4,Band percentile,Uno C,0.4966439242589136
+original_mix,event_any,4,Band percentile,AUC at 60 d,0.49552815589763227
+original_mix,event_any,4,Band percentile,AUC at 90 d,0.49603121924089755
+original_mix,event_any,4,Band percentile,AUC at 152 d,0.4947704864751911
+original_mix,event_any,4,Band percentile,AUC at 180 d,0.4941236999299633
+original_mix,event_any,4,Band percentile,AUC at 334 d,0.49662654171915616
+original_mix,event_any,4,Band fixed,Harrell C,0.5003229028306928
+original_mix,event_any,4,Band fixed,Uno C,0.5003356707699866
+original_mix,event_any,4,Band fixed,AUC at 60 d,0.5003915173021575
+original_mix,event_any,4,Band fixed,AUC at 90 d,0.5005915160093607
+original_mix,event_any,4,Band fixed,AUC at 152 d,0.500616905253608
+original_mix,event_any,4,Band fixed,AUC at 180 d,0.5005479321166494
+original_mix,event_any,4,Band fixed,AUC at 334 d,0.5007598718901378
+original_mix,event_any,4,Continuous,Harrell C,0.4974894091585944
+original_mix,event_any,4,Continuous,Uno C,0.49724004316478065
+original_mix,event_any,4,Continuous,AUC at 60 d,0.5050075083465619
+original_mix,event_any,4,Continuous,AUC at 90 d,0.49892230335708215
+original_mix,event_any,4,Continuous,AUC at 152 d,0.4920306954660671
+original_mix,event_any,4,Continuous,AUC at 180 d,0.4903067528629459
+original_mix,event_any,4,Continuous,AUC at 334 d,0.49593906979162794
+original_mix,event_slow,4,Cox,Harrell C,0.5589496341220462
+original_mix,event_slow,4,Cox,Uno C,0.5543800233355789
+original_mix,event_slow,4,Cox,AUC at 60 d,0.574203646160006
+original_mix,event_slow,4,Cox,AUC at 90 d,0.578047231789073
+original_mix,event_slow,4,Cox,AUC at 152 d,0.5710457867548864
+original_mix,event_slow,4,Cox,AUC at 180 d,0.5707180829158884
+original_mix,event_slow,4,Cox,AUC at 334 d,0.5590305301306513
+original_mix,event_slow,4,RSF,Harrell C,0.5523691018130262
+original_mix,event_slow,4,RSF,Uno C,0.5472358275692318
+original_mix,event_slow,4,RSF,AUC at 60 d,0.5705250635009329
+original_mix,event_slow,4,RSF,AUC at 90 d,0.5705639598331427
+original_mix,event_slow,4,RSF,AUC at 152 d,0.5579922084920156
+original_mix,event_slow,4,RSF,AUC at 180 d,0.554656169521131
+original_mix,event_slow,4,RSF,AUC at 334 d,0.5549201554169996
+original_mix,event_slow,4,Band percentile,Harrell C,0.4937629668320088
+original_mix,event_slow,4,Band percentile,Uno C,0.49415376398695326
+original_mix,event_slow,4,Band percentile,AUC at 60 d,0.49329652624183656
+original_mix,event_slow,4,Band percentile,AUC at 90 d,0.49283404496613065
+original_mix,event_slow,4,Band percentile,AUC at 152 d,0.49010554309623217
+original_mix,event_slow,4,Band percentile,AUC at 180 d,0.49000526321323423
+original_mix,event_slow,4,Band percentile,AUC at 334 d,0.49517317713115405
+original_mix,event_slow,4,Band fixed,Harrell C,0.5002449311170318
+original_mix,event_slow,4,Band fixed,Uno C,0.5003345980438005
+original_mix,event_slow,4,Band fixed,AUC at 60 d,0.49957805907173
+original_mix,event_slow,4,Band fixed,AUC at 90 d,0.4996812240994581
+original_mix,event_slow,4,Band fixed,AUC at 152 d,0.5005066756673104
+original_mix,event_slow,4,Band fixed,AUC at 180 d,0.5003514643484861
+original_mix,event_slow,4,Band fixed,AUC at 334 d,0.5007817584817504
+original_mix,event_slow,4,Continuous,Harrell C,0.49886914782136377
+original_mix,event_slow,4,Continuous,Uno C,0.49677012569392337
+original_mix,event_slow,4,Continuous,AUC at 60 d,0.521590761664052
+original_mix,event_slow,4,Continuous,AUC at 90 d,0.4997103834196399
+original_mix,event_slow,4,Continuous,AUC at 152 d,0.49092553034151976
+original_mix,event_slow,4,Continuous,AUC at 180 d,0.4889154435872334
+original_mix,event_slow,4,Continuous,AUC at 334 d,0.49953690794557115
+original_mix,event_any,5,Cox,Harrell C,0.5062938522513019
+original_mix,event_any,5,Cox,Uno C,0.5066920378227517
+original_mix,event_any,5,Cox,AUC at 60 d,0.49167100023456867
+original_mix,event_any,5,Cox,AUC at 90 d,0.5045564560285922
+original_mix,event_any,5,Cox,AUC at 152 d,0.5001592919257227
+original_mix,event_any,5,Cox,AUC at 180 d,0.5113994955372553
+original_mix,event_any,5,Cox,AUC at 334 d,0.5329149510799738
+original_mix,event_any,5,RSF,Harrell C,0.5093287571400479
+original_mix,event_any,5,RSF,Uno C,0.5096475857015291
+original_mix,event_any,5,RSF,AUC at 60 d,0.49990754892072475
+original_mix,event_any,5,RSF,AUC at 90 d,0.5071198535756523
+original_mix,event_any,5,RSF,AUC at 152 d,0.5097377174907491
+original_mix,event_any,5,RSF,AUC at 180 d,0.515015977724296
+original_mix,event_any,5,RSF,AUC at 334 d,0.5291983844706107
+original_mix,event_any,5,Band percentile,Harrell C,0.4968954446012613
+original_mix,event_any,5,Band percentile,Uno C,0.49681744588929133
+original_mix,event_any,5,Band percentile,AUC at 60 d,0.49688090144379654
+original_mix,event_any,5,Band percentile,AUC at 90 d,0.49947517690499676
+original_mix,event_any,5,Band percentile,AUC at 152 d,0.4989078642482134
+original_mix,event_any,5,Band percentile,AUC at 180 d,0.4954078670124879
+original_mix,event_any,5,Band percentile,AUC at 334 d,0.4923788209254912
+original_mix,event_any,5,Band fixed,Harrell C,0.4997150713720384
+original_mix,event_any,5,Band fixed,Uno C,0.4996984488621206
+original_mix,event_any,5,Band fixed,AUC at 60 d,0.4999319357173782
+original_mix,event_any,5,Band fixed,AUC at 90 d,0.49954106132942155
+original_mix,event_any,5,Band fixed,AUC at 152 d,0.49931160665515595
+original_mix,event_any,5,Band fixed,AUC at 180 d,0.4995739711531097
+original_mix,event_any,5,Band fixed,AUC at 334 d,0.4989111274357161
+original_mix,event_any,5,Continuous,Harrell C,0.4967836555327231
+original_mix,event_any,5,Continuous,Uno C,0.496800515858782
+original_mix,event_any,5,Continuous,AUC at 60 d,0.49067785646500794
+original_mix,event_any,5,Continuous,AUC at 90 d,0.4996931767513242
+original_mix,event_any,5,Continuous,AUC at 152 d,0.5036386551153604
+original_mix,event_any,5,Continuous,AUC at 180 d,0.49961496922950954
+original_mix,event_any,5,Continuous,AUC at 334 d,0.4953363472123282
+original_mix,event_slow,5,Cox,Harrell C,0.5362860835016066
+original_mix,event_slow,5,Cox,Uno C,0.5349780653890719
+original_mix,event_slow,5,Cox,AUC at 60 d,0.5488697639597382
+original_mix,event_slow,5,Cox,AUC at 90 d,0.5455822886296194
+original_mix,event_slow,5,Cox,AUC at 152 d,0.5314727999760439
+original_mix,event_slow,5,Cox,AUC at 180 d,0.5444897933636461
+original_mix,event_slow,5,Cox,AUC at 334 d,0.5531796354255846
+original_mix,event_slow,5,RSF,Harrell C,0.5322134473070205
+original_mix,event_slow,5,RSF,Uno C,0.5278395218629405
+original_mix,event_slow,5,RSF,AUC at 60 d,0.5665408838816928
+original_mix,event_slow,5,RSF,AUC at 90 d,0.5596570266107335
+original_mix,event_slow,5,RSF,AUC at 152 d,0.5303792654382208
+original_mix,event_slow,5,RSF,AUC at 180 d,0.5248741982130931
+original_mix,event_slow,5,RSF,AUC at 334 d,0.53990732242245
+original_mix,event_slow,5,Band percentile,Harrell C,0.49667779461466066
+original_mix,event_slow,5,Band percentile,Uno C,0.49507882301246176
+original_mix,event_slow,5,Band percentile,AUC at 60 d,0.5043629698214381
+original_mix,event_slow,5,Band percentile,AUC at 90 d,0.5005944611327562
+original_mix,event_slow,5,Band percentile,AUC at 152 d,0.49546439327423514
+original_mix,event_slow,5,Band percentile,AUC at 180 d,0.4928419528954948
+original_mix,event_slow,5,Band percentile,AUC at 334 d,0.49164505401159136
+original_mix,event_slow,5,Band fixed,Harrell C,0.4995979343187155
+original_mix,event_slow,5,Band fixed,Uno C,0.49954389633731516
+original_mix,event_slow,5,Band fixed,AUC at 60 d,0.4994175888177053
+original_mix,event_slow,5,Band fixed,AUC at 90 d,0.49924328414680286
+original_mix,event_slow,5,Band fixed,AUC at 152 d,0.49908045977011495
+original_mix,event_slow,5,Band fixed,AUC at 180 d,0.4998955393344476
+original_mix,event_slow,5,Band fixed,AUC at 334 d,0.49898336908404495
+original_mix,event_slow,5,Continuous,Harrell C,0.4986953519417225
+original_mix,event_slow,5,Continuous,Uno C,0.4952220579665473
+original_mix,event_slow,5,Continuous,AUC at 60 d,0.5078326372485875
+original_mix,event_slow,5,Continuous,AUC at 90 d,0.5053862326718869
+original_mix,event_slow,5,Continuous,AUC at 152 d,0.5064155227228593
+original_mix,event_slow,5,Continuous,AUC at 180 d,0.5020484978090664
+original_mix,event_slow,5,Continuous,AUC at 334 d,0.492681865853576
+calibrated,event_any,1,Cox,Harrell C,0.5235133479756465
+calibrated,event_any,1,Cox,Uno C,0.5237125372786885
+calibrated,event_any,1,Cox,AUC at 60 d,0.5381824010833314
+calibrated,event_any,1,Cox,AUC at 90 d,0.5275277680852599
+calibrated,event_any,1,Cox,AUC at 152 d,0.5254867519754731
+calibrated,event_any,1,Cox,AUC at 180 d,0.5251087368024103
+calibrated,event_any,1,Cox,AUC at 334 d,0.5489349975087132
+calibrated,event_any,1,RSF,Harrell C,0.5229202197546876
+calibrated,event_any,1,RSF,Uno C,0.5227734413961971
+calibrated,event_any,1,RSF,AUC at 60 d,0.5414471310088163
+calibrated,event_any,1,RSF,AUC at 90 d,0.5253698832285002
+calibrated,event_any,1,RSF,AUC at 152 d,0.5301766275356675
+calibrated,event_any,1,RSF,AUC at 180 d,0.530164513206048
+calibrated,event_any,1,RSF,AUC at 334 d,0.5403421843158339
+calibrated,event_any,1,Band percentile,Harrell C,0.4991007903467632
+calibrated,event_any,1,Band percentile,Uno C,0.4991317822247384
+calibrated,event_any,1,Band percentile,AUC at 60 d,0.4948795270157519
+calibrated,event_any,1,Band percentile,AUC at 90 d,0.4990575809126718
+calibrated,event_any,1,Band percentile,AUC at 152 d,0.49709148913931717
+calibrated,event_any,1,Band percentile,AUC at 180 d,0.4991723913033456
+calibrated,event_any,1,Band percentile,AUC at 334 d,0.49834345767684934
+calibrated,event_any,1,Band fixed,Harrell C,0.4999946550284456
+calibrated,event_any,1,Band fixed,Uno C,0.500013586082834
+calibrated,event_any,1,Band fixed,AUC at 60 d,0.4999337037028017
+calibrated,event_any,1,Band fixed,AUC at 90 d,0.5001192886700432
+calibrated,event_any,1,Band fixed,AUC at 152 d,0.5003566844831745
+calibrated,event_any,1,Band fixed,AUC at 180 d,0.5001997622031196
+calibrated,event_any,1,Band fixed,AUC at 334 d,0.5004445780687774
+calibrated,event_any,1,Continuous,Harrell C,0.5041792768907973
+calibrated,event_any,1,Continuous,Uno C,0.504462577339898
+calibrated,event_any,1,Continuous,AUC at 60 d,0.4985594779969767
+calibrated,event_any,1,Continuous,AUC at 90 d,0.5075789171904147
+calibrated,event_any,1,Continuous,AUC at 152 d,0.5041040246186417
+calibrated,event_any,1,Continuous,AUC at 180 d,0.5097984018355306
+calibrated,event_any,1,Continuous,AUC at 334 d,0.509330020927109
+calibrated,event_slow,1,Cox,Harrell C,0.5814561280652696
+calibrated,event_slow,1,Cox,Uno C,0.5726152182115318
+calibrated,event_slow,1,Cox,AUC at 60 d,0.6284448137423558
+calibrated,event_slow,1,Cox,AUC at 90 d,0.6069296856731915
+calibrated,event_slow,1,Cox,AUC at 152 d,0.5944660724388633
+calibrated,event_slow,1,Cox,AUC at 180 d,0.5911489212658572
+calibrated,event_slow,1,Cox,AUC at 334 d,0.5853504773672302
+calibrated,event_slow,1,RSF,Harrell C,0.5653318287744145
+calibrated,event_slow,1,RSF,Uno C,0.5580132580767502
+calibrated,event_slow,1,RSF,AUC at 60 d,0.6040164614182377
+calibrated,event_slow,1,RSF,AUC at 90 d,0.5796494219325029
+calibrated,event_slow,1,RSF,AUC at 152 d,0.578841989787982
+calibrated,event_slow,1,RSF,AUC at 180 d,0.5788655027759331
+calibrated,event_slow,1,RSF,AUC at 334 d,0.5647319303031755
+calibrated,event_slow,1,Band percentile,Harrell C,0.503248843920109
+calibrated,event_slow,1,Band percentile,Uno C,0.5032400908319078
+calibrated,event_slow,1,Band percentile,AUC at 60 d,0.4899441855937001
+calibrated,event_slow,1,Band percentile,AUC at 90 d,0.49911294774406995
+calibrated,event_slow,1,Band percentile,AUC at 152 d,0.5043171631179321
+calibrated,event_slow,1,Band percentile,AUC at 180 d,0.5065809669314332
+calibrated,event_slow,1,Band percentile,AUC at 334 d,0.5024154422412194
+calibrated,event_slow,1,Band fixed,Harrell C,0.5001011934991509
+calibrated,event_slow,1,Band fixed,Uno C,0.5001296108366798
+calibrated,event_slow,1,Band fixed,AUC at 60 d,0.4992337164750958
+calibrated,event_slow,1,Band fixed,AUC at 90 d,0.501286062709128
+calibrated,event_slow,1,Band fixed,AUC at 152 d,0.5002733721840589
+calibrated,event_slow,1,Band fixed,AUC at 180 d,0.5000020863060822
+calibrated,event_slow,1,Band fixed,AUC at 334 d,0.5005573003256628
+calibrated,event_slow,1,Continuous,Harrell C,0.5161943959761753
+calibrated,event_slow,1,Continuous,Uno C,0.5191797255418055
+calibrated,event_slow,1,Continuous,AUC at 60 d,0.4987645200236963
+calibrated,event_slow,1,Continuous,AUC at 90 d,0.5072270642715178
+calibrated,event_slow,1,Continuous,AUC at 152 d,0.5209015148256904
+calibrated,event_slow,1,Continuous,AUC at 180 d,0.5306898386529888
+calibrated,event_slow,1,Continuous,AUC at 334 d,0.5230001247595916
+calibrated,event_any,2,Cox,Harrell C,0.5064596336784886
+calibrated,event_any,2,Cox,Uno C,0.5069540808812706
+calibrated,event_any,2,Cox,AUC at 60 d,0.50873282314153
+calibrated,event_any,2,Cox,AUC at 90 d,0.49776351768535876
+calibrated,event_any,2,Cox,AUC at 152 d,0.5194154226209801
+calibrated,event_any,2,Cox,AUC at 180 d,0.5157446738536476
+calibrated,event_any,2,Cox,AUC at 334 d,0.5311606743956377
+calibrated,event_any,2,RSF,Harrell C,0.5065583882149528
+calibrated,event_any,2,RSF,Uno C,0.5067708854097146
+calibrated,event_any,2,RSF,AUC at 60 d,0.5005347086852935
+calibrated,event_any,2,RSF,AUC at 90 d,0.5006131921900259
+calibrated,event_any,2,RSF,AUC at 152 d,0.5199977447802044
+calibrated,event_any,2,RSF,AUC at 180 d,0.5164247596030266
+calibrated,event_any,2,RSF,AUC at 334 d,0.5252421688759792
+calibrated,event_any,2,Band percentile,Harrell C,0.5020708386873556
+calibrated,event_any,2,Band percentile,Uno C,0.5019132570391788
+calibrated,event_any,2,Band percentile,AUC at 60 d,0.5056308609887774
+calibrated,event_any,2,Band percentile,AUC at 90 d,0.5022865033125862
+calibrated,event_any,2,Band percentile,AUC at 152 d,0.5040935917962197
+calibrated,event_any,2,Band percentile,AUC at 180 d,0.5033707483637467
+calibrated,event_any,2,Band percentile,AUC at 334 d,0.4972502642926834
+calibrated,event_any,2,Band fixed,Harrell C,0.5002138717976471
+calibrated,event_any,2,Band fixed,Uno C,0.5002117157297263
+calibrated,event_any,2,Band fixed,AUC at 60 d,0.5001824978541461
+calibrated,event_any,2,Band fixed,AUC at 90 d,0.5001819241947
+calibrated,event_any,2,Band fixed,AUC at 152 d,0.5000946326395834
+calibrated,event_any,2,Band fixed,AUC at 180 d,0.5003867710791423
+calibrated,event_any,2,Band fixed,AUC at 334 d,0.5000235738264351
+calibrated,event_any,2,Continuous,Harrell C,0.4927550133538336
+calibrated,event_any,2,Continuous,Uno C,0.4927759348019289
+calibrated,event_any,2,Continuous,AUC at 60 d,0.49694667051717084
+calibrated,event_any,2,Continuous,AUC at 90 d,0.49311591452846837
+calibrated,event_any,2,Continuous,AUC at 152 d,0.4875365643190558
+calibrated,event_any,2,Continuous,AUC at 180 d,0.4828100204324287
+calibrated,event_any,2,Continuous,AUC at 334 d,0.4883168519184426
+calibrated,event_slow,2,Cox,Harrell C,0.5752017199159668
+calibrated,event_slow,2,Cox,Uno C,0.5663337687789632
+calibrated,event_slow,2,Cox,AUC at 60 d,0.6254166711529968
+calibrated,event_slow,2,Cox,AUC at 90 d,0.5984456757463911
+calibrated,event_slow,2,Cox,AUC at 152 d,0.5994037899732659
+calibrated,event_slow,2,Cox,AUC at 180 d,0.5840772347709999
+calibrated,event_slow,2,Cox,AUC at 334 d,0.5765159513849978
+calibrated,event_slow,2,RSF,Harrell C,0.5535392236886905
+calibrated,event_slow,2,RSF,Uno C,0.5467765954082963
+calibrated,event_slow,2,RSF,AUC at 60 d,0.579690714859219
+calibrated,event_slow,2,RSF,AUC at 90 d,0.5709592821009111
+calibrated,event_slow,2,RSF,AUC at 152 d,0.5777929337163394
+calibrated,event_slow,2,RSF,AUC at 180 d,0.5579806314673568
+calibrated,event_slow,2,RSF,AUC at 334 d,0.5518383985346813
+calibrated,event_slow,2,Band percentile,Harrell C,0.510111085340125
+calibrated,event_slow,2,Band percentile,Uno C,0.5058894503643292
+calibrated,event_slow,2,Band percentile,AUC at 60 d,0.5283297601890802
+calibrated,event_slow,2,Band percentile,AUC at 90 d,0.522747267017509
+calibrated,event_slow,2,Band percentile,AUC at 152 d,0.5157038441665301
+calibrated,event_slow,2,Band percentile,AUC at 180 d,0.5115417059008012
+calibrated,event_slow,2,Band percentile,AUC at 334 d,0.4998580400563983
+calibrated,event_slow,2,Band fixed,Harrell C,0.4999394134027961
+calibrated,event_slow,2,Band fixed,Uno C,0.4998555009291189
+calibrated,event_slow,2,Band fixed,AUC at 60 d,0.49902534113060426
+calibrated,event_slow,2,Band fixed,AUC at 90 d,0.5004630891333961
+calibrated,event_slow,2,Band fixed,AUC at 152 d,0.5006391427447563
+calibrated,event_slow,2,Band fixed,AUC at 180 d,0.5005137469666677
+calibrated,event_slow,2,Band fixed,AUC at 334 d,0.4996718574169423
+calibrated,event_slow,2,Continuous,Harrell C,0.49574964577283964
+calibrated,event_slow,2,Continuous,Uno C,0.490504144134034
+calibrated,event_slow,2,Continuous,AUC at 60 d,0.5269867469920663
+calibrated,event_slow,2,Continuous,AUC at 90 d,0.5158187807378489
+calibrated,event_slow,2,Continuous,AUC at 152 d,0.49714969678504567
+calibrated,event_slow,2,Continuous,AUC at 180 d,0.48708991539641544
+calibrated,event_slow,2,Continuous,AUC at 334 d,0.48741822458854955
+calibrated,event_any,3,Cox,Harrell C,0.5212144331213701
+calibrated,event_any,3,Cox,Uno C,0.52175225779838
+calibrated,event_any,3,Cox,AUC at 60 d,0.5346028630305194
+calibrated,event_any,3,Cox,AUC at 90 d,0.531509843673327
+calibrated,event_any,3,Cox,AUC at 152 d,0.5284960148339687
+calibrated,event_any,3,Cox,AUC at 180 d,0.5330851668007421
+calibrated,event_any,3,Cox,AUC at 334 d,0.5395765907224992
+calibrated,event_any,3,RSF,Harrell C,0.5171199583586913
+calibrated,event_any,3,RSF,Uno C,0.517621289664457
+calibrated,event_any,3,RSF,AUC at 60 d,0.5191709676650105
+calibrated,event_any,3,RSF,AUC at 90 d,0.5290573476831417
+calibrated,event_any,3,RSF,AUC at 152 d,0.5297730263581435
+calibrated,event_any,3,RSF,AUC at 180 d,0.5290998651928113
+calibrated,event_any,3,RSF,AUC at 334 d,0.5287387723266858
+calibrated,event_any,3,Band percentile,Harrell C,0.5022308738413607
+calibrated,event_any,3,Band percentile,Uno C,0.5022402915874917
+calibrated,event_any,3,Band percentile,AUC at 60 d,0.505408757226438
+calibrated,event_any,3,Band percentile,AUC at 90 d,0.5036981125772392
+calibrated,event_any,3,Band percentile,AUC at 152 d,0.5020733686916687
+calibrated,event_any,3,Band percentile,AUC at 180 d,0.5024475665958746
+calibrated,event_any,3,Band percentile,AUC at 334 d,0.5051718737510489
+calibrated,event_any,3,Band fixed,Harrell C,0.5007017787717818
+calibrated,event_any,3,Band fixed,Uno C,0.5006773981496037
+calibrated,event_any,3,Band fixed,AUC at 60 d,0.501097473460738
+calibrated,event_any,3,Band fixed,AUC at 90 d,0.5010388087032287
+calibrated,event_any,3,Band fixed,AUC at 152 d,0.5010293181110198
+calibrated,event_any,3,Band fixed,AUC at 180 d,0.5009814174887657
+calibrated,event_any,3,Band fixed,AUC at 334 d,0.5007409411696304
+calibrated,event_any,3,Continuous,Harrell C,0.5028719709245489
+calibrated,event_any,3,Continuous,Uno C,0.5027811882423132
+calibrated,event_any,3,Continuous,AUC at 60 d,0.4999764450400108
+calibrated,event_any,3,Continuous,AUC at 90 d,0.5036508143951857
+calibrated,event_any,3,Continuous,AUC at 152 d,0.511487411234805
+calibrated,event_any,3,Continuous,AUC at 180 d,0.5134542002977306
+calibrated,event_any,3,Continuous,AUC at 334 d,0.5057531285602296
+calibrated,event_slow,3,Cox,Harrell C,0.5679062378960165
+calibrated,event_slow,3,Cox,Uno C,0.56000140997686
+calibrated,event_slow,3,Cox,AUC at 60 d,0.6019674428248686
+calibrated,event_slow,3,Cox,AUC at 90 d,0.5815297464881652
+calibrated,event_slow,3,Cox,AUC at 152 d,0.5809828721287791
+calibrated,event_slow,3,Cox,AUC at 180 d,0.5831220998824851
+calibrated,event_slow,3,Cox,AUC at 334 d,0.5738270700115505
+calibrated,event_slow,3,RSF,Harrell C,0.5624690406227723
+calibrated,event_slow,3,RSF,Uno C,0.5554953564915974
+calibrated,event_slow,3,RSF,AUC at 60 d,0.5886952646977185
+calibrated,event_slow,3,RSF,AUC at 90 d,0.5818062527955614
+calibrated,event_slow,3,RSF,AUC at 152 d,0.5759170662667592
+calibrated,event_slow,3,RSF,AUC at 180 d,0.5734525175789954
+calibrated,event_slow,3,RSF,AUC at 334 d,0.5662855912579323
+calibrated,event_slow,3,Band percentile,Harrell C,0.510022052140123
+calibrated,event_slow,3,Band percentile,Uno C,0.5084019813286526
+calibrated,event_slow,3,Band percentile,AUC at 60 d,0.5244561269552384
+calibrated,event_slow,3,Band percentile,AUC at 90 d,0.5138999908257509
+calibrated,event_slow,3,Band percentile,AUC at 152 d,0.5087852879032
+calibrated,event_slow,3,Band percentile,AUC at 180 d,0.5076337850732782
+calibrated,event_slow,3,Band percentile,AUC at 334 d,0.510698027484516
+calibrated,event_slow,3,Band fixed,Harrell C,0.5010881793352099
+calibrated,event_slow,3,Band fixed,Uno C,0.5007241098168176
+calibrated,event_slow,3,Band fixed,AUC at 60 d,0.5021683893475645
+calibrated,event_slow,3,Band fixed,AUC at 90 d,0.5011478670028666
+calibrated,event_slow,3,Band fixed,AUC at 152 d,0.5017954113620096
+calibrated,event_slow,3,Band fixed,AUC at 180 d,0.501429392021561
+calibrated,event_slow,3,Band fixed,AUC at 334 d,0.5006873498251816
+calibrated,event_slow,3,Continuous,Harrell C,0.5185242046376454
+calibrated,event_slow,3,Continuous,Uno C,0.5114385338605816
+calibrated,event_slow,3,Continuous,AUC at 60 d,0.5495774283634284
+calibrated,event_slow,3,Continuous,AUC at 90 d,0.5281635085586746
+calibrated,event_slow,3,Continuous,AUC at 152 d,0.5277763654724952
+calibrated,event_slow,3,Continuous,AUC at 180 d,0.5255730750384238
+calibrated,event_slow,3,Continuous,AUC at 334 d,0.5108370658717866
+calibrated,event_any,4,Cox,Harrell C,0.5257608824688852
+calibrated,event_any,4,Cox,Uno C,0.5263797077686
+calibrated,event_any,4,Cox,AUC at 60 d,0.5084097287316091
+calibrated,event_any,4,Cox,AUC at 90 d,0.5203584045107396
+calibrated,event_any,4,Cox,AUC at 152 d,0.5443241463145693
+calibrated,event_any,4,Cox,AUC at 180 d,0.5455337140298494
+calibrated,event_any,4,Cox,AUC at 334 d,0.5549083844353997
+calibrated,event_any,4,RSF,Harrell C,0.5212731022205481
+calibrated,event_any,4,RSF,Uno C,0.5215223893939128
+calibrated,event_any,4,RSF,AUC at 60 d,0.5168887634485595
+calibrated,event_any,4,RSF,AUC at 90 d,0.5244075752789606
+calibrated,event_any,4,RSF,AUC at 152 d,0.5335286242570401
+calibrated,event_any,4,RSF,AUC at 180 d,0.5344357170494678
+calibrated,event_any,4,RSF,AUC at 334 d,0.5358431588133974
+calibrated,event_any,4,Band percentile,Harrell C,0.496956720575396
+calibrated,event_any,4,Band percentile,Uno C,0.4969638224672006
+calibrated,event_any,4,Band percentile,AUC at 60 d,0.4953576330988183
+calibrated,event_any,4,Band percentile,AUC at 90 d,0.49621881292854464
+calibrated,event_any,4,Band percentile,AUC at 152 d,0.495079167517111
+calibrated,event_any,4,Band percentile,AUC at 180 d,0.4953682910453905
+calibrated,event_any,4,Band percentile,AUC at 334 d,0.4966228883249316
+calibrated,event_any,4,Band fixed,Harrell C,0.500353686813107
+calibrated,event_any,4,Band fixed,Uno C,0.5003456102084385
+calibrated,event_any,4,Band fixed,AUC at 60 d,0.5003619233675953
+calibrated,event_any,4,Band fixed,AUC at 90 d,0.5005525277839905
+calibrated,event_any,4,Band fixed,AUC at 152 d,0.500594598881682
+calibrated,event_any,4,Band fixed,AUC at 180 d,0.5005279170316645
+calibrated,event_any,4,Band fixed,AUC at 334 d,0.5000564221062873
+calibrated,event_any,4,Continuous,Harrell C,0.4970751838685553
+calibrated,event_any,4,Continuous,Uno C,0.4966989637357373
+calibrated,event_any,4,Continuous,AUC at 60 d,0.504454125706627
+calibrated,event_any,4,Continuous,AUC at 90 d,0.49826522893854924
+calibrated,event_any,4,Continuous,AUC at 152 d,0.48903087945460455
+calibrated,event_any,4,Continuous,AUC at 180 d,0.4887490212116462
+calibrated,event_any,4,Continuous,AUC at 334 d,0.49063129081541557
+calibrated,event_slow,4,Cox,Harrell C,0.579507531812026
+calibrated,event_slow,4,Cox,Uno C,0.5717849270907236
+calibrated,event_slow,4,Cox,AUC at 60 d,0.6090197027313824
+calibrated,event_slow,4,Cox,AUC at 90 d,0.6055483437900218
+calibrated,event_slow,4,Cox,AUC at 152 d,0.6011965104959707
+calibrated,event_slow,4,Cox,AUC at 180 d,0.5879742141154746
+calibrated,event_slow,4,Cox,AUC at 334 d,0.579600009140277
+calibrated,event_slow,4,RSF,Harrell C,0.5725679342173987
+calibrated,event_slow,4,RSF,Uno C,0.5652762929839547
+calibrated,event_slow,4,RSF,AUC at 60 d,0.5969260294240403
+calibrated,event_slow,4,RSF,AUC at 90 d,0.601289889602816
+calibrated,event_slow,4,RSF,AUC at 152 d,0.5861774973232656
+calibrated,event_slow,4,RSF,AUC at 180 d,0.5760763684672744
+calibrated,event_slow,4,RSF,AUC at 334 d,0.5713185363919818
+calibrated,event_slow,4,Band percentile,Harrell C,0.4967878867015794
+calibrated,event_slow,4,Band percentile,Uno C,0.4962413081118034
+calibrated,event_slow,4,Band percentile,AUC at 60 d,0.49689394102360446
+calibrated,event_slow,4,Band percentile,AUC at 90 d,0.4962195204940632
+calibrated,event_slow,4,Band percentile,AUC at 152 d,0.4936159218258494
+calibrated,event_slow,4,Band percentile,AUC at 180 d,0.49475271068644217
+calibrated,event_slow,4,Band percentile,AUC at 334 d,0.49616558828487545
+calibrated,event_slow,4,Band fixed,Harrell C,0.5007411346944058
+calibrated,event_slow,4,Band fixed,Uno C,0.500419948949106
+calibrated,event_slow,4,Band fixed,AUC at 60 d,0.5013880896935102
+calibrated,event_slow,4,Band fixed,AUC at 90 d,0.5006891499153564
+calibrated,event_slow,4,Band fixed,AUC at 152 d,0.5009811730726011
+calibrated,event_slow,4,Band fixed,AUC at 180 d,0.5007504471257759
+calibrated,event_slow,4,Band fixed,AUC at 334 d,0.5000382194712578
+calibrated,event_slow,4,Continuous,Harrell C,0.4993575195632982
+calibrated,event_slow,4,Continuous,Uno C,0.49557331055296333
+calibrated,event_slow,4,Continuous,AUC at 60 d,0.5206317632856341
+calibrated,event_slow,4,Continuous,AUC at 90 d,0.49945194969794515
+calibrated,event_slow,4,Continuous,AUC at 152 d,0.48590838073244874
+calibrated,event_slow,4,Continuous,AUC at 180 d,0.4880863741217765
+calibrated,event_slow,4,Continuous,AUC at 334 d,0.49375827049684284
+calibrated,event_any,5,Cox,Harrell C,0.517068193911402
+calibrated,event_any,5,Cox,Uno C,0.5174601381909467
+calibrated,event_any,5,Cox,AUC at 60 d,0.5100167177190468
+calibrated,event_any,5,Cox,AUC at 90 d,0.514290518923873
+calibrated,event_any,5,Cox,AUC at 152 d,0.5152868034335577
+calibrated,event_any,5,Cox,AUC at 180 d,0.5261659824676328
+calibrated,event_any,5,Cox,AUC at 334 d,0.550718768010895
+calibrated,event_any,5,RSF,Harrell C,0.5152675376681142
+calibrated,event_any,5,RSF,Uno C,0.5156791436149242
+calibrated,event_any,5,RSF,AUC at 60 d,0.5150260326858214
+calibrated,event_any,5,RSF,AUC at 90 d,0.5092657256613125
+calibrated,event_any,5,RSF,AUC at 152 d,0.5158725264371324
+calibrated,event_any,5,RSF,AUC at 180 d,0.5203812791882657
+calibrated,event_any,5,RSF,AUC at 334 d,0.5421298344611059
+calibrated,event_any,5,Band percentile,Harrell C,0.4978488617802072
+calibrated,event_any,5,Band percentile,Uno C,0.4977395576846515
+calibrated,event_any,5,Band percentile,AUC at 60 d,0.4978955173770371
+calibrated,event_any,5,Band percentile,AUC at 90 d,0.49953487503324123
+calibrated,event_any,5,Band percentile,AUC at 152 d,0.5018578615437307
+calibrated,event_any,5,Band percentile,AUC at 180 d,0.4977172663863644
+calibrated,event_any,5,Band percentile,AUC at 334 d,0.4921628693419343
+calibrated,event_any,5,Band fixed,Harrell C,0.49971144965005154
+calibrated,event_any,5,Band fixed,Uno C,0.4996942507432856
+calibrated,event_any,5,Band fixed,AUC at 60 d,0.49992811248530855
+calibrated,event_any,5,Band fixed,AUC at 90 d,0.49953589183927033
+calibrated,event_any,5,Band fixed,AUC at 152 d,0.4993089896709766
+calibrated,event_any,5,Band fixed,AUC at 180 d,0.49957319962191005
+calibrated,event_any,5,Band fixed,AUC at 334 d,0.49888343384063577
+calibrated,event_any,5,Continuous,Harrell C,0.4965505011822678
+calibrated,event_any,5,Continuous,Uno C,0.4965547063248204
+calibrated,event_any,5,Continuous,AUC at 60 d,0.4888192095754694
+calibrated,event_any,5,Continuous,AUC at 90 d,0.4993821765660754
+calibrated,event_any,5,Continuous,AUC at 152 d,0.5023197652108544
+calibrated,event_any,5,Continuous,AUC at 180 d,0.4990398158959747
+calibrated,event_any,5,Continuous,AUC at 334 d,0.49374372672429195
+calibrated,event_slow,5,Cox,Harrell C,0.55684182155325
+calibrated,event_slow,5,Cox,Uno C,0.5512218096913593
+calibrated,event_slow,5,Cox,AUC at 60 d,0.5855813818015022
+calibrated,event_slow,5,Cox,AUC at 90 d,0.5694734503241944
+calibrated,event_slow,5,Cox,AUC at 152 d,0.5618020250690283
+calibrated,event_slow,5,Cox,AUC at 180 d,0.5697368239473594
+calibrated,event_slow,5,Cox,AUC at 334 d,0.5712504941267729
+calibrated,event_slow,5,RSF,Harrell C,0.5451171722807466
+calibrated,event_slow,5,RSF,Uno C,0.5388510303407739
+calibrated,event_slow,5,RSF,AUC at 60 d,0.5826635308091566
+calibrated,event_slow,5,RSF,AUC at 90 d,0.5678801157848761
+calibrated,event_slow,5,RSF,AUC at 152 d,0.5462976174803094
+calibrated,event_slow,5,RSF,AUC at 180 d,0.5406236377676006
+calibrated,event_slow,5,RSF,AUC at 334 d,0.554521269625725
+calibrated,event_slow,5,Band percentile,Harrell C,0.49898683783097275
+calibrated,event_slow,5,Band percentile,Uno C,0.4962722700471405
+calibrated,event_slow,5,Band percentile,AUC at 60 d,0.5076685011280679
+calibrated,event_slow,5,Band percentile,AUC at 90 d,0.5004822195084858
+calibrated,event_slow,5,Band percentile,AUC at 152 d,0.5017506261215511
+calibrated,event_slow,5,Band percentile,AUC at 180 d,0.49723036437263957
+calibrated,event_slow,5,Band percentile,AUC at 334 d,0.49109403940300067
+calibrated,event_slow,5,Band fixed,Harrell C,0.4995886295105281
+calibrated,event_slow,5,Band fixed,Uno C,0.49953078827142
+calibrated,event_slow,5,Band fixed,AUC at 60 d,0.4994158878504673
+calibrated,event_slow,5,Band fixed,AUC at 90 d,0.49923954372623575
+calibrated,event_slow,5,Band fixed,AUC at 152 d,0.4990779160903642
+calibrated,event_slow,5,Band fixed,AUC at 180 d,0.4998858985233216
+calibrated,event_slow,5,Band fixed,AUC at 334 d,0.4989484985030264
+calibrated,event_slow,5,Continuous,Harrell C,0.49734304250895855
+calibrated,event_slow,5,Continuous,Uno C,0.49417876253130955
+calibrated,event_slow,5,Continuous,AUC at 60 d,0.5022077507810552
+calibrated,event_slow,5,Continuous,AUC at 90 d,0.5007135381474116
+calibrated,event_slow,5,Continuous,AUC at 152 d,0.5022653477220649
+calibrated,event_slow,5,Continuous,AUC at 180 d,0.5007241898676262
+calibrated,event_slow,5,Continuous,AUC at 334 d,0.49009301082179485

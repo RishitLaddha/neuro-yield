@@ -1,0 +1,1 @@
+This folder is the PIPELINE-CHECK run on placeholder impedance values (before the Barrese-based swap). Do not report these results.

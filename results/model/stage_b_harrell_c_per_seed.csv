@@ -1,0 +1,151 @@
+config,seed,endpoint,model,value
+original_mix,1,event_any,Cox,0.5158803723863775
+original_mix,1,event_any,RSF,0.5168704798169318
+original_mix,1,event_any,Band percentile,0.49871162277413916
+original_mix,1,event_any,Band fixed,0.4999982008950384
+original_mix,1,event_any,Continuous,0.5037725050312243
+original_mix,1,event_slow,Cox,0.5566653082829276
+original_mix,1,event_slow,RSF,0.5357593649306616
+original_mix,1,event_slow,Band percentile,0.5022296749657997
+original_mix,1,event_slow,Band fixed,0.5001169300434695
+original_mix,1,event_slow,Continuous,0.5133750917431033
+original_mix,2,event_any,Cox,0.4900826071718815
+original_mix,2,event_any,RSF,0.49980862112529856
+original_mix,2,event_any,Band percentile,0.5006099444822513
+original_mix,2,event_any,Band fixed,0.5002721627865594
+original_mix,2,event_any,Continuous,0.4911522876493104
+original_mix,2,event_slow,Cox,0.5336762326336828
+original_mix,2,event_slow,RSF,0.5185444944569348
+original_mix,2,event_slow,Band percentile,0.507584325676196
+original_mix,2,event_slow,Band fixed,0.5003988145162395
+original_mix,2,event_slow,Continuous,0.48953149949691527
+original_mix,3,event_any,Cox,0.5142098546644954
+original_mix,3,event_any,RSF,0.5056992855151055
+original_mix,3,event_any,Band percentile,0.5018438941494446
+original_mix,3,event_any,Band fixed,0.5007055682863748
+original_mix,3,event_any,Continuous,0.5013776992921817
+original_mix,3,event_slow,Cox,0.5488441035550742
+original_mix,3,event_slow,RSF,0.5310061677032339
+original_mix,3,event_slow,Band percentile,0.5106489631642419
+original_mix,3,event_slow,Band fixed,0.5011151168484359
+original_mix,3,event_slow,Continuous,0.517063554354875
+original_mix,4,event_any,Cox,0.5168690000332289
+original_mix,4,event_any,RSF,0.5123097104455577
+original_mix,4,event_any,Band percentile,0.4965996570092301
+original_mix,4,event_any,Band fixed,0.5003229028306928
+original_mix,4,event_any,Continuous,0.4974894091585944
+original_mix,4,event_slow,Cox,0.5589496341220462
+original_mix,4,event_slow,RSF,0.5523691018130262
+original_mix,4,event_slow,Band percentile,0.4937629668320088
+original_mix,4,event_slow,Band fixed,0.5002449311170318
+original_mix,4,event_slow,Continuous,0.49886914782136377
+original_mix,5,event_any,Cox,0.5062938522513019
+original_mix,5,event_any,RSF,0.5093287571400479
+original_mix,5,event_any,Band percentile,0.4968954446012613
+original_mix,5,event_any,Band fixed,0.4997150713720384
+original_mix,5,event_any,Continuous,0.4967836555327231
+original_mix,5,event_slow,Cox,0.5362860835016066
+original_mix,5,event_slow,RSF,0.5322134473070205
+original_mix,5,event_slow,Band percentile,0.49667779461466066
+original_mix,5,event_slow,Band fixed,0.4995979343187155
+original_mix,5,event_slow,Continuous,0.4986953519417225
+calibrated,1,event_any,Cox,0.5235133479756465
+calibrated,1,event_any,RSF,0.5229202197546876
+calibrated,1,event_any,Band percentile,0.4991007903467632
+calibrated,1,event_any,Band fixed,0.4999946550284456
+calibrated,1,event_any,Continuous,0.5041792768907973
+calibrated,1,event_slow,Cox,0.5814561280652696
+calibrated,1,event_slow,RSF,0.5653318287744145
+calibrated,1,event_slow,Band percentile,0.503248843920109
+calibrated,1,event_slow,Band fixed,0.5001011934991509
+calibrated,1,event_slow,Continuous,0.5161943959761753
+calibrated,2,event_any,Cox,0.5064596336784886
+calibrated,2,event_any,RSF,0.5065583882149528
+calibrated,2,event_any,Band percentile,0.5020708386873556
+calibrated,2,event_any,Band fixed,0.5002138717976471
+calibrated,2,event_any,Continuous,0.4927550133538336
+calibrated,2,event_slow,Cox,0.5752017199159668
+calibrated,2,event_slow,RSF,0.5535392236886905
+calibrated,2,event_slow,Band percentile,0.510111085340125
+calibrated,2,event_slow,Band fixed,0.4999394134027961
+calibrated,2,event_slow,Continuous,0.49574964577283964
+calibrated,3,event_any,Cox,0.5212144331213701
+calibrated,3,event_any,RSF,0.5171199583586913
+calibrated,3,event_any,Band percentile,0.5022308738413607
+calibrated,3,event_any,Band fixed,0.5007017787717818
+calibrated,3,event_any,Continuous,0.5028719709245489
+calibrated,3,event_slow,Cox,0.5679062378960165
+calibrated,3,event_slow,RSF,0.5624690406227723
+calibrated,3,event_slow,Band percentile,0.510022052140123
+calibrated,3,event_slow,Band fixed,0.5010881793352099
+calibrated,3,event_slow,Continuous,0.5185242046376454
+calibrated,4,event_any,Cox,0.5257608824688852
+calibrated,4,event_any,RSF,0.5212731022205481
+calibrated,4,event_any,Band percentile,0.496956720575396
+calibrated,4,event_any,Band fixed,0.500353686813107
+calibrated,4,event_any,Continuous,0.4970751838685553
+calibrated,4,event_slow,Cox,0.579507531812026
+calibrated,4,event_slow,RSF,0.5725679342173987
+calibrated,4,event_slow,Band percentile,0.4967878867015794
+calibrated,4,event_slow,Band fixed,0.5007411346944058
+calibrated,4,event_slow,Continuous,0.4993575195632982
+calibrated,5,event_any,Cox,0.517068193911402
+calibrated,5,event_any,RSF,0.5152675376681142
+calibrated,5,event_any,Band percentile,0.4978488617802072
+calibrated,5,event_any,Band fixed,0.49971144965005154
+calibrated,5,event_any,Continuous,0.4965505011822678
+calibrated,5,event_slow,Cox,0.55684182155325
+calibrated,5,event_slow,RSF,0.5451171722807466
+calibrated,5,event_slow,Band percentile,0.49898683783097275
+calibrated,5,event_slow,Band fixed,0.4995886295105281
+calibrated,5,event_slow,Continuous,0.49734304250895855
+positive_control,1,event_any,Cox,0.6328709374451228
+positive_control,1,event_any,RSF,0.6359992820371795
+positive_control,1,event_any,Band percentile,0.506111421858861
+positive_control,1,event_any,Band fixed,0.49972281489484016
+positive_control,1,event_any,Continuous,0.5198301428122225
+positive_control,2,event_any,Cox,0.6411351382624776
+positive_control,2,event_any,RSF,0.642595180462276
+positive_control,2,event_any,Band percentile,0.49906821654142325
+positive_control,2,event_any,Band fixed,0.49986754058677096
+positive_control,2,event_any,Continuous,0.5086245231827656
+positive_control,3,event_any,Cox,0.6260465429914914
+positive_control,3,event_any,RSF,0.6236623671202999
+positive_control,3,event_any,Band percentile,0.5052718224406906
+positive_control,3,event_any,Band fixed,0.5006989063856082
+positive_control,3,event_any,Continuous,0.5178946309828927
+positive_control,4,event_any,Cox,0.6206050217720195
+positive_control,4,event_any,RSF,0.6208544613408279
+positive_control,4,event_any,Band percentile,0.5036552851480991
+positive_control,4,event_any,Band fixed,0.500930994362228
+positive_control,4,event_any,Continuous,0.5144804725196398
+positive_control,5,event_any,Cox,0.6345987553588449
+positive_control,5,event_any,RSF,0.635601007768072
+positive_control,5,event_any,Band percentile,0.5014855037806925
+positive_control,5,event_any,Band fixed,0.5003036017878919
+positive_control,5,event_any,Continuous,0.5098523076139219
+positive_control_strong,1,event_any,Cox,0.8231738711285805
+positive_control_strong,1,event_any,RSF,0.8667256394680687
+positive_control_strong,1,event_any,Band percentile,0.5089713521057857
+positive_control_strong,1,event_any,Band fixed,0.49952814460264366
+positive_control_strong,1,event_any,Continuous,0.5226628221738567
+positive_control_strong,2,event_any,Cox,0.8338563753471983
+positive_control_strong,2,event_any,RSF,0.8595491839070161
+positive_control_strong,2,event_any,Band percentile,0.5050755584943195
+positive_control_strong,2,event_any,Band fixed,0.49970624962430576
+positive_control_strong,2,event_any,Continuous,0.5409112613005996
+positive_control_strong,3,event_any,Cox,0.8281233561919877
+positive_control_strong,3,event_any,RSF,0.8572398104584977
+positive_control_strong,3,event_any,Band percentile,0.5017352369065863
+positive_control_strong,3,event_any,Band fixed,0.5006902237654876
+positive_control_strong,3,event_any,Continuous,0.5062084238517108
+positive_control_strong,4,event_any,Cox,0.8162508528700247
+positive_control_strong,4,event_any,RSF,0.8531539118405856
+positive_control_strong,4,event_any,Band percentile,0.5011075979010181
+positive_control_strong,4,event_any,Band fixed,0.5005389171617695
+positive_control_strong,4,event_any,Continuous,0.48564972529879913
+positive_control_strong,5,event_any,Cox,0.8336068200046849
+positive_control_strong,5,event_any,RSF,0.868394175018107
+positive_control_strong,5,event_any,Band percentile,0.5008488806891086
+positive_control_strong,5,event_any,Band fixed,0.5005373003410182
+positive_control_strong,5,event_any,Continuous,0.5134920423605674

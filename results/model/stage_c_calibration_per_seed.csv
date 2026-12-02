@@ -1,0 +1,201 @@
+config,endpoint,seed,model,metric,value
+original_mix,event_any,1,Cox,Mean predicted risk by day 365 (%),69.25677251211168
+original_mix,event_any,1,Cox,"Observed, Kaplan-Meier (%)",68.77771235552102
+original_mix,event_any,1,Cox,Mean abs(predicted - observed) over deciles (points),1.744804306465224
+original_mix,event_any,1,Cox,"Predicted risk, top minus bottom decile (points)",11.276439912424951
+original_mix,event_any,1,Cox,"Observed risk, top minus bottom decile (points)",6.215619651963545
+original_mix,event_any,1,RSF,Mean predicted risk by day 365 (%),69.65819790428304
+original_mix,event_any,1,RSF,"Observed, Kaplan-Meier (%)",68.77771235552102
+original_mix,event_any,1,RSF,Mean abs(predicted - observed) over deciles (points),3.4778101542943087
+original_mix,event_any,1,RSF,"Predicted risk, top minus bottom decile (points)",17.322880952040897
+original_mix,event_any,1,RSF,"Observed risk, top minus bottom decile (points)",10.740467969656276
+original_mix,event_slow,1,Cox,Mean predicted risk by day 365 (%),48.253751067824325
+original_mix,event_slow,1,Cox,"Observed, Kaplan-Meier (%)",38.89202288638792
+original_mix,event_slow,1,Cox,Mean abs(predicted - observed) over deciles (points),9.340478137369749
+original_mix,event_slow,1,Cox,"Predicted risk, top minus bottom decile (points)",15.671217697090173
+original_mix,event_slow,1,Cox,"Observed risk, top minus bottom decile (points)",13.9456093599446
+original_mix,event_slow,1,RSF,Mean predicted risk by day 365 (%),48.74211864242121
+original_mix,event_slow,1,RSF,"Observed, Kaplan-Meier (%)",38.89202288638792
+original_mix,event_slow,1,RSF,Mean abs(predicted - observed) over deciles (points),9.800211371727922
+original_mix,event_slow,1,RSF,"Predicted risk, top minus bottom decile (points)",24.172707114375225
+original_mix,event_slow,1,RSF,"Observed risk, top minus bottom decile (points)",11.854457793437767
+original_mix,event_any,2,Cox,Mean predicted risk by day 365 (%),65.73187251369991
+original_mix,event_any,2,Cox,"Observed, Kaplan-Meier (%)",73.90686609701137
+original_mix,event_any,2,Cox,Mean abs(predicted - observed) over deciles (points),8.174632981091111
+original_mix,event_any,2,Cox,"Predicted risk, top minus bottom decile (points)",8.83848505801037
+original_mix,event_any,2,Cox,"Observed risk, top minus bottom decile (points)",3.7386123655587467
+original_mix,event_any,2,RSF,Mean predicted risk by day 365 (%),66.08162548161957
+original_mix,event_any,2,RSF,"Observed, Kaplan-Meier (%)",73.90686609701137
+original_mix,event_any,2,RSF,Mean abs(predicted - observed) over deciles (points),8.159165579967045
+original_mix,event_any,2,RSF,"Predicted risk, top minus bottom decile (points)",17.36520769500105
+original_mix,event_any,2,RSF,"Observed risk, top minus bottom decile (points)",1.9413420206257803
+original_mix,event_slow,2,Cox,Mean predicted risk by day 365 (%),43.879043528354174
+original_mix,event_slow,2,Cox,"Observed, Kaplan-Meier (%)",47.190211317052444
+original_mix,event_slow,2,Cox,Mean abs(predicted - observed) over deciles (points),3.7148229900172263
+original_mix,event_slow,2,Cox,"Predicted risk, top minus bottom decile (points)",14.147025284431347
+original_mix,event_slow,2,Cox,"Observed risk, top minus bottom decile (points)",14.933767320190494
+original_mix,event_slow,2,RSF,Mean predicted risk by day 365 (%),44.20092108303935
+original_mix,event_slow,2,RSF,"Observed, Kaplan-Meier (%)",47.190211317052444
+original_mix,event_slow,2,RSF,Mean abs(predicted - observed) over deciles (points),5.1390486473528885
+original_mix,event_slow,2,RSF,"Predicted risk, top minus bottom decile (points)",23.331305891421305
+original_mix,event_slow,2,RSF,"Observed risk, top minus bottom decile (points)",8.61139488646636
+original_mix,event_any,3,Cox,Mean predicted risk by day 365 (%),74.65757317994071
+original_mix,event_any,3,Cox,"Observed, Kaplan-Meier (%)",71.98105221297216
+original_mix,event_any,3,Cox,Mean abs(predicted - observed) over deciles (points),2.6735525831103324
+original_mix,event_any,3,Cox,"Predicted risk, top minus bottom decile (points)",6.419989428380424
+original_mix,event_any,3,Cox,"Observed risk, top minus bottom decile (points)",9.051817229044268
+original_mix,event_any,3,RSF,Mean predicted risk by day 365 (%),74.86945140978905
+original_mix,event_any,3,RSF,"Observed, Kaplan-Meier (%)",71.98105221297216
+original_mix,event_any,3,RSF,Mean abs(predicted - observed) over deciles (points),3.3888717183585015
+original_mix,event_any,3,RSF,"Predicted risk, top minus bottom decile (points)",13.387861266039847
+original_mix,event_any,3,RSF,"Observed risk, top minus bottom decile (points)",3.303482695691573
+original_mix,event_slow,3,Cox,Mean predicted risk by day 365 (%),52.47362121177542
+original_mix,event_slow,3,Cox,"Observed, Kaplan-Meier (%)",43.386046891624375
+original_mix,event_slow,3,Cox,Mean abs(predicted - observed) over deciles (points),9.014789011388052
+original_mix,event_slow,3,Cox,"Predicted risk, top minus bottom decile (points)",14.471429308966034
+original_mix,event_slow,3,Cox,"Observed risk, top minus bottom decile (points)",17.187832963922766
+original_mix,event_slow,3,RSF,Mean predicted risk by day 365 (%),52.81552355239205
+original_mix,event_slow,3,RSF,"Observed, Kaplan-Meier (%)",43.386046891624375
+original_mix,event_slow,3,RSF,Mean abs(predicted - observed) over deciles (points),9.517006941772069
+original_mix,event_slow,3,RSF,"Predicted risk, top minus bottom decile (points)",22.26860543984237
+original_mix,event_slow,3,RSF,"Observed risk, top minus bottom decile (points)",11.963003004529792
+original_mix,event_any,4,Cox,Mean predicted risk by day 365 (%),71.7606954941317
+original_mix,event_any,4,Cox,"Observed, Kaplan-Meier (%)",72.30825551140225
+original_mix,event_any,4,Cox,Mean abs(predicted - observed) over deciles (points),1.3721149633638174
+original_mix,event_any,4,Cox,"Predicted risk, top minus bottom decile (points)",9.499982772036809
+original_mix,event_any,4,Cox,"Observed risk, top minus bottom decile (points)",9.982345312455166
+original_mix,event_any,4,RSF,Mean predicted risk by day 365 (%),72.08873316397023
+original_mix,event_any,4,RSF,"Observed, Kaplan-Meier (%)",72.30825551140225
+original_mix,event_any,4,RSF,Mean abs(predicted - observed) over deciles (points),3.243605246062035
+original_mix,event_any,4,RSF,"Predicted risk, top minus bottom decile (points)",16.439384238282027
+original_mix,event_any,4,RSF,"Observed risk, top minus bottom decile (points)",5.459479202510553
+original_mix,event_slow,4,Cox,Mean predicted risk by day 365 (%),50.7067756700399
+original_mix,event_slow,4,Cox,"Observed, Kaplan-Meier (%)",48.680329398780756
+original_mix,event_slow,4,Cox,Mean abs(predicted - observed) over deciles (points),4.014261351606147
+original_mix,event_slow,4,Cox,"Predicted risk, top minus bottom decile (points)",16.481701318096576
+original_mix,event_slow,4,Cox,"Observed risk, top minus bottom decile (points)",14.824772111164608
+original_mix,event_slow,4,RSF,Mean predicted risk by day 365 (%),51.00754679552257
+original_mix,event_slow,4,RSF,"Observed, Kaplan-Meier (%)",48.680329398780756
+original_mix,event_slow,4,RSF,Mean abs(predicted - observed) over deciles (points),3.9373187531794187
+original_mix,event_slow,4,RSF,"Predicted risk, top minus bottom decile (points)",25.08103773772757
+original_mix,event_slow,4,RSF,"Observed risk, top minus bottom decile (points)",13.822124658937529
+original_mix,event_any,5,Cox,Mean predicted risk by day 365 (%),72.02919062744108
+original_mix,event_any,5,Cox,"Observed, Kaplan-Meier (%)",72.43403820319526
+original_mix,event_any,5,Cox,Mean abs(predicted - observed) over deciles (points),1.1441197768003086
+original_mix,event_any,5,Cox,"Predicted risk, top minus bottom decile (points)",8.103168698748808
+original_mix,event_any,5,Cox,"Observed risk, top minus bottom decile (points)",5.90897327387605
+original_mix,event_any,5,RSF,Mean predicted risk by day 365 (%),72.20163700987327
+original_mix,event_any,5,RSF,"Observed, Kaplan-Meier (%)",72.43403820319526
+original_mix,event_any,5,RSF,Mean abs(predicted - observed) over deciles (points),1.9682331600103231
+original_mix,event_any,5,RSF,"Predicted risk, top minus bottom decile (points)",16.020643984288863
+original_mix,event_any,5,RSF,"Observed risk, top minus bottom decile (points)",6.729893178029456
+original_mix,event_slow,5,Cox,Mean predicted risk by day 365 (%),42.20432185796798
+original_mix,event_slow,5,Cox,"Observed, Kaplan-Meier (%)",47.78934186556653
+original_mix,event_slow,5,Cox,Mean abs(predicted - observed) over deciles (points),5.724386715335846
+original_mix,event_slow,5,Cox,"Predicted risk, top minus bottom decile (points)",15.870796473394904
+original_mix,event_slow,5,Cox,"Observed risk, top minus bottom decile (points)",16.590909512931407
+original_mix,event_slow,5,RSF,Mean predicted risk by day 365 (%),42.35594791585729
+original_mix,event_slow,5,RSF,"Observed, Kaplan-Meier (%)",47.78934186556653
+original_mix,event_slow,5,RSF,Mean abs(predicted - observed) over deciles (points),6.352984601891536
+original_mix,event_slow,5,RSF,"Predicted risk, top minus bottom decile (points)",24.268491189451964
+original_mix,event_slow,5,RSF,"Observed risk, top minus bottom decile (points)",11.480019260739894
+calibrated,event_any,1,Cox,Mean predicted risk by day 365 (%),69.26194121417363
+calibrated,event_any,1,Cox,"Observed, Kaplan-Meier (%)",68.83263107033129
+calibrated,event_any,1,Cox,Mean abs(predicted - observed) over deciles (points),2.5238371155304162
+calibrated,event_any,1,Cox,"Predicted risk, top minus bottom decile (points)",14.93549016185758
+calibrated,event_any,1,Cox,"Observed risk, top minus bottom decile (points)",7.000277878794181
+calibrated,event_any,1,RSF,Mean predicted risk by day 365 (%),69.65849273590425
+calibrated,event_any,1,RSF,"Observed, Kaplan-Meier (%)",68.83263107033129
+calibrated,event_any,1,RSF,Mean abs(predicted - observed) over deciles (points),2.4562421573357476
+calibrated,event_any,1,RSF,"Predicted risk, top minus bottom decile (points)",19.98101036056973
+calibrated,event_any,1,RSF,"Observed risk, top minus bottom decile (points)",8.759625973016815
+calibrated,event_slow,1,Cox,Mean predicted risk by day 365 (%),48.18936722680911
+calibrated,event_slow,1,Cox,"Observed, Kaplan-Meier (%)",39.135004785275896
+calibrated,event_slow,1,Cox,Mean abs(predicted - observed) over deciles (points),9.101405985995317
+calibrated,event_slow,1,Cox,"Predicted risk, top minus bottom decile (points)",22.751152914823734
+calibrated,event_slow,1,Cox,"Observed risk, top minus bottom decile (points)",17.024340979866302
+calibrated,event_slow,1,RSF,Mean predicted risk by day 365 (%),48.54270325339235
+calibrated,event_slow,1,RSF,"Observed, Kaplan-Meier (%)",39.135004785275896
+calibrated,event_slow,1,RSF,Mean abs(predicted - observed) over deciles (points),9.415401449476077
+calibrated,event_slow,1,RSF,"Predicted risk, top minus bottom decile (points)",27.889915411704578
+calibrated,event_slow,1,RSF,"Observed risk, top minus bottom decile (points)",18.80343826025529
+calibrated,event_any,2,Cox,Mean predicted risk by day 365 (%),65.49861248571759
+calibrated,event_any,2,Cox,"Observed, Kaplan-Meier (%)",73.98087476948653
+calibrated,event_any,2,Cox,Mean abs(predicted - observed) over deciles (points),8.485922483587585
+calibrated,event_any,2,Cox,"Predicted risk, top minus bottom decile (points)",11.310420690508693
+calibrated,event_any,2,Cox,"Observed risk, top minus bottom decile (points)",6.897693683828587
+calibrated,event_any,2,RSF,Mean predicted risk by day 365 (%),65.74723520381994
+calibrated,event_any,2,RSF,"Observed, Kaplan-Meier (%)",73.98087476948653
+calibrated,event_any,2,RSF,Mean abs(predicted - observed) over deciles (points),8.396757747310902
+calibrated,event_any,2,RSF,"Predicted risk, top minus bottom decile (points)",19.405041322382242
+calibrated,event_any,2,RSF,"Observed risk, top minus bottom decile (points)",7.044447031575518
+calibrated,event_slow,2,Cox,Mean predicted risk by day 365 (%),43.51723437836588
+calibrated,event_slow,2,Cox,"Observed, Kaplan-Meier (%)",47.384230741404174
+calibrated,event_slow,2,Cox,Mean abs(predicted - observed) over deciles (points),4.934666105752459
+calibrated,event_slow,2,Cox,"Predicted risk, top minus bottom decile (points)",18.702401243385314
+calibrated,event_slow,2,Cox,"Observed risk, top minus bottom decile (points)",20.282007726251862
+calibrated,event_slow,2,RSF,Mean predicted risk by day 365 (%),43.72939357685661
+calibrated,event_slow,2,RSF,"Observed, Kaplan-Meier (%)",47.384230741404174
+calibrated,event_slow,2,RSF,Mean abs(predicted - observed) over deciles (points),4.641392592218171
+calibrated,event_slow,2,RSF,"Predicted risk, top minus bottom decile (points)",26.26129357344553
+calibrated,event_slow,2,RSF,"Observed risk, top minus bottom decile (points)",11.159665760523108
+calibrated,event_any,3,Cox,Mean predicted risk by day 365 (%),74.55748279470151
+calibrated,event_any,3,Cox,"Observed, Kaplan-Meier (%)",72.10325569000516
+calibrated,event_any,3,Cox,Mean abs(predicted - observed) over deciles (points),2.5483336219522887
+calibrated,event_any,3,Cox,"Predicted risk, top minus bottom decile (points)",9.916021034064116
+calibrated,event_any,3,Cox,"Observed risk, top minus bottom decile (points)",12.76004681643218
+calibrated,event_any,3,RSF,Mean predicted risk by day 365 (%),74.78718683864314
+calibrated,event_any,3,RSF,"Observed, Kaplan-Meier (%)",72.10325569000516
+calibrated,event_any,3,RSF,Mean abs(predicted - observed) over deciles (points),2.8958707851541456
+calibrated,event_any,3,RSF,"Predicted risk, top minus bottom decile (points)",15.5693189511531
+calibrated,event_any,3,RSF,"Observed risk, top minus bottom decile (points)",10.090586171007343
+calibrated,event_slow,3,Cox,Mean predicted risk by day 365 (%),52.22928015708735
+calibrated,event_slow,3,Cox,"Observed, Kaplan-Meier (%)",43.57935644237667
+calibrated,event_slow,3,Cox,Mean abs(predicted - observed) over deciles (points),8.667828316171786
+calibrated,event_slow,3,Cox,"Predicted risk, top minus bottom decile (points)",21.94650016615621
+calibrated,event_slow,3,Cox,"Observed risk, top minus bottom decile (points)",25.527114883349245
+calibrated,event_slow,3,RSF,Mean predicted risk by day 365 (%),52.48092577323934
+calibrated,event_slow,3,RSF,"Observed, Kaplan-Meier (%)",43.57935644237667
+calibrated,event_slow,3,RSF,Mean abs(predicted - observed) over deciles (points),8.846394352932622
+calibrated,event_slow,3,RSF,"Predicted risk, top minus bottom decile (points)",28.033666009336017
+calibrated,event_slow,3,RSF,"Observed risk, top minus bottom decile (points)",19.43395998924875
+calibrated,event_any,4,Cox,Mean predicted risk by day 365 (%),71.51316763165396
+calibrated,event_any,4,Cox,"Observed, Kaplan-Meier (%)",72.45228331735947
+calibrated,event_any,4,Cox,Mean abs(predicted - observed) over deciles (points),2.2075635120669865
+calibrated,event_any,4,Cox,"Predicted risk, top minus bottom decile (points)",12.903625307618539
+calibrated,event_any,4,Cox,"Observed risk, top minus bottom decile (points)",13.286977473361606
+calibrated,event_any,4,RSF,Mean predicted risk by day 365 (%),71.8148754801859
+calibrated,event_any,4,RSF,"Observed, Kaplan-Meier (%)",72.45228331735947
+calibrated,event_any,4,RSF,Mean abs(predicted - observed) over deciles (points),2.2244242667718206
+calibrated,event_any,4,RSF,"Predicted risk, top minus bottom decile (points)",19.02967208314944
+calibrated,event_any,4,RSF,"Observed risk, top minus bottom decile (points)",8.235865817568355
+calibrated,event_slow,4,Cox,Mean predicted risk by day 365 (%),50.21163874062826
+calibrated,event_slow,4,Cox,"Observed, Kaplan-Meier (%)",48.95379184280457
+calibrated,event_slow,4,Cox,Mean abs(predicted - observed) over deciles (points),4.2976491731876925
+calibrated,event_slow,4,Cox,"Predicted risk, top minus bottom decile (points)",23.711708784632847
+calibrated,event_slow,4,Cox,"Observed risk, top minus bottom decile (points)",22.756937051275937
+calibrated,event_slow,4,RSF,Mean predicted risk by day 365 (%),50.49861876988479
+calibrated,event_slow,4,RSF,"Observed, Kaplan-Meier (%)",48.95379184280457
+calibrated,event_slow,4,RSF,Mean abs(predicted - observed) over deciles (points),2.9970697039399656
+calibrated,event_slow,4,RSF,"Predicted risk, top minus bottom decile (points)",29.98820668309928
+calibrated,event_slow,4,RSF,"Observed risk, top minus bottom decile (points)",16.410735221684213
+calibrated,event_any,5,Cox,Mean predicted risk by day 365 (%),72.17016620699289
+calibrated,event_any,5,Cox,"Observed, Kaplan-Meier (%)",72.95236124664817
+calibrated,event_any,5,Cox,Mean abs(predicted - observed) over deciles (points),2.252519004922602
+calibrated,event_any,5,Cox,"Predicted risk, top minus bottom decile (points)",10.054396900687246
+calibrated,event_any,5,Cox,"Observed risk, top minus bottom decile (points)",10.133320432547333
+calibrated,event_any,5,RSF,Mean predicted risk by day 365 (%),72.32652230980393
+calibrated,event_any,5,RSF,"Observed, Kaplan-Meier (%)",72.95236124664817
+calibrated,event_any,5,RSF,Mean abs(predicted - observed) over deciles (points),2.0433916382667205
+calibrated,event_any,5,RSF,"Predicted risk, top minus bottom decile (points)",17.417917010049454
+calibrated,event_any,5,RSF,"Observed risk, top minus bottom decile (points)",11.3816718877069
+calibrated,event_slow,5,Cox,Mean predicted risk by day 365 (%),42.835353182961015
+calibrated,event_slow,5,Cox,"Observed, Kaplan-Meier (%)",48.80806376653719
+calibrated,event_slow,5,Cox,Mean abs(predicted - observed) over deciles (points),6.1145666244846
+calibrated,event_slow,5,Cox,"Predicted risk, top minus bottom decile (points)",22.41387503605012
+calibrated,event_slow,5,Cox,"Observed risk, top minus bottom decile (points)",21.836548523878317
+calibrated,event_slow,5,RSF,Mean predicted risk by day 365 (%),42.94175542211527
+calibrated,event_slow,5,RSF,"Observed, Kaplan-Meier (%)",48.80806376653719
+calibrated,event_slow,5,RSF,Mean abs(predicted - observed) over deciles (points),7.480454842857911
+calibrated,event_slow,5,RSF,"Predicted risk, top minus bottom decile (points)",29.2998605378264
+calibrated,event_slow,5,RSF,"Observed risk, top minus bottom decile (points)",15.388050452939217

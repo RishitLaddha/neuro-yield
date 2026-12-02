@@ -1,0 +1,146 @@
+setting,endpoint,model,metric,mean,std,count
+window 21 d,-,-,Fit failure rate (%),0.0025319660716546398,0.0056616482529428785,5
+window 21 d,-,-,tau_at_bound rate (%),9.723658950141095,0.23370811051957985,5
+window 21 d,-,-,Labels identical to primary (1 = yes),1.0,0.0,5
+window 21 d,event_any,Cox,Penalizer used,0.0,0.0,5
+window 21 d,event_any,Cox,Uno C,0.5096246462184666,0.010251952198982119,5
+window 21 d,event_any,Cox,Harrell C,0.5091822802236518,0.010440864007478588,5
+window 21 d,event_any,RSF,Uno C,0.5074201088339254,0.006470671676868778,5
+window 21 d,event_any,RSF,Harrell C,0.5071814483926743,0.006673735299974406,5
+window 21 d,event_any,Band percentile,Uno C,0.4989283083296899,0.0022973274589964702,5
+window 21 d,event_any,Band percentile,Harrell C,0.4989321126032653,0.0022874971584733003,5
+window 21 d,event_any,Band fixed,Uno C,0.5002001264160968,0.00036709888407402585,5
+window 21 d,event_any,Band fixed,Harrell C,0.5002027812341407,0.00037140000081029717,5
+window 21 d,event_any,Continuous,Uno C,0.49821138062944803,0.004962719501571098,5
+window 21 d,event_any,Continuous,Harrell C,0.4981151113328067,0.004829486904874077,5
+window 21 d,event_any,Continuous (day-W reading),Uno C,0.49808222470703595,0.00255737800750745,5
+window 21 d,event_any,Continuous (day-W reading),Harrell C,0.4979813940438495,0.0025015005231450588,5
+window 21 d,event_slow,Cox,Penalizer used,0.0,0.0,5
+window 21 d,event_slow,Cox,Uno C,0.5420195405904991,0.007856430177495245,5
+window 21 d,event_slow,Cox,Harrell C,0.5458304922942416,0.010615667534032393,5
+window 21 d,event_slow,RSF,Uno C,0.5303685021024415,0.008994980371099718,5
+window 21 d,event_slow,RSF,Harrell C,0.5334672973130122,0.010257381881827107,5
+window 21 d,event_slow,Band percentile,Uno C,0.5011671386000145,0.006535902938595453,5
+window 21 d,event_slow,Band percentile,Harrell C,0.5021807450505815,0.007107271793239698,5
+window 21 d,event_slow,Band fixed,Uno C,0.5002011727466429,0.00043019759637372634,5
+window 21 d,event_slow,Band fixed,Harrell C,0.5002947453687784,0.0005485173518609606,5
+window 21 d,event_slow,Continuous,Uno C,0.502262537404585,0.012941585386964442,5
+window 21 d,event_slow,Continuous,Harrell C,0.503506929071596,0.011414197790264966,5
+window 21 d,event_slow,Continuous (day-W reading),Uno C,0.5005634016558366,0.01296857480931651,5
+window 21 d,event_slow,Continuous (day-W reading),Harrell C,0.5017255660711504,0.012041151244153094,5
+window 14 d,-,-,Fit failure rate (%),0.0,0.0,5
+window 14 d,-,-,tau_at_bound rate (%),10.69011459718148,0.1818228323984046,5
+window 14 d,-,-,Labels identical to primary (1 = yes),1.0,0.0,5
+window 14 d,event_any,Cox,Penalizer used,0.0,0.0,5
+window 14 d,event_any,Cox,Uno C,0.5075032331747213,0.010816928924238472,5
+window 14 d,event_any,Cox,Harrell C,0.5070172928734357,0.01094703969234712,5
+window 14 d,event_any,RSF,Uno C,0.5085940402915332,0.00638376948299963,5
+window 14 d,event_any,RSF,Harrell C,0.5084647976497385,0.006500648853152039,5
+window 14 d,event_any,Band percentile,Uno C,0.4989283083296899,0.0022973274589964702,5
+window 14 d,event_any,Band percentile,Harrell C,0.4989321126032653,0.0022874971584733003,5
+window 14 d,event_any,Band fixed,Uno C,0.5002001264160968,0.00036709888407402585,5
+window 14 d,event_any,Band fixed,Harrell C,0.5002027812341407,0.00037140000081029717,5
+window 14 d,event_any,Continuous,Uno C,0.49821138062944803,0.004962719501571098,5
+window 14 d,event_any,Continuous,Harrell C,0.4981151113328067,0.004829486904874077,5
+window 14 d,event_any,Continuous (day-W reading),Uno C,0.4975795833404093,0.003215010829392788,5
+window 14 d,event_any,Continuous (day-W reading),Harrell C,0.4975006513274199,0.003437877483607007,5
+window 14 d,event_slow,Cox,Penalizer used,0.0,0.0,5
+window 14 d,event_slow,Cox,Uno C,0.5396369339372242,0.009413087133477027,5
+window 14 d,event_slow,Cox,Harrell C,0.5435674722386136,0.011226621948052568,5
+window 14 d,event_slow,RSF,Uno C,0.5310485750173577,0.0080574808393657,5
+window 14 d,event_slow,RSF,Harrell C,0.5348672697469892,0.009364473811505802,5
+window 14 d,event_slow,Band percentile,Uno C,0.5011671386000145,0.006535902938595453,5
+window 14 d,event_slow,Band percentile,Harrell C,0.5021807450505815,0.007107271793239698,5
+window 14 d,event_slow,Band fixed,Uno C,0.5002011727466429,0.00043019759637372634,5
+window 14 d,event_slow,Band fixed,Harrell C,0.5002947453687784,0.0005485173518609606,5
+window 14 d,event_slow,Continuous,Uno C,0.502262537404585,0.012941585386964442,5
+window 14 d,event_slow,Continuous,Harrell C,0.503506929071596,0.011414197790264966,5
+window 14 d,event_slow,Continuous (day-W reading),Uno C,0.49990529291585695,0.007648463081742753,5
+window 14 d,event_slow,Continuous (day-W reading),Harrell C,0.4997722925327107,0.0068475283577286,5
+window 7 d,-,-,Fit failure rate (%),0.0,0.0,5
+window 7 d,-,-,tau_at_bound rate (%),20.930671669619283,0.33001459923905907,5
+window 7 d,-,-,Labels identical to primary (1 = yes),1.0,0.0,5
+window 7 d,event_any,Cox,Penalizer used,0.0,0.0,5
+window 7 d,event_any,Cox,Uno C,0.5086804993999933,0.009996051006242377,5
+window 7 d,event_any,Cox,Harrell C,0.5083205465284267,0.010159717774803463,5
+window 7 d,event_any,RSF,Uno C,0.5070879749349697,0.007513760983657638,5
+window 7 d,event_any,RSF,Harrell C,0.5069628239366745,0.007470101954416496,5
+window 7 d,event_any,Band percentile,Uno C,0.4989283083296899,0.0022973274589964702,5
+window 7 d,event_any,Band percentile,Harrell C,0.4989321126032653,0.0022874971584733003,5
+window 7 d,event_any,Band fixed,Uno C,0.5002001264160968,0.00036709888407402585,5
+window 7 d,event_any,Band fixed,Harrell C,0.5002027812341407,0.00037140000081029717,5
+window 7 d,event_any,Continuous,Uno C,0.49821138062944803,0.004962719501571098,5
+window 7 d,event_any,Continuous,Harrell C,0.4981151113328067,0.004829486904874077,5
+window 7 d,event_any,Continuous (day-W reading),Uno C,0.49456953758625355,0.003323186656812638,5
+window 7 d,event_any,Continuous (day-W reading),Harrell C,0.49426185148190305,0.003030381877124112,5
+window 7 d,event_slow,Cox,Penalizer used,0.0,0.0,5
+window 7 d,event_slow,Cox,Uno C,0.5413764892868232,0.011566861338727781,5
+window 7 d,event_slow,Cox,Harrell C,0.5457621236591524,0.013863145816952272,5
+window 7 d,event_slow,RSF,Uno C,0.5285145160310016,0.008054296743232948,5
+window 7 d,event_slow,RSF,Harrell C,0.531773085085526,0.00937409364397723,5
+window 7 d,event_slow,Band percentile,Uno C,0.5011671386000145,0.006535902938595453,5
+window 7 d,event_slow,Band percentile,Harrell C,0.5021807450505815,0.007107271793239698,5
+window 7 d,event_slow,Band fixed,Uno C,0.5002011727466429,0.00043019759637372634,5
+window 7 d,event_slow,Band fixed,Harrell C,0.5002947453687784,0.0005485173518609606,5
+window 7 d,event_slow,Continuous,Uno C,0.502262537404585,0.012941585386964442,5
+window 7 d,event_slow,Continuous,Harrell C,0.503506929071596,0.011414197790264966,5
+window 7 d,event_slow,Continuous (day-W reading),Uno C,0.49889470252200374,0.014477346691591345,5
+window 7 d,event_slow,Continuous (day-W reading),Harrell C,0.4976604924391121,0.011293231049350051,5
+noise x2 (20%),-,-,Fit failure rate (%),0.05905729890137605,0.007862060215686835,5
+noise x2 (20%),-,-,tau_at_bound rate (%),17.204141882865716,0.31849449834147203,5
+noise x2 (20%),-,-,Labels identical to primary (1 = yes),1.0,0.0,5
+noise x2 (20%),event_any,Cox,Penalizer used,0.0,0.0,5
+noise x2 (20%),event_any,Cox,Uno C,0.5073143573587714,0.00993663472835746,5
+noise x2 (20%),event_any,Cox,Harrell C,0.5069184943525732,0.010025677329794,5
+noise x2 (20%),event_any,RSF,Uno C,0.5033460925754663,0.0073286515228735746,5
+noise x2 (20%),event_any,RSF,Harrell C,0.50311467243406,0.007440499355649479,5
+noise x2 (20%),event_any,Band percentile,Uno C,0.49904359871127746,0.002947238161618895,5
+noise x2 (20%),event_any,Band percentile,Harrell C,0.49899065038381263,0.0029484805427053,5
+noise x2 (20%),event_any,Band fixed,Uno C,0.5001782922590274,0.0003032575265711601,5
+noise x2 (20%),event_any,Band fixed,Harrell C,0.500177895453822,0.00030322983112765885,5
+noise x2 (20%),event_any,Continuous,Uno C,0.49965015394501844,0.002633552536205372,5
+noise x2 (20%),event_any,Continuous,Harrell C,0.49957662257307317,0.00250814604145813,5
+noise x2 (20%),event_any,Continuous (day-W reading),Uno C,0.49965015394501844,0.002633552536205372,5
+noise x2 (20%),event_any,Continuous (day-W reading),Harrell C,0.49957662257307317,0.00250814604145813,5
+noise x2 (20%),event_slow,Cox,Penalizer used,0.0,0.0,5
+noise x2 (20%),event_slow,Cox,Uno C,0.5328614442308919,0.009054065953007595,5
+noise x2 (20%),event_slow,Cox,Harrell C,0.5350219414540003,0.01116027718818117,5
+noise x2 (20%),event_slow,RSF,Uno C,0.5276584850516667,0.005453292988817838,5
+noise x2 (20%),event_slow,RSF,Harrell C,0.5290375253402516,0.007900167276561542,5
+noise x2 (20%),event_slow,Band percentile,Uno C,0.5014435846252413,0.005650232168912253,5
+noise x2 (20%),event_slow,Band percentile,Harrell C,0.5019830474674729,0.005885088726644443,5
+noise x2 (20%),event_slow,Band fixed,Uno C,0.5002435334820554,0.0004936015765540893,5
+noise x2 (20%),event_slow,Band fixed,Harrell C,0.5003226541312471,0.0005583673894314081,5
+noise x2 (20%),event_slow,Continuous,Uno C,0.5031722890961017,0.01086340172193808,5
+noise x2 (20%),event_slow,Continuous,Harrell C,0.505392240787176,0.009559298805620845,5
+noise x2 (20%),event_slow,Continuous (day-W reading),Uno C,0.5031722890961017,0.01086340172193808,5
+noise x2 (20%),event_slow,Continuous (day-W reading),Harrell C,0.505392240787176,0.009559298805620845,5
+noise x3 (30%),-,-,Fit failure rate (%),0.10981516501424622,0.03129283597117949,5
+noise x3 (30%),-,-,tau_at_bound rate (%),22.77785574621094,0.3569089120333332,5
+noise x3 (30%),-,-,Labels identical to primary (1 = yes),1.0,0.0,5
+noise x3 (30%),event_any,Cox,Penalizer used,0.0,0.0,5
+noise x3 (30%),event_any,Cox,Uno C,0.5060863299878455,0.009125025519559625,5
+noise x3 (30%),event_any,Cox,Harrell C,0.5057425448993478,0.009180229300003085,5
+noise x3 (30%),event_any,RSF,Uno C,0.5025582061666944,0.006622854733489901,5
+noise x3 (30%),event_any,RSF,Harrell C,0.5023144454775934,0.006712504324023126,5
+noise x3 (30%),event_any,Band percentile,Uno C,0.49955351832219536,0.002518053806076197,5
+noise x3 (30%),event_any,Band percentile,Harrell C,0.4995035809991653,0.0024862783875509013,5
+noise x3 (30%),event_any,Band fixed,Uno C,0.500345943688761,0.00018954436485723566,5
+noise x3 (30%),event_any,Band fixed,Harrell C,0.5003387079906568,0.00017918215629815907,5
+noise x3 (30%),event_any,Continuous,Uno C,0.4999684662772201,0.0018141081982445495,5
+noise x3 (30%),event_any,Continuous,Harrell C,0.4998189291163838,0.002027847277803434,5
+noise x3 (30%),event_any,Continuous (day-W reading),Uno C,0.4999684662772201,0.0018141081982445495,5
+noise x3 (30%),event_any,Continuous (day-W reading),Harrell C,0.4998189291163838,0.002027847277803434,5
+noise x3 (30%),event_slow,Cox,Penalizer used,0.0,0.0,5
+noise x3 (30%),event_slow,Cox,Uno C,0.5244468070832689,0.007901949414112774,5
+noise x3 (30%),event_slow,Cox,Harrell C,0.525845692613845,0.009860137732026366,5
+noise x3 (30%),event_slow,RSF,Uno C,0.522987354553748,0.0055581188041750225,5
+noise x3 (30%),event_slow,RSF,Harrell C,0.5246367335767157,0.005256116852128874,5
+noise x3 (30%),event_slow,Band percentile,Uno C,0.5014170131632806,0.0045082802176246006,5
+noise x3 (30%),event_slow,Band percentile,Harrell C,0.5019162816791363,0.004158960247750787,5
+noise x3 (30%),event_slow,Band fixed,Uno C,0.5005440232787298,0.0005374723497448186,5
+noise x3 (30%),event_slow,Band fixed,Harrell C,0.5005933427298274,0.0005557181362796542,5
+noise x3 (30%),event_slow,Continuous,Uno C,0.5036337360557095,0.008487945327320143,5
+noise x3 (30%),event_slow,Continuous,Harrell C,0.5056222290148081,0.007964847888886939,5
+noise x3 (30%),event_slow,Continuous (day-W reading),Uno C,0.5036337360557095,0.008487945327320143,5
+noise x3 (30%),event_slow,Continuous (day-W reading),Harrell C,0.5056222290148081,0.007964847888886939,5

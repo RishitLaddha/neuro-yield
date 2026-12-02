@@ -1,0 +1,46 @@
+config,seed,quantity,value
+original_mix,1,Lower limit (kOhm),238.3974407196045
+original_mix,1,Upper limit (kOhm),1021.5366363525394
+original_mix,1,Test channels outside the band (%),5.221143473570658
+original_mix,2,Lower limit (kOhm),238.88297424316406
+original_mix,2,Upper limit (kOhm),1035.3338623046875
+original_mix,2,Test channels outside the band (%),5.2931781884553954
+original_mix,3,Lower limit (kOhm),239.6760726928711
+original_mix,3,Upper limit (kOhm),1037.9101867675777
+original_mix,3,Test channels outside the band (%),4.9925325368039255
+original_mix,4,Lower limit (kOhm),239.37415161132813
+original_mix,4,Upper limit (kOhm),1033.0673828125002
+original_mix,4,Test channels outside the band (%),4.603207665069777
+original_mix,5,Lower limit (kOhm),236.63207092285157
+original_mix,5,Upper limit (kOhm),1019.2606506347646
+original_mix,5,Test channels outside the band (%),4.740061162079511
+calibrated,1,Lower limit (kOhm),238.4286434173584
+calibrated,1,Upper limit (kOhm),1017.220864868164
+calibrated,1,Test channels outside the band (%),5.375647668393782
+calibrated,2,Lower limit (kOhm),238.66805572509767
+calibrated,2,Upper limit (kOhm),1032.4471374511718
+calibrated,2,Test channels outside the band (%),5.235482395976223
+calibrated,3,Lower limit (kOhm),239.586962890625
+calibrated,3,Upper limit (kOhm),1035.1865478515624
+calibrated,3,Test channels outside the band (%),5.06626763574177
+calibrated,4,Lower limit (kOhm),239.37994155883788
+calibrated,4,Upper limit (kOhm),1032.9981506347658
+calibrated,4,Test channels outside the band (%),4.605126067930819
+calibrated,5,Lower limit (kOhm),236.6569793701172
+calibrated,5,Upper limit (kOhm),1018.8450500488282
+calibrated,5,Test channels outside the band (%),4.745243822436038
+positive_control,1,Lower limit (kOhm),239.96153869628907
+positive_control,1,Upper limit (kOhm),1015.8569778442383
+positive_control,1,Test channels outside the band (%),5.282398099067812
+positive_control,2,Lower limit (kOhm),234.21594696044923
+positive_control,2,Upper limit (kOhm),1016.6851806640622
+positive_control,2,Test channels outside the band (%),4.900181488203267
+positive_control,3,Lower limit (kOhm),239.61307373046876
+positive_control,3,Upper limit (kOhm),1019.6839614868164
+positive_control,3,Test channels outside the band (%),4.894204231830726
+positive_control,4,Lower limit (kOhm),239.11559944152833
+positive_control,4,Upper limit (kOhm),1019.2719818115238
+positive_control,4,Test channels outside the band (%),5.36440991490936
+positive_control,5,Lower limit (kOhm),239.83620567321776
+positive_control,5,Upper limit (kOhm),1022.5959121704102
+positive_control,5,Test channels outside the band (%),5.228639096374567

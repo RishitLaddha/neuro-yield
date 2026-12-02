@@ -1,0 +1,91 @@
+config,seed,part,feature,value
+original_mix,1,train,A_hat,108
+original_mix,1,train,dZdt_early,108
+original_mix,1,train,either feature,184
+original_mix,1,test,A_hat,50
+original_mix,1,test,dZdt_early,64
+original_mix,1,test,either feature,96
+original_mix,2,train,A_hat,102
+original_mix,2,train,dZdt_early,102
+original_mix,2,train,either feature,171
+original_mix,2,test,A_hat,33
+original_mix,2,test,dZdt_early,23
+original_mix,2,test,either feature,48
+original_mix,3,train,A_hat,110
+original_mix,3,train,dZdt_early,110
+original_mix,3,train,either feature,183
+original_mix,3,test,A_hat,46
+original_mix,3,test,dZdt_early,45
+original_mix,3,test,either feature,83
+original_mix,4,train,A_hat,110
+original_mix,4,train,dZdt_early,110
+original_mix,4,train,either feature,188
+original_mix,4,test,A_hat,54
+original_mix,4,test,dZdt_early,56
+original_mix,4,test,either feature,92
+original_mix,5,train,A_hat,106
+original_mix,5,train,dZdt_early,106
+original_mix,5,train,either feature,182
+original_mix,5,test,A_hat,38
+original_mix,5,test,dZdt_early,43
+original_mix,5,test,either feature,69
+calibrated,1,train,A_hat,106
+calibrated,1,train,dZdt_early,106
+calibrated,1,train,either feature,180
+calibrated,1,test,A_hat,49
+calibrated,1,test,dZdt_early,63
+calibrated,1,test,either feature,94
+calibrated,2,train,A_hat,102
+calibrated,2,train,dZdt_early,102
+calibrated,2,train,either feature,172
+calibrated,2,test,A_hat,33
+calibrated,2,test,dZdt_early,23
+calibrated,2,test,either feature,48
+calibrated,3,train,A_hat,108
+calibrated,3,train,dZdt_early,108
+calibrated,3,train,either feature,180
+calibrated,3,test,A_hat,44
+calibrated,3,test,dZdt_early,46
+calibrated,3,test,either feature,82
+calibrated,4,train,A_hat,110
+calibrated,4,train,dZdt_early,110
+calibrated,4,train,either feature,188
+calibrated,4,test,A_hat,53
+calibrated,4,test,dZdt_early,56
+calibrated,4,test,either feature,91
+calibrated,5,train,A_hat,106
+calibrated,5,train,dZdt_early,106
+calibrated,5,train,either feature,182
+calibrated,5,test,A_hat,37
+calibrated,5,test,dZdt_early,43
+calibrated,5,test,either feature,68
+positive_control,1,train,A_hat,128
+positive_control,1,train,dZdt_early,128
+positive_control,1,train,either feature,216
+positive_control,1,test,A_hat,55
+positive_control,1,test,dZdt_early,55
+positive_control,1,test,either feature,96
+positive_control,2,train,A_hat,126
+positive_control,2,train,dZdt_early,126
+positive_control,2,train,either feature,220
+positive_control,2,test,A_hat,58
+positive_control,2,test,dZdt_early,55
+positive_control,2,test,either feature,96
+positive_control,3,train,A_hat,128
+positive_control,3,train,dZdt_early,128
+positive_control,3,train,either feature,219
+positive_control,3,test,A_hat,58
+positive_control,3,test,dZdt_early,44
+positive_control,3,test,either feature,82
+positive_control,4,train,A_hat,128
+positive_control,4,train,dZdt_early,128
+positive_control,4,train,either feature,217
+positive_control,4,test,A_hat,67
+positive_control,4,test,dZdt_early,48
+positive_control,4,test,either feature,95
+positive_control,5,train,A_hat,128
+positive_control,5,train,dZdt_early,128
+positive_control,5,train,either feature,220
+positive_control,5,test,A_hat,74
+positive_control,5,test,dZdt_early,46
+positive_control,5,test,either feature,105

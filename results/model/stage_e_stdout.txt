@@ -1,0 +1,26 @@
+window 21 d seed 1: 84 s
+window 21 d seed 2: 88 s
+window 21 d seed 3: 102 s
+window 21 d seed 4: 91 s
+window 21 d seed 5: 93 s
+window 14 d seed 1: 82 s
+window 14 d seed 2: 87 s
+window 14 d seed 3: 154 s
+window 14 d seed 4: 102 s
+window 14 d seed 5: 97 s
+window 7 d seed 1: 102 s
+window 7 d seed 2: 117 s
+window 7 d seed 3: 137 s
+window 7 d seed 4: 149 s
+window 7 d seed 5: 107 s
+noise x2 (20%) seed 1: 107 s
+noise x2 (20%) seed 2: 96 s
+noise x2 (20%) seed 3: 105 s
+noise x2 (20%) seed 4: 102 s
+noise x2 (20%) seed 5: 102 s
+noise x3 (30%) seed 1: 115 s
+noise x3 (30%) seed 2: 104 s
+noise x3 (30%) seed 3: 98 s
+noise x3 (30%) seed 4: 101 s
+noise x3 (30%) seed 5: 100 s
+Stage E (a) total: 43.7 min

@@ -1,0 +1,25 @@
+quantity,mean,sd,n_seeds
+Landmark channels (n),15203.8,474.363995261023,5
+Landmark arrays (n),166.6,5.319774431308154,5
+Train arrays (n),116.4,3.8470768123342705,5
+Test arrays (n),50.2,1.4832396974191333,5
+Train channels (n),10592.6,318.3807469053366,5
+Test channels (n),4611.2,156.43433127034496,5
+Primary events: any failure (n),10345.2,483.9077391404277,5
+Primary events on test arrays (n),3194.8,95.06155900257473,5
+Secondary events: slow failure (n),4468.4,361.7821167498471,5
+Secondary events on test arrays (n),1238.4,110.08769231844221,5
+Failed: abrupt_array (n),5735.8,469.651679439135,5
+Failed: abrupt_channel (n),141.0,14.053469322555197,5
+Failed: slow (n),4468.4,361.7821167498471,5
+Censored: day_365 (n),3619.2,290.2631564632342,5
+Censored: end_of_followup (n),1227.6,233.090754857416,5
+Censored: array_retired (n),11.8,2.8635642126552705,5
+Fit failure rate (%),0.005238242046456558,0.0054379548813533,5
+tau_at_bound rate (%),1.3339404172838818,0.08678268076816276,5
+"tau_at_bound, lower bound (%)",0.732480993589931,0.08156926454636379,5
+"tau_at_bound, upper bound (%)",0.6014594236939509,0.06497913162006418,5
+Median fit rmse (kOhm),38.715640980936676,0.38824572928386814,5
+99.9th percentile of |A_hat| (kOhm),4416.135279907679,353.12811529937295,5
+Channels with A_hat < 0 (%),0.4534103176091889,0.0259884594306411,5
+Feature extraction time (s),9.049728900194168,0.6222566141835514,5

@@ -1,0 +1,110 @@
+original_mix seed 1: features for 15,247 channels in 14.0 s (4 jobs)
+  -> estimated total for 5 seeds: 70 s
+original_mix seed 2: features for 14,528 channels in 14.9 s (4 jobs)
+original_mix seed 3: features for 15,501 channels in 17.2 s (4 jobs)
+original_mix seed 4: features for 15,798 channels in 14.8 s (4 jobs)
+original_mix seed 5: features for 15,127 channels in 14.5 s (4 jobs)
+calibrated seed 1: features for 15,226 channels in 17.5 s (4 jobs)
+  -> estimated total for 5 seeds: 88 s
+calibrated seed 2: features for 14,489 channels in 13.7 s (4 jobs)
+calibrated seed 3: features for 15,448 channels in 14.7 s (4 jobs)
+calibrated seed 4: features for 15,766 channels in 17.5 s (4 jobs)
+calibrated seed 5: features for 15,090 channels in 17.4 s (4 jobs)
+
+## Stage A: landmark set, features, survival curves
+
+**Primary config: original_mix.** Sensitivity config: calibrated. Seeds [1, 2, 3, 4, 5], features from day <= 30. Landmark set: `end_day` > 30. Follow-up is censored at day 365. SD is across seeds.
+
+**Endpoints.** The headline endpoint is **any failure** (primary). The secondary endpoint models the cause-specific hazard of slow failure; abrupt failures are competing events and are censored.
+
+### Counts, fit quality and time, original_mix
+
+| Quantity | seed 1 | seed 2 | seed 3 | seed 4 | seed 5 | mean +/- SD |
+|---|---|---|---|---|---|---|
+| Landmark channels (n) | 15,247 | 14,528 | 15,501 | 15,798 | 15,127 | 15,240 +/- 474 |
+| Landmark arrays (n) | 166 | 159 | 170 | 173 | 165 | 167 +/- 5 |
+| Train arrays (n) | 116 | 111 | 119 | 121 | 115 | 116 +/- 4 |
+| Test arrays (n) | 50 | 48 | 51 | 52 | 50 | 50 +/- 1 |
+| Train channels (n) | 10,612 | 10,145 | 10,814 | 10,997 | 10,549 | 10,623 +/- 320 |
+| Test channels (n) | 4,635 | 4,383 | 4,687 | 4,801 | 4,578 | 4,617 +/- 154 |
+| Primary events: any failure (n) | 10,063 | 9,711 | 10,728 | 10,907 | 10,413 | 10,364 +/- 487 |
+| Primary events on test arrays (n) | 3,088 | 3,186 | 3,258 | 3,308 | 3,102 | 3,188 +/- 96 |
+| Secondary events: slow failure (n) | 4,390 | 4,390 | 4,477 | 5,002 | 3,916 | 4,435 +/- 386 |
+| Secondary events on test arrays (n) | 1,115 | 1,203 | 1,143 | 1,370 | 1,269 | 1,220 +/- 103 |
+| Failed: abrupt_array (n) | 5,520 | 5,159 | 6,120 | 5,750 | 6,366 | 5,783 +/- 478 |
+| Failed: abrupt_channel (n) | 153 | 162 | 131 | 155 | 131 | 146 +/- 14 |
+| Failed: slow (n) | 4,390 | 4,390 | 4,477 | 5,002 | 3,916 | 4,435 +/- 386 |
+| Censored: day_365 (n) | 3,913 | 3,812 | 3,157 | 3,631 | 3,645 | 3,632 +/- 290 |
+| Censored: end_of_followup (n) | 1,259 | 997 | 1,613 | 1,256 | 1,061 | 1,237 +/- 240 |
+| Censored: array_retired (n) | 12 | 8 | 3 | 4 | 8 | 7 +/- 4 |
+| Fit failure rate (%) | 0.033 | 0.028 | 0.045 | 0.000 | 0.033 | 0.028 +/- 0.017 |
+| tau_at_bound rate (%) | 9.097 | 9.210 | 9.045 | 8.963 | 9.341 | 9.131 +/- 0.148 |
+| tau_at_bound, lower bound (%) | 8.913 | 8.969 | 8.825 | 8.767 | 9.103 | 8.915 +/- 0.131 |
+| tau_at_bound, upper bound (%) | 0.184 | 0.241 | 0.219 | 0.196 | 0.238 | 0.216 +/- 0.025 |
+| Fit R^2, 25th percentile | 0.639 | 0.636 | 0.635 | 0.627 | 0.636 | 0.635 +/- 0.005 |
+| Fit R^2, median | 0.783 | 0.780 | 0.782 | 0.778 | 0.781 | 0.781 +/- 0.002 |
+| Fit R^2, 75th percentile | 0.865 | 0.862 | 0.863 | 0.862 | 0.861 | 0.863 +/- 0.001 |
+| Fit rmse (kOhm), 25th percentile | 45.4 | 45.3 | 45.8 | 46.1 | 45.5 | 45.6 +/- 0.3 |
+| Fit rmse (kOhm), median | 62.2 | 63.2 | 63.3 | 63.6 | 63.0 | 63.1 +/- 0.5 |
+| Fit rmse (kOhm), 75th percentile | 88.4 | 89.7 | 90.0 | 90.1 | 89.0 | 89.5 +/- 0.7 |
+| 99.9th percentile of |A_hat| (kOhm) | 3,069.2 | 3,277.8 | 2,783.9 | 2,854.6 | 2,940.4 | 2,985.2 +/- 195.1 |
+| Channels with A_hat < 0 (%) | 0.400 | 0.427 | 0.458 | 0.399 | 0.423 | 0.421 +/- 0.024 |
+| Feature extraction time (s) | 14.0 | 14.9 | 17.2 | 14.8 | 14.5 | 15.1 +/- 1.2 |
+
+**Reading the fit R^2.** R^2 and rmse are worked out per channel on its noisy readings (Z_meas, days 0 to 30). R^2 compares the residual with the spread of that channel's own readings. It is high when the early rise is large relative to the noise. It does not show that Z0, A and tau are each recovered accurately, and it says nothing about predicting failure. With tau near 3 days and a reading every 3 days, most of the rise falls between the first two or three readings.
+
+### Counts and fit quality, calibrated (sensitivity)
+
+| Quantity | seed 1 | seed 2 | seed 3 | seed 4 | seed 5 | mean +/- SD |
+|---|---|---|---|---|---|---|
+| Landmark channels (n) | 15,226 | 14,489 | 15,448 | 15,766 | 15,090 | 15,204 +/- 474 |
+| Landmark arrays (n) | 166 | 159 | 170 | 173 | 165 | 167 +/- 5 |
+| Train arrays (n) | 116 | 111 | 119 | 121 | 115 | 116 +/- 4 |
+| Test arrays (n) | 50 | 48 | 51 | 52 | 50 | 50 +/- 1 |
+| Train channels (n) | 10,594 | 10,115 | 10,770 | 10,967 | 10,517 | 10,593 +/- 318 |
+| Test channels (n) | 4,632 | 4,374 | 4,678 | 4,799 | 4,573 | 4,611 +/- 156 |
+| Primary events: any failure (n) | 10,060 | 9,674 | 10,694 | 10,871 | 10,427 | 10,345 +/- 484 |
+| Primary events on test arrays (n) | 3,089 | 3,186 | 3,260 | 3,318 | 3,121 | 3,195 +/- 95 |
+| Secondary events: slow failure (n) | 4,422 | 4,406 | 4,487 | 5,020 | 4,007 | 4,468 +/- 362 |
+| Secondary events on test arrays (n) | 1,126 | 1,221 | 1,152 | 1,395 | 1,298 | 1,238 +/- 110 |
+| Failed: abrupt_array (n) | 5,489 | 5,112 | 6,080 | 5,703 | 6,295 | 5,736 +/- 470 |
+| Failed: abrupt_channel (n) | 149 | 156 | 127 | 148 | 125 | 141 +/- 14 |
+| Failed: slow (n) | 4,422 | 4,406 | 4,487 | 5,020 | 4,007 | 4,468 +/- 362 |
+| Censored: day_365 (n) | 3,906 | 3,808 | 3,152 | 3,635 | 3,595 | 3,619 +/- 290 |
+| Censored: end_of_followup (n) | 1,249 | 995 | 1,590 | 1,252 | 1,052 | 1,228 +/- 233 |
+| Censored: array_retired (n) | 11 | 12 | 12 | 8 | 16 | 12 +/- 3 |
+| Fit failure rate (%) | 0.033 | 0.028 | 0.045 | 0.000 | 0.033 | 0.028 +/- 0.017 |
+| tau_at_bound rate (%) | 9.123 | 9.241 | 9.056 | 8.975 | 9.344 | 9.148 +/- 0.147 |
+| tau_at_bound, lower bound (%) | 8.932 | 9.000 | 8.830 | 8.778 | 9.105 | 8.929 +/- 0.131 |
+| tau_at_bound, upper bound (%) | 0.190 | 0.242 | 0.227 | 0.197 | 0.239 | 0.219 +/- 0.024 |
+| Fit R^2, 25th percentile | 0.639 | 0.635 | 0.634 | 0.627 | 0.636 | 0.634 +/- 0.005 |
+| Fit R^2, median | 0.783 | 0.780 | 0.782 | 0.778 | 0.781 | 0.781 +/- 0.002 |
+| Fit R^2, 75th percentile | 0.865 | 0.862 | 0.863 | 0.862 | 0.861 | 0.862 +/- 0.002 |
+| Fit rmse (kOhm), 25th percentile | 45.4 | 45.3 | 45.8 | 46.0 | 45.4 | 45.6 +/- 0.3 |
+| Fit rmse (kOhm), median | 62.2 | 63.2 | 63.2 | 63.6 | 63.0 | 63.0 +/- 0.5 |
+| Fit rmse (kOhm), 75th percentile | 88.3 | 89.7 | 90.0 | 90.1 | 89.0 | 89.4 +/- 0.8 |
+| 99.9th percentile of |A_hat| (kOhm) | 3,070.1 | 3,278.1 | 2,784.3 | 2,881.7 | 2,940.6 | 2,991.0 +/- 191.0 |
+| Channels with A_hat < 0 (%) | 0.401 | 0.421 | 0.460 | 0.393 | 0.424 | 0.420 +/- 0.026 |
+| Feature extraction time (s) | 17.5 | 13.7 | 14.7 | 17.5 | 17.4 | 16.1 +/- 1.8 |
+
+`tau_at_bound` means tau_hat is within 1% of a bound (1 or 365 days).
+
+### Features by true mechanism (diagnostic only)
+
+The quartiles are worked out per seed, then averaged. The true mechanism is used only in this table. No model sees it.
+
+| Feature | True mechanism | 25th percentile | Median | 75th percentile |
+|---|---|---|---|---|
+| Z0_hat (kOhm) | encapsulation | 200.75 +/- 2.83 | 274.36 +/- 3.99 | 372.50 +/- 7.35 |
+| Z0_hat (kOhm) | insulation_leak | 202.71 +/- 3.24 | 275.78 +/- 3.67 | 377.29 +/- 5.70 |
+| Z0_hat (kOhm) | neural_loss | 201.63 +/- 1.18 | 275.02 +/- 3.18 | 377.67 +/- 5.94 |
+| A_hat (kOhm) | encapsulation | 286.32 +/- 2.86 | 404.84 +/- 3.94 | 568.90 +/- 4.86 |
+| A_hat (kOhm) | insulation_leak | 287.51 +/- 1.04 | 408.76 +/- 1.44 | 574.00 +/- 3.59 |
+| A_hat (kOhm) | neural_loss | 285.74 +/- 2.83 | 405.91 +/- 4.36 | 571.37 +/- 9.17 |
+| tau_hat (days) | encapsulation | 2.13 +/- 0.02 | 3.20 +/- 0.03 | 4.92 +/- 0.06 |
+| tau_hat (days) | insulation_leak | 2.10 +/- 0.03 | 3.18 +/- 0.04 | 4.84 +/- 0.05 |
+| tau_hat (days) | neural_loss | 2.11 +/- 0.05 | 3.16 +/- 0.04 | 4.80 +/- 0.05 |
+| dZdt_early (kOhm/day) | encapsulation | 19.71 +/- 0.08 | 29.12 +/- 0.31 | 42.30 +/- 0.16 |
+| dZdt_early (kOhm/day) | insulation_leak | 19.83 +/- 0.24 | 29.38 +/- 0.16 | 42.45 +/- 0.27 |
+| dZdt_early (kOhm/day) | neural_loss | 19.82 +/- 0.28 | 29.34 +/- 0.45 | 42.06 +/- 0.62 |
+

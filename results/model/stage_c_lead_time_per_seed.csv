@@ -1,0 +1,1091 @@
+config,method,part,metric,seed,value
+original_mix,Continuous monitor,train,FAR (%),1,15.245775729646697
+original_mix,Continuous monitor,train,Sensitivity (%),1,6.5519713261648755
+original_mix,Continuous monitor,train,Sensitivity - FAR (points),1,-8.69380440348182
+original_mix,Continuous monitor,train,"Lead time, 25th percentile (days)",1,42.0
+original_mix,Continuous monitor,train,"Lead time, median (days)",1,84.0
+original_mix,Continuous monitor,train,"Lead time, 75th percentile (days)",1,147.0
+original_mix,Continuous monitor,train,Caught failures (n),1,457.0
+original_mix,Continuous monitor,train,Failures (n),1,6975.0
+original_mix,Continuous monitor,train,Survivors (n),1,2604.0
+original_mix,Continuous monitor,test,FAR (%),1,15.355233002291827
+original_mix,Continuous monitor,test,Sensitivity (%),1,7.642487046632124
+original_mix,Continuous monitor,test,Sensitivity - FAR (points),1,-7.7127459556597024
+original_mix,Continuous monitor,test,"Lead time, 25th percentile (days)",1,47.0
+original_mix,Continuous monitor,test,"Lead time, median (days)",1,89.0
+original_mix,Continuous monitor,test,"Lead time, 75th percentile (days)",1,147.0
+original_mix,Continuous monitor,test,Caught failures (n),1,236.0
+original_mix,Continuous monitor,test,Failures (n),1,3088.0
+original_mix,Continuous monitor,test,Survivors (n),1,1309.0
+original_mix,Cox,train,FAR (%),1,15.245775729646697
+original_mix,Cox,train,Sensitivity (%),1,18.85304659498208
+original_mix,Cox,train,Sensitivity - FAR (points),1,3.6072708653353827
+original_mix,Cox,train,"Lead time, 25th percentile (days)",1,27.0
+original_mix,Cox,train,"Lead time, median (days)",1,103.0
+original_mix,Cox,train,"Lead time, 75th percentile (days)",1,168.0
+original_mix,Cox,train,Caught failures (n),1,1315.0
+original_mix,Cox,train,Failures (n),1,6975.0
+original_mix,Cox,train,Survivors (n),1,2604.0
+original_mix,Cox,test,FAR (%),1,13.445378151260504
+original_mix,Cox,test,Sensitivity (%),1,17.648963730569946
+original_mix,Cox,test,Sensitivity - FAR (points),1,4.203585579309443
+original_mix,Cox,test,"Lead time, 25th percentile (days)",1,63.0
+original_mix,Cox,test,"Lead time, median (days)",1,122.0
+original_mix,Cox,test,"Lead time, 75th percentile (days)",1,182.0
+original_mix,Cox,test,Caught failures (n),1,545.0
+original_mix,Cox,test,Failures (n),1,3088.0
+original_mix,Cox,test,Survivors (n),1,1309.0
+original_mix,RSF,train,FAR (%),1,15.245775729646697
+original_mix,RSF,train,Sensitivity (%),1,38.32258064516129
+original_mix,RSF,train,Sensitivity - FAR (points),1,23.076804915514597
+original_mix,RSF,train,"Lead time, 25th percentile (days)",1,23.0
+original_mix,RSF,train,"Lead time, median (days)",1,98.0
+original_mix,RSF,train,"Lead time, 75th percentile (days)",1,154.0
+original_mix,RSF,train,Caught failures (n),1,2673.0
+original_mix,RSF,train,Failures (n),1,6975.0
+original_mix,RSF,train,Survivors (n),1,2604.0
+original_mix,RSF,test,FAR (%),1,26.661573720397254
+original_mix,RSF,test,Sensitivity (%),1,31.67098445595855
+original_mix,RSF,test,Sensitivity - FAR (points),1,5.009410735561298
+original_mix,RSF,test,"Lead time, 25th percentile (days)",1,63.0
+original_mix,RSF,test,"Lead time, median (days)",1,119.0
+original_mix,RSF,test,"Lead time, 75th percentile (days)",1,182.0
+original_mix,RSF,test,Caught failures (n),1,978.0
+original_mix,RSF,test,Failures (n),1,3088.0
+original_mix,RSF,test,Survivors (n),1,1309.0
+original_mix,Continuous,train,FAR (%),1,15.245775729646697
+original_mix,Continuous,train,Sensitivity (%),1,14.738351254480285
+original_mix,Continuous,train,Sensitivity - FAR (points),1,-0.5074244751664098
+original_mix,Continuous,train,"Lead time, 25th percentile (days)",1,35.0
+original_mix,Continuous,train,"Lead time, median (days)",1,112.0
+original_mix,Continuous,train,"Lead time, 75th percentile (days)",1,189.0
+original_mix,Continuous,train,Caught failures (n),1,1028.0
+original_mix,Continuous,train,Failures (n),1,6975.0
+original_mix,Continuous,train,Survivors (n),1,2604.0
+original_mix,Continuous,test,FAR (%),1,14.973262032085561
+original_mix,Continuous,test,Sensitivity (%),1,14.345854922279793
+original_mix,Continuous,test,Sensitivity - FAR (points),1,-0.6274071098057665
+original_mix,Continuous,test,"Lead time, 25th percentile (days)",1,63.0
+original_mix,Continuous,test,"Lead time, median (days)",1,124.0
+original_mix,Continuous,test,"Lead time, 75th percentile (days)",1,189.0
+original_mix,Continuous,test,Caught failures (n),1,443.0
+original_mix,Continuous,test,Failures (n),1,3088.0
+original_mix,Continuous,test,Survivors (n),1,1309.0
+original_mix,Band percentile,train,FAR (%),1,5.376344086021505
+original_mix,Band percentile,train,Sensitivity (%),1,4.917562724014337
+original_mix,Band percentile,train,Sensitivity - FAR (points),1,-0.45878136200716846
+original_mix,Band percentile,train,"Lead time, 25th percentile (days)",1,35.0
+original_mix,Band percentile,train,"Lead time, median (days)",1,112.0
+original_mix,Band percentile,train,"Lead time, 75th percentile (days)",1,189.0
+original_mix,Band percentile,train,Caught failures (n),1,343.0
+original_mix,Band percentile,train,Failures (n),1,6975.0
+original_mix,Band percentile,train,Survivors (n),1,2604.0
+original_mix,Band percentile,test,FAR (%),1,5.653170359052712
+original_mix,Band percentile,test,Sensitivity (%),1,5.213730569948186
+original_mix,Band percentile,test,Sensitivity - FAR (points),1,-0.43943978910452597
+original_mix,Band percentile,test,"Lead time, 25th percentile (days)",1,63.0
+original_mix,Band percentile,test,"Lead time, median (days)",1,124.0
+original_mix,Band percentile,test,"Lead time, 75th percentile (days)",1,196.0
+original_mix,Band percentile,test,Caught failures (n),1,161.0
+original_mix,Band percentile,test,Failures (n),1,3088.0
+original_mix,Band percentile,test,Survivors (n),1,1309.0
+original_mix,Band fixed,train,FAR (%),1,0.15360983102918588
+original_mix,Band fixed,train,Sensitivity (%),1,0.12903225806451613
+original_mix,Band fixed,train,Sensitivity - FAR (points),1,-0.02457757296466974
+original_mix,Band fixed,train,"Lead time, 25th percentile (days)",1,63.0
+original_mix,Band fixed,train,"Lead time, median (days)",1,91.0
+original_mix,Band fixed,train,"Lead time, 75th percentile (days)",1,149.0
+original_mix,Band fixed,train,Caught failures (n),1,9.0
+original_mix,Band fixed,train,Failures (n),1,6975.0
+original_mix,Band fixed,train,Survivors (n),1,2604.0
+original_mix,Band fixed,test,FAR (%),1,0.07639419404125286
+original_mix,Band fixed,test,Sensitivity (%),1,0.16191709844559585
+original_mix,Band fixed,test,Sensitivity - FAR (points),1,0.08552290440434299
+original_mix,Band fixed,test,"Lead time, 25th percentile (days)",1,77.0
+original_mix,Band fixed,test,"Lead time, median (days)",1,149.0
+original_mix,Band fixed,test,"Lead time, 75th percentile (days)",1,149.0
+original_mix,Band fixed,test,Caught failures (n),1,5.0
+original_mix,Band fixed,test,Failures (n),1,3088.0
+original_mix,Band fixed,test,Survivors (n),1,1309.0
+original_mix,All test failures (reference),test,"Lead time, median (days)",1,122.0
+original_mix,Continuous monitor,train,FAR (%),2,14.849108367626886
+original_mix,Continuous monitor,train,Sensitivity (%),2,7.555555555555555
+original_mix,Continuous monitor,train,Sensitivity - FAR (points),2,-7.293552812071331
+original_mix,Continuous monitor,train,"Lead time, 25th percentile (days)",2,33.0
+original_mix,Continuous monitor,train,"Lead time, median (days)",2,80.0
+original_mix,Continuous monitor,train,"Lead time, 75th percentile (days)",2,161.0
+original_mix,Continuous monitor,train,Caught failures (n),2,493.0
+original_mix,Continuous monitor,train,Failures (n),2,6525.0
+original_mix,Continuous monitor,train,Survivors (n),2,2916.0
+original_mix,Continuous monitor,test,FAR (%),2,15.401785714285715
+original_mix,Continuous monitor,test,Sensitivity (%),2,6.057752667922159
+original_mix,Continuous monitor,test,Sensitivity - FAR (points),2,-9.344033046363556
+original_mix,Continuous monitor,test,"Lead time, 25th percentile (days)",2,30.0
+original_mix,Continuous monitor,test,"Lead time, median (days)",2,77.0
+original_mix,Continuous monitor,test,"Lead time, 75th percentile (days)",2,133.0
+original_mix,Continuous monitor,test,Caught failures (n),2,193.0
+original_mix,Continuous monitor,test,Failures (n),2,3186.0
+original_mix,Continuous monitor,test,Survivors (n),2,896.0
+original_mix,Cox,train,FAR (%),2,14.849108367626886
+original_mix,Cox,train,Sensitivity (%),2,17.808429118773947
+original_mix,Cox,train,Sensitivity - FAR (points),2,2.95932075114706
+original_mix,Cox,train,"Lead time, 25th percentile (days)",2,42.0
+original_mix,Cox,train,"Lead time, median (days)",2,103.0
+original_mix,Cox,train,"Lead time, 75th percentile (days)",2,184.0
+original_mix,Cox,train,Caught failures (n),2,1162.0
+original_mix,Cox,train,Failures (n),2,6525.0
+original_mix,Cox,train,Survivors (n),2,2916.0
+original_mix,Cox,test,FAR (%),2,14.508928571428573
+original_mix,Cox,test,Sensitivity (%),2,16.72944130571249
+original_mix,Cox,test,Sensitivity - FAR (points),2,2.2205127342839193
+original_mix,Cox,test,"Lead time, 25th percentile (days)",2,26.0
+original_mix,Cox,test,"Lead time, median (days)",2,84.0
+original_mix,Cox,test,"Lead time, 75th percentile (days)",2,168.0
+original_mix,Cox,test,Caught failures (n),2,533.0
+original_mix,Cox,test,Failures (n),2,3186.0
+original_mix,Cox,test,Survivors (n),2,896.0
+original_mix,RSF,train,FAR (%),2,14.849108367626886
+original_mix,RSF,train,Sensitivity (%),2,37.042145593869726
+original_mix,RSF,train,Sensitivity - FAR (points),2,22.193037226242843
+original_mix,RSF,train,"Lead time, 25th percentile (days)",2,39.0
+original_mix,RSF,train,"Lead time, median (days)",2,90.0
+original_mix,RSF,train,"Lead time, 75th percentile (days)",2,168.0
+original_mix,RSF,train,Caught failures (n),2,2417.0
+original_mix,RSF,train,Failures (n),2,6525.0
+original_mix,RSF,train,Survivors (n),2,2916.0
+original_mix,RSF,test,FAR (%),2,26.450892857142854
+original_mix,RSF,test,Sensitivity (%),2,28.02887633396108
+original_mix,RSF,test,Sensitivity - FAR (points),2,1.5779834768182233
+original_mix,RSF,test,"Lead time, 25th percentile (days)",2,28.0
+original_mix,RSF,test,"Lead time, median (days)",2,81.0
+original_mix,RSF,test,"Lead time, 75th percentile (days)",2,161.0
+original_mix,RSF,test,Caught failures (n),2,893.0
+original_mix,RSF,test,Failures (n),2,3186.0
+original_mix,RSF,test,Survivors (n),2,896.0
+original_mix,Continuous,train,FAR (%),2,14.849108367626886
+original_mix,Continuous,train,Sensitivity (%),2,15.279693486590038
+original_mix,Continuous,train,Sensitivity - FAR (points),2,0.43058511896315044
+original_mix,Continuous,train,"Lead time, 25th percentile (days)",2,49.0
+original_mix,Continuous,train,"Lead time, median (days)",2,111.0
+original_mix,Continuous,train,"Lead time, 75th percentile (days)",2,189.0
+original_mix,Continuous,train,Caught failures (n),2,997.0
+original_mix,Continuous,train,Failures (n),2,6525.0
+original_mix,Continuous,train,Survivors (n),2,2916.0
+original_mix,Continuous,test,FAR (%),2,14.955357142857142
+original_mix,Continuous,test,Sensitivity (%),2,13.716258631512869
+original_mix,Continuous,test,Sensitivity - FAR (points),2,-1.2390985113442747
+original_mix,Continuous,test,"Lead time, 25th percentile (days)",2,26.0
+original_mix,Continuous,test,"Lead time, median (days)",2,72.0
+original_mix,Continuous,test,"Lead time, 75th percentile (days)",2,161.0
+original_mix,Continuous,test,Caught failures (n),2,437.0
+original_mix,Continuous,test,Failures (n),2,3186.0
+original_mix,Continuous,test,Survivors (n),2,896.0
+original_mix,Band percentile,train,FAR (%),2,4.869684499314129
+original_mix,Band percentile,train,Sensitivity (%),2,5.134099616858237
+original_mix,Band percentile,train,Sensitivity - FAR (points),2,0.26441511754410896
+original_mix,Band percentile,train,"Lead time, 25th percentile (days)",2,49.0
+original_mix,Band percentile,train,"Lead time, median (days)",2,111.0
+original_mix,Band percentile,train,"Lead time, 75th percentile (days)",2,203.0
+original_mix,Band percentile,train,Caught failures (n),2,335.0
+original_mix,Band percentile,train,Failures (n),2,6525.0
+original_mix,Band percentile,train,Survivors (n),2,2916.0
+original_mix,Band percentile,test,FAR (%),2,4.910714285714286
+original_mix,Band percentile,test,Sensitivity (%),2,4.551161330822348
+original_mix,Band percentile,test,Sensitivity - FAR (points),2,-0.3595529548919375
+original_mix,Band percentile,test,"Lead time, 25th percentile (days)",2,26.0
+original_mix,Band percentile,test,"Lead time, median (days)",2,70.0
+original_mix,Band percentile,test,"Lead time, 75th percentile (days)",2,124.0
+original_mix,Band percentile,test,Caught failures (n),2,145.0
+original_mix,Band percentile,test,Failures (n),2,3186.0
+original_mix,Band percentile,test,Survivors (n),2,896.0
+original_mix,Band fixed,train,FAR (%),2,0.17146776406035666
+original_mix,Band fixed,train,Sensitivity (%),2,0.09195402298850575
+original_mix,Band fixed,train,Sensitivity - FAR (points),2,-0.0795137410718509
+original_mix,Band fixed,train,"Lead time, 25th percentile (days)",2,24.0
+original_mix,Band fixed,train,"Lead time, median (days)",2,60.0
+original_mix,Band fixed,train,"Lead time, 75th percentile (days)",2,157.5
+original_mix,Band fixed,train,Caught failures (n),2,6.0
+original_mix,Band fixed,train,Failures (n),2,6525.0
+original_mix,Band fixed,train,Survivors (n),2,2916.0
+original_mix,Band fixed,test,FAR (%),2,0.2232142857142857
+original_mix,Band fixed,test,Sensitivity (%),2,0.25109855618330196
+original_mix,Band fixed,test,Sensitivity - FAR (points),2,0.027884270469016263
+original_mix,Band fixed,test,"Lead time, 25th percentile (days)",2,21.75
+original_mix,Band fixed,test,"Lead time, median (days)",2,87.5
+original_mix,Band fixed,test,"Lead time, 75th percentile (days)",2,134.75
+original_mix,Band fixed,test,Caught failures (n),2,8.0
+original_mix,Band fixed,test,Failures (n),2,3186.0
+original_mix,Band fixed,test,Survivors (n),2,896.0
+original_mix,All test failures (reference),test,"Lead time, median (days)",2,77.0
+original_mix,Continuous monitor,train,FAR (%),3,14.600685938265556
+original_mix,Continuous monitor,train,Sensitivity (%),3,6.5595716198125835
+original_mix,Continuous monitor,train,Sensitivity - FAR (points),3,-8.041114318452973
+original_mix,Continuous monitor,train,"Lead time, 25th percentile (days)",3,35.0
+original_mix,Continuous monitor,train,"Lead time, median (days)",3,74.5
+original_mix,Continuous monitor,train,"Lead time, 75th percentile (days)",3,140.0
+original_mix,Continuous monitor,train,Caught failures (n),3,490.0
+original_mix,Continuous monitor,train,Failures (n),3,7470.0
+original_mix,Continuous monitor,train,Survivors (n),3,2041.0
+original_mix,Continuous monitor,test,FAR (%),3,11.29032258064516
+original_mix,Continuous monitor,test,Sensitivity (%),3,6.230816451810927
+original_mix,Continuous monitor,test,Sensitivity - FAR (points),3,-5.059506128834234
+original_mix,Continuous monitor,test,"Lead time, 25th percentile (days)",3,29.5
+original_mix,Continuous monitor,test,"Lead time, median (days)",3,59.0
+original_mix,Continuous monitor,test,"Lead time, 75th percentile (days)",3,131.0
+original_mix,Continuous monitor,test,Caught failures (n),3,203.0
+original_mix,Continuous monitor,test,Failures (n),3,3258.0
+original_mix,Continuous monitor,test,Survivors (n),3,1116.0
+original_mix,Cox,train,FAR (%),3,14.600685938265556
+original_mix,Cox,train,Sensitivity (%),3,17.389558232931726
+original_mix,Cox,train,Sensitivity - FAR (points),3,2.7888722946661697
+original_mix,Cox,train,"Lead time, 25th percentile (days)",3,38.0
+original_mix,Cox,train,"Lead time, median (days)",3,84.0
+original_mix,Cox,train,"Lead time, 75th percentile (days)",3,148.0
+original_mix,Cox,train,Caught failures (n),3,1299.0
+original_mix,Cox,train,Failures (n),3,7470.0
+original_mix,Cox,train,Survivors (n),3,2041.0
+original_mix,Cox,test,FAR (%),3,15.32258064516129
+original_mix,Cox,test,Sensitivity (%),3,17.096378146101905
+original_mix,Cox,test,Sensitivity - FAR (points),3,1.773797500940613
+original_mix,Cox,test,"Lead time, 25th percentile (days)",3,39.0
+original_mix,Cox,test,"Lead time, median (days)",3,79.0
+original_mix,Cox,test,"Lead time, 75th percentile (days)",3,154.0
+original_mix,Cox,test,Caught failures (n),3,557.0
+original_mix,Cox,test,Failures (n),3,3258.0
+original_mix,Cox,test,Survivors (n),3,1116.0
+original_mix,RSF,train,FAR (%),3,14.600685938265556
+original_mix,RSF,train,Sensitivity (%),3,45.809906291834004
+original_mix,RSF,train,Sensitivity - FAR (points),3,31.209220353568444
+original_mix,RSF,train,"Lead time, 25th percentile (days)",3,28.0
+original_mix,RSF,train,"Lead time, median (days)",3,70.0
+original_mix,RSF,train,"Lead time, 75th percentile (days)",3,140.0
+original_mix,RSF,train,Caught failures (n),3,3422.0
+original_mix,RSF,train,Failures (n),3,7470.0
+original_mix,RSF,train,Survivors (n),3,2041.0
+original_mix,RSF,test,FAR (%),3,37.27598566308244
+original_mix,RSF,test,Sensitivity (%),3,37.07796193984039
+original_mix,RSF,test,Sensitivity - FAR (points),3,-0.19802372324204676
+original_mix,RSF,test,"Lead time, 25th percentile (days)",3,39.0
+original_mix,RSF,test,"Lead time, median (days)",3,79.0
+original_mix,RSF,test,"Lead time, 75th percentile (days)",3,154.0
+original_mix,RSF,test,Caught failures (n),3,1208.0
+original_mix,RSF,test,Failures (n),3,3258.0
+original_mix,RSF,test,Survivors (n),3,1116.0
+original_mix,Continuous,train,FAR (%),3,14.600685938265556
+original_mix,Continuous,train,Sensitivity (%),3,15.475234270414992
+original_mix,Continuous,train,Sensitivity - FAR (points),3,0.8745483321494357
+original_mix,Continuous,train,"Lead time, 25th percentile (days)",3,44.5
+original_mix,Continuous,train,"Lead time, median (days)",3,91.0
+original_mix,Continuous,train,"Lead time, 75th percentile (days)",3,156.0
+original_mix,Continuous,train,Caught failures (n),3,1156.0
+original_mix,Continuous,train,Failures (n),3,7470.0
+original_mix,Continuous,train,Survivors (n),3,2041.0
+original_mix,Continuous,test,FAR (%),3,12.813620071684587
+original_mix,Continuous,test,Sensitivity (%),3,13.658686310620013
+original_mix,Continuous,test,Sensitivity - FAR (points),3,0.8450662389354269
+original_mix,Continuous,test,"Lead time, 25th percentile (days)",3,39.0
+original_mix,Continuous,test,"Lead time, median (days)",3,94.0
+original_mix,Continuous,test,"Lead time, 75th percentile (days)",3,161.0
+original_mix,Continuous,test,Caught failures (n),3,445.0
+original_mix,Continuous,test,Failures (n),3,3258.0
+original_mix,Continuous,test,Survivors (n),3,1116.0
+original_mix,Band percentile,train,FAR (%),3,5.683488486036257
+original_mix,Band percentile,train,Sensitivity (%),3,5.033467202141901
+original_mix,Band percentile,train,Sensitivity - FAR (points),3,-0.6500212838943559
+original_mix,Band percentile,train,"Lead time, 25th percentile (days)",3,46.5
+original_mix,Band percentile,train,"Lead time, median (days)",3,91.0
+original_mix,Band percentile,train,"Lead time, 75th percentile (days)",3,161.0
+original_mix,Band percentile,train,Caught failures (n),3,376.0
+original_mix,Band percentile,train,Failures (n),3,7470.0
+original_mix,Band percentile,train,Survivors (n),3,2041.0
+original_mix,Band percentile,test,FAR (%),3,3.673835125448029
+original_mix,Band percentile,test,Sensitivity (%),3,4.81890730509515
+original_mix,Band percentile,test,Sensitivity - FAR (points),3,1.145072179647122
+original_mix,Band percentile,test,"Lead time, 25th percentile (days)",3,33.0
+original_mix,Band percentile,test,"Lead time, median (days)",3,79.0
+original_mix,Band percentile,test,"Lead time, 75th percentile (days)",3,175.0
+original_mix,Band percentile,test,Caught failures (n),3,157.0
+original_mix,Band percentile,test,Failures (n),3,3258.0
+original_mix,Band percentile,test,Survivors (n),3,1116.0
+original_mix,Band fixed,train,FAR (%),3,0.14698677119059284
+original_mix,Band fixed,train,Sensitivity (%),3,0.2008032128514056
+original_mix,Band fixed,train,Sensitivity - FAR (points),3,0.05381644166081276
+original_mix,Band fixed,train,"Lead time, 25th percentile (days)",3,49.0
+original_mix,Band fixed,train,"Lead time, median (days)",3,66.0
+original_mix,Band fixed,train,"Lead time, 75th percentile (days)",3,106.5
+original_mix,Band fixed,train,Caught failures (n),3,15.0
+original_mix,Band fixed,train,Failures (n),3,7470.0
+original_mix,Band fixed,train,Survivors (n),3,2041.0
+original_mix,Band fixed,test,FAR (%),3,0.0
+original_mix,Band fixed,test,Sensitivity (%),3,0.1534683855125844
+original_mix,Band fixed,test,Sensitivity - FAR (points),3,0.1534683855125844
+original_mix,Band fixed,test,"Lead time, 25th percentile (days)",3,14.0
+original_mix,Band fixed,test,"Lead time, median (days)",3,24.0
+original_mix,Band fixed,test,"Lead time, 75th percentile (days)",3,79.0
+original_mix,Band fixed,test,Caught failures (n),3,5.0
+original_mix,Band fixed,test,Failures (n),3,3258.0
+original_mix,Band fixed,test,Survivors (n),3,1116.0
+original_mix,All test failures (reference),test,"Lead time, median (days)",3,84.0
+original_mix,Continuous monitor,train,FAR (%),4,14.061358655953251
+original_mix,Continuous monitor,train,Sensitivity (%),4,6.527174628240558
+original_mix,Continuous monitor,train,Sensitivity - FAR (points),4,-7.534184027712694
+original_mix,Continuous monitor,train,"Lead time, 25th percentile (days)",4,34.25
+original_mix,Continuous monitor,train,"Lead time, median (days)",4,77.0
+original_mix,Continuous monitor,train,"Lead time, 75th percentile (days)",4,147.0
+original_mix,Continuous monitor,train,Caught failures (n),4,496.0
+original_mix,Continuous monitor,train,Failures (n),4,7599.0
+original_mix,Continuous monitor,train,Survivors (n),4,2738.0
+original_mix,Continuous monitor,test,FAR (%),4,16.7973124300112
+original_mix,Continuous monitor,test,Sensitivity (%),4,6.3180169286578
+original_mix,Continuous monitor,test,Sensitivity - FAR (points),4,-10.4792955013534
+original_mix,Continuous monitor,test,"Lead time, 25th percentile (days)",4,35.0
+original_mix,Continuous monitor,test,"Lead time, median (days)",4,84.0
+original_mix,Continuous monitor,test,"Lead time, 75th percentile (days)",4,142.0
+original_mix,Continuous monitor,test,Caught failures (n),4,209.0
+original_mix,Continuous monitor,test,Failures (n),4,3308.0
+original_mix,Continuous monitor,test,Survivors (n),4,893.0
+original_mix,Cox,train,FAR (%),4,14.061358655953251
+original_mix,Cox,train,Sensitivity (%),4,16.673246479799975
+original_mix,Cox,train,Sensitivity - FAR (points),4,2.611887823846723
+original_mix,Cox,train,"Lead time, 25th percentile (days)",4,38.0
+original_mix,Cox,train,"Lead time, median (days)",4,91.0
+original_mix,Cox,train,"Lead time, 75th percentile (days)",4,161.0
+original_mix,Cox,train,Caught failures (n),4,1267.0
+original_mix,Cox,train,Failures (n),4,7599.0
+original_mix,Cox,train,Survivors (n),4,2738.0
+original_mix,Cox,test,FAR (%),4,16.573348264277715
+original_mix,Cox,test,Sensitivity (%),4,18.37968561064087
+original_mix,Cox,test,Sensitivity - FAR (points),4,1.8063373463631542
+original_mix,Cox,test,"Lead time, 25th percentile (days)",4,30.0
+original_mix,Cox,test,"Lead time, median (days)",4,82.0
+original_mix,Cox,test,"Lead time, 75th percentile (days)",4,155.75
+original_mix,Cox,test,Caught failures (n),4,608.0
+original_mix,Cox,test,Failures (n),4,3308.0
+original_mix,Cox,test,Survivors (n),4,893.0
+original_mix,RSF,train,FAR (%),4,14.061358655953251
+original_mix,RSF,train,Sensitivity (%),4,40.26845637583892
+original_mix,RSF,train,Sensitivity - FAR (points),4,26.207097719885674
+original_mix,RSF,train,"Lead time, 25th percentile (days)",4,35.0
+original_mix,RSF,train,"Lead time, median (days)",4,77.0
+original_mix,RSF,train,"Lead time, 75th percentile (days)",4,140.0
+original_mix,RSF,train,Caught failures (n),4,3060.0
+original_mix,RSF,train,Failures (n),4,7599.0
+original_mix,RSF,train,Survivors (n),4,2738.0
+original_mix,RSF,test,FAR (%),4,30.79507278835386
+original_mix,RSF,test,Sensitivity (%),4,33.37363966142684
+original_mix,RSF,test,Sensitivity - FAR (points),4,2.578566873072985
+original_mix,RSF,test,"Lead time, 25th percentile (days)",4,30.0
+original_mix,RSF,test,"Lead time, median (days)",4,84.0
+original_mix,RSF,test,"Lead time, 75th percentile (days)",4,168.0
+original_mix,RSF,test,Caught failures (n),4,1104.0
+original_mix,RSF,test,Failures (n),4,3308.0
+original_mix,RSF,test,Survivors (n),4,893.0
+original_mix,Continuous,train,FAR (%),4,14.061358655953251
+original_mix,Continuous,train,Sensitivity (%),4,13.936044216344257
+original_mix,Continuous,train,Sensitivity - FAR (points),4,-0.12531443960899502
+original_mix,Continuous,train,"Lead time, 25th percentile (days)",4,36.0
+original_mix,Continuous,train,"Lead time, median (days)",4,91.0
+original_mix,Continuous,train,"Lead time, 75th percentile (days)",4,169.0
+original_mix,Continuous,train,Caught failures (n),4,1059.0
+original_mix,Continuous,train,Failures (n),4,7599.0
+original_mix,Continuous,train,Survivors (n),4,2738.0
+original_mix,Continuous,test,FAR (%),4,14.781634938409855
+original_mix,Continuous,test,Sensitivity (%),4,14.026602176541717
+original_mix,Continuous,test,Sensitivity - FAR (points),4,-0.755032761868138
+original_mix,Continuous,test,"Lead time, 25th percentile (days)",4,30.0
+original_mix,Continuous,test,"Lead time, median (days)",4,82.0
+original_mix,Continuous,test,"Lead time, 75th percentile (days)",4,175.0
+original_mix,Continuous,test,Caught failures (n),4,464.0
+original_mix,Continuous,test,Failures (n),4,3308.0
+original_mix,Continuous,test,Survivors (n),4,893.0
+original_mix,Band percentile,train,FAR (%),4,5.295836376917458
+original_mix,Band percentile,train,Sensitivity (%),4,4.948019476246874
+original_mix,Band percentile,train,Sensitivity - FAR (points),4,-0.34781690067058335
+original_mix,Band percentile,train,"Lead time, 25th percentile (days)",4,35.0
+original_mix,Band percentile,train,"Lead time, median (days)",4,91.0
+original_mix,Band percentile,train,"Lead time, 75th percentile (days)",4,169.0
+original_mix,Band percentile,train,Caught failures (n),4,376.0
+original_mix,Band percentile,train,Failures (n),4,7599.0
+original_mix,Band percentile,train,Survivors (n),4,2738.0
+original_mix,Band percentile,test,FAR (%),4,5.1511758118701
+original_mix,Band percentile,test,Sensitivity (%),4,4.262394195888755
+original_mix,Band percentile,test,Sensitivity - FAR (points),4,-0.8887816159813461
+original_mix,Band percentile,test,"Lead time, 25th percentile (days)",4,30.0
+original_mix,Band percentile,test,"Lead time, median (days)",4,98.0
+original_mix,Band percentile,test,"Lead time, 75th percentile (days)",4,184.0
+original_mix,Band percentile,test,Caught failures (n),4,141.0
+original_mix,Band percentile,test,Failures (n),4,3308.0
+original_mix,Band percentile,test,Survivors (n),4,893.0
+original_mix,Band fixed,train,FAR (%),4,0.2191380569758948
+original_mix,Band fixed,train,Sensitivity (%),4,0.06579813133307014
+original_mix,Band fixed,train,Sensitivity - FAR (points),4,-0.15333992564282467
+original_mix,Band fixed,train,"Lead time, 25th percentile (days)",4,57.0
+original_mix,Band fixed,train,"Lead time, median (days)",4,59.0
+original_mix,Band fixed,train,"Lead time, 75th percentile (days)",4,189.0
+original_mix,Band fixed,train,Caught failures (n),4,5.0
+original_mix,Band fixed,train,Failures (n),4,7599.0
+original_mix,Band fixed,train,Survivors (n),4,2738.0
+original_mix,Band fixed,test,FAR (%),4,0.0
+original_mix,Band fixed,test,Sensitivity (%),4,0.15114873035066506
+original_mix,Band fixed,test,Sensitivity - FAR (points),4,0.15114873035066506
+original_mix,Band fixed,test,"Lead time, 25th percentile (days)",4,59.0
+original_mix,Band fixed,test,"Lead time, median (days)",4,82.0
+original_mix,Band fixed,test,"Lead time, 75th percentile (days)",4,98.0
+original_mix,Band fixed,test,Caught failures (n),4,5.0
+original_mix,Band fixed,test,Failures (n),4,3308.0
+original_mix,Band fixed,test,Survivors (n),4,893.0
+original_mix,All test failures (reference),test,"Lead time, median (days)",4,84.0
+original_mix,Continuous monitor,train,FAR (%),5,16.789453276463746
+original_mix,Continuous monitor,train,Sensitivity (%),5,5.963616468335385
+original_mix,Continuous monitor,train,Sensitivity - FAR (points),5,-10.82583680812836
+original_mix,Continuous monitor,train,"Lead time, 25th percentile (days)",5,28.75
+original_mix,Continuous monitor,train,"Lead time, median (days)",5,76.5
+original_mix,Continuous monitor,train,"Lead time, 75th percentile (days)",5,147.0
+original_mix,Continuous monitor,train,Caught failures (n),5,436.0
+original_mix,Continuous monitor,train,Failures (n),5,7311.0
+original_mix,Continuous monitor,train,Survivors (n),5,2579.0
+original_mix,Continuous monitor,test,FAR (%),5,14.634146341463413
+original_mix,Continuous monitor,test,Sensitivity (%),5,6.73758865248227
+original_mix,Continuous monitor,test,Sensitivity - FAR (points),5,-7.896557688981145
+original_mix,Continuous monitor,test,"Lead time, 25th percentile (days)",5,35.0
+original_mix,Continuous monitor,test,"Lead time, median (days)",5,61.0
+original_mix,Continuous monitor,test,"Lead time, 75th percentile (days)",5,119.0
+original_mix,Continuous monitor,test,Caught failures (n),5,209.0
+original_mix,Continuous monitor,test,Failures (n),5,3102.0
+original_mix,Continuous monitor,test,Survivors (n),5,1066.0
+original_mix,Cox,train,FAR (%),5,16.789453276463746
+original_mix,Cox,train,Sensitivity (%),5,19.12187115305704
+original_mix,Cox,train,Sensitivity - FAR (points),5,2.332417876593293
+original_mix,Cox,train,"Lead time, 25th percentile (days)",5,29.25
+original_mix,Cox,train,"Lead time, median (days)",5,63.0
+original_mix,Cox,train,"Lead time, 75th percentile (days)",5,154.0
+original_mix,Cox,train,Caught failures (n),5,1398.0
+original_mix,Cox,train,Failures (n),5,7311.0
+original_mix,Cox,train,Survivors (n),5,2579.0
+original_mix,Cox,test,FAR (%),5,16.416510318949342
+original_mix,Cox,test,Sensitivity (%),5,19.954867827208254
+original_mix,Cox,test,Sensitivity - FAR (points),5,3.53835750825891
+original_mix,Cox,test,"Lead time, 25th percentile (days)",5,54.0
+original_mix,Cox,test,"Lead time, median (days)",5,90.0
+original_mix,Cox,test,"Lead time, 75th percentile (days)",5,161.0
+original_mix,Cox,test,Caught failures (n),5,619.0
+original_mix,Cox,test,Failures (n),5,3102.0
+original_mix,Cox,test,Survivors (n),5,1066.0
+original_mix,RSF,train,FAR (%),5,16.789453276463746
+original_mix,RSF,train,Sensitivity (%),5,47.44904937765011
+original_mix,RSF,train,Sensitivity - FAR (points),5,30.65959610118637
+original_mix,RSF,train,"Lead time, 25th percentile (days)",5,26.0
+original_mix,RSF,train,"Lead time, median (days)",5,61.0
+original_mix,RSF,train,"Lead time, 75th percentile (days)",5,146.0
+original_mix,RSF,train,Caught failures (n),5,3469.0
+original_mix,RSF,train,Failures (n),5,7311.0
+original_mix,RSF,train,Survivors (n),5,2579.0
+original_mix,RSF,test,FAR (%),5,36.30393996247655
+original_mix,RSF,test,Sensitivity (%),5,39.490651192778856
+original_mix,RSF,test,Sensitivity - FAR (points),5,3.1867112303023024
+original_mix,RSF,test,"Lead time, 25th percentile (days)",5,53.0
+original_mix,RSF,test,"Lead time, median (days)",5,89.0
+original_mix,RSF,test,"Lead time, 75th percentile (days)",5,161.0
+original_mix,RSF,test,Caught failures (n),5,1225.0
+original_mix,RSF,test,Failures (n),5,3102.0
+original_mix,RSF,test,Survivors (n),5,1066.0
+original_mix,Continuous,train,FAR (%),5,16.789453276463746
+original_mix,Continuous,train,Sensitivity (%),5,15.866502530433593
+original_mix,Continuous,train,Sensitivity - FAR (points),5,-0.9229507460301517
+original_mix,Continuous,train,"Lead time, 25th percentile (days)",5,31.0
+original_mix,Continuous,train,"Lead time, median (days)",5,70.0
+original_mix,Continuous,train,"Lead time, 75th percentile (days)",5,168.0
+original_mix,Continuous,train,Caught failures (n),5,1160.0
+original_mix,Continuous,train,Failures (n),5,7311.0
+original_mix,Continuous,train,Survivors (n),5,2579.0
+original_mix,Continuous,test,FAR (%),5,15.384615384615385
+original_mix,Continuous,test,Sensitivity (%),5,15.731785944551902
+original_mix,Continuous,test,Sensitivity - FAR (points),5,0.347170559936516
+original_mix,Continuous,test,"Lead time, 25th percentile (days)",5,54.0
+original_mix,Continuous,test,"Lead time, median (days)",5,89.0
+original_mix,Continuous,test,"Lead time, 75th percentile (days)",5,161.0
+original_mix,Continuous,test,Caught failures (n),5,488.0
+original_mix,Continuous,test,Failures (n),5,3102.0
+original_mix,Continuous,test,Survivors (n),5,1066.0
+original_mix,Band percentile,train,FAR (%),5,5.001938735944164
+original_mix,Band percentile,train,Sensitivity (%),5,4.924086992203529
+original_mix,Band percentile,train,Sensitivity - FAR (points),5,-0.07785174374063536
+original_mix,Band percentile,train,"Lead time, 25th percentile (days)",5,34.0
+original_mix,Band percentile,train,"Lead time, median (days)",5,84.0
+original_mix,Band percentile,train,"Lead time, 75th percentile (days)",5,182.0
+original_mix,Band percentile,train,Caught failures (n),5,360.0
+original_mix,Band percentile,train,Failures (n),5,7311.0
+original_mix,Band percentile,train,Survivors (n),5,2579.0
+original_mix,Band percentile,test,FAR (%),5,5.628517823639775
+original_mix,Band percentile,test,Sensitivity (%),5,4.126370083816893
+original_mix,Band percentile,test,Sensitivity - FAR (points),5,-1.5021477398228824
+original_mix,Band percentile,test,"Lead time, 25th percentile (days)",5,53.75
+original_mix,Band percentile,test,"Lead time, median (days)",5,89.0
+original_mix,Band percentile,test,"Lead time, 75th percentile (days)",5,155.75
+original_mix,Band percentile,test,Caught failures (n),5,128.0
+original_mix,Band percentile,test,Failures (n),5,3102.0
+original_mix,Band percentile,test,Survivors (n),5,1066.0
+original_mix,Band fixed,train,FAR (%),5,0.038774718883288095
+original_mix,Band fixed,train,Sensitivity (%),5,0.1367801942278758
+original_mix,Band fixed,train,Sensitivity - FAR (points),5,0.0980054753445877
+original_mix,Band fixed,train,"Lead time, 25th percentile (days)",5,17.0
+original_mix,Band fixed,train,"Lead time, median (days)",5,33.0
+original_mix,Band fixed,train,"Lead time, 75th percentile (days)",5,138.75
+original_mix,Band fixed,train,Caught failures (n),5,10.0
+original_mix,Band fixed,train,Failures (n),5,7311.0
+original_mix,Band fixed,train,Survivors (n),5,2579.0
+original_mix,Band fixed,test,FAR (%),5,0.28142589118198874
+original_mix,Band fixed,test,Sensitivity (%),5,0.06447453255963895
+original_mix,Band fixed,test,Sensitivity - FAR (points),5,-0.21695135862234982
+original_mix,Band fixed,test,"Lead time, 25th percentile (days)",5,41.5
+original_mix,Band fixed,test,"Lead time, median (days)",5,79.0
+original_mix,Band fixed,test,"Lead time, 75th percentile (days)",5,116.5
+original_mix,Band fixed,test,Caught failures (n),5,2.0
+original_mix,Band fixed,test,Failures (n),5,3102.0
+original_mix,Band fixed,test,Survivors (n),5,1066.0
+original_mix,All test failures (reference),test,"Lead time, median (days)",5,89.0
+calibrated,Continuous monitor,train,FAR (%),1,14.076923076923077
+calibrated,Continuous monitor,train,Sensitivity (%),1,6.254482857552718
+calibrated,Continuous monitor,train,Sensitivity - FAR (points),1,-7.822440219370358
+calibrated,Continuous monitor,train,"Lead time, 25th percentile (days)",1,42.0
+calibrated,Continuous monitor,train,"Lead time, median (days)",1,82.5
+calibrated,Continuous monitor,train,"Lead time, 75th percentile (days)",1,147.0
+calibrated,Continuous monitor,train,Caught failures (n),1,436.0
+calibrated,Continuous monitor,train,Failures (n),1,6971.0
+calibrated,Continuous monitor,train,Survivors (n),1,2600.0
+calibrated,Continuous monitor,test,FAR (%),1,14.701378254211333
+calibrated,Continuous monitor,test,Sensitivity (%),1,7.122045969569441
+calibrated,Continuous monitor,test,Sensitivity - FAR (points),1,-7.579332284641893
+calibrated,Continuous monitor,test,"Lead time, 25th percentile (days)",1,49.0
+calibrated,Continuous monitor,test,"Lead time, median (days)",1,91.0
+calibrated,Continuous monitor,test,"Lead time, 75th percentile (days)",1,147.0
+calibrated,Continuous monitor,test,Caught failures (n),1,220.0
+calibrated,Continuous monitor,test,Failures (n),1,3089.0
+calibrated,Continuous monitor,test,Survivors (n),1,1306.0
+calibrated,Cox,train,FAR (%),1,14.076923076923077
+calibrated,Cox,train,Sensitivity (%),1,19.09338688853823
+calibrated,Cox,train,Sensitivity - FAR (points),1,5.0164638116151545
+calibrated,Cox,train,"Lead time, 25th percentile (days)",1,27.0
+calibrated,Cox,train,"Lead time, median (days)",1,103.0
+calibrated,Cox,train,"Lead time, 75th percentile (days)",1,161.0
+calibrated,Cox,train,Caught failures (n),1,1331.0
+calibrated,Cox,train,Failures (n),1,6971.0
+calibrated,Cox,train,Survivors (n),1,2600.0
+calibrated,Cox,test,FAR (%),1,13.39969372128637
+calibrated,Cox,test,Sensitivity (%),1,17.966979605050177
+calibrated,Cox,test,Sensitivity - FAR (points),1,4.567285883763808
+calibrated,Cox,test,"Lead time, 25th percentile (days)",1,56.0
+calibrated,Cox,test,"Lead time, median (days)",1,119.0
+calibrated,Cox,test,"Lead time, 75th percentile (days)",1,177.0
+calibrated,Cox,test,Caught failures (n),1,555.0
+calibrated,Cox,test,Failures (n),1,3089.0
+calibrated,Cox,test,Survivors (n),1,1306.0
+calibrated,RSF,train,FAR (%),1,14.076923076923077
+calibrated,RSF,train,Sensitivity (%),1,35.44685124085497
+calibrated,RSF,train,Sensitivity - FAR (points),1,21.369928163931895
+calibrated,RSF,train,"Lead time, 25th percentile (days)",1,23.0
+calibrated,RSF,train,"Lead time, median (days)",1,91.0
+calibrated,RSF,train,"Lead time, 75th percentile (days)",1,149.0
+calibrated,RSF,train,Caught failures (n),1,2471.0
+calibrated,RSF,train,Failures (n),1,6971.0
+calibrated,RSF,train,Survivors (n),1,2600.0
+calibrated,RSF,test,FAR (%),1,24.11944869831547
+calibrated,RSF,test,Sensitivity (%),1,28.747167368080284
+calibrated,RSF,test,Sensitivity - FAR (points),1,4.627718669764816
+calibrated,RSF,test,"Lead time, 25th percentile (days)",1,63.0
+calibrated,RSF,test,"Lead time, median (days)",1,122.0
+calibrated,RSF,test,"Lead time, 75th percentile (days)",1,182.0
+calibrated,RSF,test,Caught failures (n),1,888.0
+calibrated,RSF,test,Failures (n),1,3089.0
+calibrated,RSF,test,Survivors (n),1,1306.0
+calibrated,Continuous,train,FAR (%),1,14.076923076923077
+calibrated,Continuous,train,Sensitivity (%),1,13.355329221058671
+calibrated,Continuous,train,Sensitivity - FAR (points),1,-0.7215938558644053
+calibrated,Continuous,train,"Lead time, 25th percentile (days)",1,29.0
+calibrated,Continuous,train,"Lead time, median (days)",1,104.0
+calibrated,Continuous,train,"Lead time, 75th percentile (days)",1,175.0
+calibrated,Continuous,train,Caught failures (n),1,931.0
+calibrated,Continuous,train,Failures (n),1,6971.0
+calibrated,Continuous,train,Survivors (n),1,2600.0
+calibrated,Continuous,test,FAR (%),1,13.093415007656967
+calibrated,Continuous,test,Sensitivity (%),1,13.111039171252834
+calibrated,Continuous,test,Sensitivity - FAR (points),1,0.017624163595866826
+calibrated,Continuous,test,"Lead time, 25th percentile (days)",1,63.0
+calibrated,Continuous,test,"Lead time, median (days)",1,122.0
+calibrated,Continuous,test,"Lead time, 75th percentile (days)",1,188.0
+calibrated,Continuous,test,Caught failures (n),1,405.0
+calibrated,Continuous,test,Failures (n),1,3089.0
+calibrated,Continuous,test,Survivors (n),1,1306.0
+calibrated,Band percentile,train,FAR (%),1,5.230769230769231
+calibrated,Band percentile,train,Sensitivity (%),1,4.93472959403242
+calibrated,Band percentile,train,Sensitivity - FAR (points),1,-0.29603963673681055
+calibrated,Band percentile,train,"Lead time, 25th percentile (days)",1,35.0
+calibrated,Band percentile,train,"Lead time, median (days)",1,104.5
+calibrated,Band percentile,train,"Lead time, 75th percentile (days)",1,175.0
+calibrated,Band percentile,train,Caught failures (n),1,344.0
+calibrated,Band percentile,train,Failures (n),1,6971.0
+calibrated,Band percentile,train,Survivors (n),1,2600.0
+calibrated,Band percentile,test,FAR (%),1,5.5895865237366005
+calibrated,Band percentile,test,Sensitivity (%),1,5.244415668501133
+calibrated,Band percentile,test,Sensitivity - FAR (points),1,-0.34517085523546737
+calibrated,Band percentile,test,"Lead time, 25th percentile (days)",1,63.0
+calibrated,Band percentile,test,"Lead time, median (days)",1,124.0
+calibrated,Band percentile,test,"Lead time, 75th percentile (days)",1,188.0
+calibrated,Band percentile,test,Caught failures (n),1,162.0
+calibrated,Band percentile,test,Failures (n),1,3089.0
+calibrated,Band percentile,test,Survivors (n),1,1306.0
+calibrated,Band fixed,train,FAR (%),1,0.15384615384615385
+calibrated,Band fixed,train,Sensitivity (%),1,0.12910629751829006
+calibrated,Band fixed,train,Sensitivity - FAR (points),1,-0.024739856327863796
+calibrated,Band fixed,train,"Lead time, 25th percentile (days)",1,63.0
+calibrated,Band fixed,train,"Lead time, median (days)",1,84.0
+calibrated,Band fixed,train,"Lead time, 75th percentile (days)",1,149.0
+calibrated,Band fixed,train,Caught failures (n),1,9.0
+calibrated,Band fixed,train,Failures (n),1,6971.0
+calibrated,Band fixed,train,Survivors (n),1,2600.0
+calibrated,Band fixed,test,FAR (%),1,0.0765696784073507
+calibrated,Band fixed,test,Sensitivity (%),1,0.16186468112657817
+calibrated,Band fixed,test,Sensitivity - FAR (points),1,0.08529500271922749
+calibrated,Band fixed,test,"Lead time, 25th percentile (days)",1,77.0
+calibrated,Band fixed,test,"Lead time, median (days)",1,149.0
+calibrated,Band fixed,test,"Lead time, 75th percentile (days)",1,149.0
+calibrated,Band fixed,test,Caught failures (n),1,5.0
+calibrated,Band fixed,test,Failures (n),1,3089.0
+calibrated,Band fixed,test,Survivors (n),1,1306.0
+calibrated,All test failures (reference),test,"Lead time, median (days)",1,122.0
+calibrated,Continuous monitor,train,FAR (%),2,13.703323055841041
+calibrated,Continuous monitor,train,Sensitivity (%),2,7.120838471023427
+calibrated,Continuous monitor,train,Sensitivity - FAR (points),2,-6.582484584817613
+calibrated,Continuous monitor,train,"Lead time, 25th percentile (days)",2,31.25
+calibrated,Continuous monitor,train,"Lead time, median (days)",2,77.0
+calibrated,Continuous monitor,train,"Lead time, 75th percentile (days)",2,154.0
+calibrated,Continuous monitor,train,Caught failures (n),2,462.0
+calibrated,Continuous monitor,train,Failures (n),2,6488.0
+calibrated,Continuous monitor,train,Survivors (n),2,2919.0
+calibrated,Continuous monitor,test,FAR (%),2,13.948256467941508
+calibrated,Continuous monitor,test,Sensitivity (%),2,6.089139987445072
+calibrated,Continuous monitor,test,Sensitivity - FAR (points),2,-7.859116480496437
+calibrated,Continuous monitor,test,"Lead time, 25th percentile (days)",2,28.0
+calibrated,Continuous monitor,test,"Lead time, median (days)",2,70.0
+calibrated,Continuous monitor,test,"Lead time, 75th percentile (days)",2,126.0
+calibrated,Continuous monitor,test,Caught failures (n),2,194.0
+calibrated,Continuous monitor,test,Failures (n),2,3186.0
+calibrated,Continuous monitor,test,Survivors (n),2,889.0
+calibrated,Cox,train,FAR (%),2,13.703323055841041
+calibrated,Cox,train,Sensitivity (%),2,16.661528976572132
+calibrated,Cox,train,Sensitivity - FAR (points),2,2.9582059207310913
+calibrated,Cox,train,"Lead time, 25th percentile (days)",2,35.0
+calibrated,Cox,train,"Lead time, median (days)",2,98.0
+calibrated,Cox,train,"Lead time, 75th percentile (days)",2,182.0
+calibrated,Cox,train,Caught failures (n),2,1081.0
+calibrated,Cox,train,Failures (n),2,6488.0
+calibrated,Cox,train,Survivors (n),2,2919.0
+calibrated,Cox,test,FAR (%),2,11.811023622047244
+calibrated,Cox,test,Sensitivity (%),2,15.976145637162587
+calibrated,Cox,test,Sensitivity - FAR (points),2,4.165122015115343
+calibrated,Cox,test,"Lead time, 25th percentile (days)",2,26.0
+calibrated,Cox,test,"Lead time, median (days)",2,77.0
+calibrated,Cox,test,"Lead time, 75th percentile (days)",2,161.0
+calibrated,Cox,test,Caught failures (n),2,509.0
+calibrated,Cox,test,Failures (n),2,3186.0
+calibrated,Cox,test,Survivors (n),2,889.0
+calibrated,RSF,train,FAR (%),2,13.703323055841041
+calibrated,RSF,train,Sensitivity (%),2,34.07829839704069
+calibrated,RSF,train,Sensitivity - FAR (points),2,20.37497534119965
+calibrated,RSF,train,"Lead time, 25th percentile (days)",2,35.0
+calibrated,RSF,train,"Lead time, median (days)",2,90.0
+calibrated,RSF,train,"Lead time, 75th percentile (days)",2,162.0
+calibrated,RSF,train,Caught failures (n),2,2211.0
+calibrated,RSF,train,Failures (n),2,6488.0
+calibrated,RSF,train,Survivors (n),2,2919.0
+calibrated,RSF,test,FAR (%),2,23.509561304836897
+calibrated,RSF,test,Sensitivity (%),2,25.863151286880097
+calibrated,RSF,test,Sensitivity - FAR (points),2,2.3535899820432027
+calibrated,RSF,test,"Lead time, 25th percentile (days)",2,28.0
+calibrated,RSF,test,"Lead time, median (days)",2,81.0
+calibrated,RSF,test,"Lead time, 75th percentile (days)",2,161.0
+calibrated,RSF,test,Caught failures (n),2,824.0
+calibrated,RSF,test,Failures (n),2,3186.0
+calibrated,RSF,test,Survivors (n),2,889.0
+calibrated,Continuous,train,FAR (%),2,13.703323055841041
+calibrated,Continuous,train,Sensitivity (%),2,13.964241676942047
+calibrated,Continuous,train,Sensitivity - FAR (points),2,0.2609186211010056
+calibrated,Continuous,train,"Lead time, 25th percentile (days)",2,45.0
+calibrated,Continuous,train,"Lead time, median (days)",2,103.0
+calibrated,Continuous,train,"Lead time, 75th percentile (days)",2,182.0
+calibrated,Continuous,train,Caught failures (n),2,906.0
+calibrated,Continuous,train,Failures (n),2,6488.0
+calibrated,Continuous,train,Survivors (n),2,2919.0
+calibrated,Continuous,test,FAR (%),2,13.498312710911136
+calibrated,Continuous,test,Sensitivity (%),2,12.523540489642185
+calibrated,Continuous,test,Sensitivity - FAR (points),2,-0.9747722212689519
+calibrated,Continuous,test,"Lead time, 25th percentile (days)",2,26.0
+calibrated,Continuous,test,"Lead time, median (days)",2,72.0
+calibrated,Continuous,test,"Lead time, 75th percentile (days)",2,154.0
+calibrated,Continuous,test,Caught failures (n),2,399.0
+calibrated,Continuous,test,Failures (n),2,3186.0
+calibrated,Continuous,test,Survivors (n),2,889.0
+calibrated,Band percentile,train,FAR (%),2,4.898937992463172
+calibrated,Band percentile,train,Sensitivity (%),2,5.040073982737361
+calibrated,Band percentile,train,Sensitivity - FAR (points),2,0.1411359902741889
+calibrated,Band percentile,train,"Lead time, 25th percentile (days)",2,45.0
+calibrated,Band percentile,train,"Lead time, median (days)",2,103.0
+calibrated,Band percentile,train,"Lead time, 75th percentile (days)",2,192.5
+calibrated,Band percentile,train,Caught failures (n),2,327.0
+calibrated,Band percentile,train,Failures (n),2,6488.0
+calibrated,Band percentile,train,Survivors (n),2,2919.0
+calibrated,Band percentile,test,FAR (%),2,4.724409448818897
+calibrated,Band percentile,test,Sensitivity (%),2,4.613935969868174
+calibrated,Band percentile,test,Sensitivity - FAR (points),2,-0.11047347895072404
+calibrated,Band percentile,test,"Lead time, 25th percentile (days)",2,22.0
+calibrated,Band percentile,test,"Lead time, median (days)",2,63.0
+calibrated,Band percentile,test,"Lead time, 75th percentile (days)",2,124.0
+calibrated,Band percentile,test,Caught failures (n),2,147.0
+calibrated,Band percentile,test,Failures (n),2,3186.0
+calibrated,Band percentile,test,Survivors (n),2,889.0
+calibrated,Band fixed,train,FAR (%),2,0.10277492291880781
+calibrated,Band fixed,train,Sensitivity (%),2,0.12330456226880394
+calibrated,Band fixed,train,Sensitivity - FAR (points),2,0.020529639349996135
+calibrated,Band fixed,train,"Lead time, 25th percentile (days)",2,46.0
+calibrated,Band fixed,train,"Lead time, median (days)",2,94.5
+calibrated,Band fixed,train,"Lead time, 75th percentile (days)",2,196.0
+calibrated,Band fixed,train,Caught failures (n),2,8.0
+calibrated,Band fixed,train,Failures (n),2,6488.0
+calibrated,Band fixed,train,Survivors (n),2,2919.0
+calibrated,Band fixed,test,FAR (%),2,0.22497187851518563
+calibrated,Band fixed,test,Sensitivity (%),2,0.2197112366603892
+calibrated,Band fixed,test,Sensitivity - FAR (points),2,-0.005260641854796426
+calibrated,Band fixed,test,"Lead time, 25th percentile (days)",2,21.5
+calibrated,Band fixed,test,"Lead time, median (days)",2,77.0
+calibrated,Band fixed,test,"Lead time, 75th percentile (days)",2,143.5
+calibrated,Band fixed,test,Caught failures (n),2,7.0
+calibrated,Band fixed,test,Failures (n),2,3186.0
+calibrated,Band fixed,test,Survivors (n),2,889.0
+calibrated,All test failures (reference),test,"Lead time, median (days)",2,75.0
+calibrated,Continuous monitor,train,FAR (%),3,12.389813907933398
+calibrated,Continuous monitor,train,Sensitivity (%),3,6.160882432068872
+calibrated,Continuous monitor,train,Sensitivity - FAR (points),3,-6.228931475864527
+calibrated,Continuous monitor,train,"Lead time, 25th percentile (days)",3,33.0
+calibrated,Continuous monitor,train,"Lead time, median (days)",3,70.0
+calibrated,Continuous monitor,train,"Lead time, 75th percentile (days)",3,140.0
+calibrated,Continuous monitor,train,Caught failures (n),3,458.0
+calibrated,Continuous monitor,train,Failures (n),3,7434.0
+calibrated,Continuous monitor,train,Survivors (n),3,2042.0
+calibrated,Continuous monitor,test,FAR (%),3,12.702702702702704
+calibrated,Continuous monitor,test,Sensitivity (%),3,6.104294478527607
+calibrated,Continuous monitor,test,Sensitivity - FAR (points),3,-6.598408224175095
+calibrated,Continuous monitor,test,"Lead time, 25th percentile (days)",3,28.0
+calibrated,Continuous monitor,test,"Lead time, median (days)",3,58.0
+calibrated,Continuous monitor,test,"Lead time, 75th percentile (days)",3,119.0
+calibrated,Continuous monitor,test,Caught failures (n),3,199.0
+calibrated,Continuous monitor,test,Failures (n),3,3260.0
+calibrated,Continuous monitor,test,Survivors (n),3,1110.0
+calibrated,Cox,train,FAR (%),3,12.389813907933398
+calibrated,Cox,train,Sensitivity (%),3,15.429109496906108
+calibrated,Cox,train,Sensitivity - FAR (points),3,3.0392955889727085
+calibrated,Cox,train,"Lead time, 25th percentile (days)",3,35.0
+calibrated,Cox,train,"Lead time, median (days)",3,77.0
+calibrated,Cox,train,"Lead time, 75th percentile (days)",3,147.0
+calibrated,Cox,train,Caught failures (n),3,1147.0
+calibrated,Cox,train,Failures (n),3,7434.0
+calibrated,Cox,train,Survivors (n),3,2042.0
+calibrated,Cox,test,FAR (%),3,12.432432432432433
+calibrated,Cox,test,Sensitivity (%),3,16.226993865030675
+calibrated,Cox,test,Sensitivity - FAR (points),3,3.7945614325982424
+calibrated,Cox,test,"Lead time, 25th percentile (days)",3,35.0
+calibrated,Cox,test,"Lead time, median (days)",3,79.0
+calibrated,Cox,test,"Lead time, 75th percentile (days)",3,147.0
+calibrated,Cox,test,Caught failures (n),3,529.0
+calibrated,Cox,test,Failures (n),3,3260.0
+calibrated,Cox,test,Survivors (n),3,1110.0
+calibrated,RSF,train,FAR (%),3,12.389813907933398
+calibrated,RSF,train,Sensitivity (%),3,39.46731234866828
+calibrated,RSF,train,Sensitivity - FAR (points),3,27.07749844073488
+calibrated,RSF,train,"Lead time, 25th percentile (days)",3,27.0
+calibrated,RSF,train,"Lead time, median (days)",3,66.0
+calibrated,RSF,train,"Lead time, 75th percentile (days)",3,128.0
+calibrated,RSF,train,Caught failures (n),3,2934.0
+calibrated,RSF,train,Failures (n),3,7434.0
+calibrated,RSF,train,Survivors (n),3,2042.0
+calibrated,RSF,test,FAR (%),3,29.36936936936937
+calibrated,RSF,test,Sensitivity (%),3,33.03680981595092
+calibrated,RSF,test,Sensitivity - FAR (points),3,3.667440446581549
+calibrated,RSF,test,"Lead time, 25th percentile (days)",3,39.0
+calibrated,RSF,test,"Lead time, median (days)",3,79.0
+calibrated,RSF,test,"Lead time, 75th percentile (days)",3,147.0
+calibrated,RSF,test,Caught failures (n),3,1077.0
+calibrated,RSF,test,Failures (n),3,3260.0
+calibrated,RSF,test,Survivors (n),3,1110.0
+calibrated,Continuous,train,FAR (%),3,12.389813907933398
+calibrated,Continuous,train,Sensitivity (%),3,12.227602905569007
+calibrated,Continuous,train,Sensitivity - FAR (points),3,-0.16221100236439162
+calibrated,Continuous,train,"Lead time, 25th percentile (days)",3,43.0
+calibrated,Continuous,train,"Lead time, median (days)",3,84.0
+calibrated,Continuous,train,"Lead time, 75th percentile (days)",3,154.0
+calibrated,Continuous,train,Caught failures (n),3,909.0
+calibrated,Continuous,train,Failures (n),3,7434.0
+calibrated,Continuous,train,Survivors (n),3,2042.0
+calibrated,Continuous,test,FAR (%),3,9.45945945945946
+calibrated,Continuous,test,Sensitivity (%),3,11.28834355828221
+calibrated,Continuous,test,Sensitivity - FAR (points),3,1.8288840988227486
+calibrated,Continuous,test,"Lead time, 25th percentile (days)",3,39.0
+calibrated,Continuous,test,"Lead time, median (days)",3,91.0
+calibrated,Continuous,test,"Lead time, 75th percentile (days)",3,154.0
+calibrated,Continuous,test,Caught failures (n),3,368.0
+calibrated,Continuous,test,Failures (n),3,3260.0
+calibrated,Continuous,test,Survivors (n),3,1110.0
+calibrated,Band percentile,train,FAR (%),3,5.778648383937316
+calibrated,Band percentile,train,Sensitivity (%),3,4.990583804143126
+calibrated,Band percentile,train,Sensitivity - FAR (points),3,-0.7880645797941899
+calibrated,Band percentile,train,"Lead time, 25th percentile (days)",3,45.0
+calibrated,Band percentile,train,"Lead time, median (days)",3,84.0
+calibrated,Band percentile,train,"Lead time, 75th percentile (days)",3,156.0
+calibrated,Band percentile,train,Caught failures (n),3,371.0
+calibrated,Band percentile,train,Failures (n),3,7434.0
+calibrated,Band percentile,train,Survivors (n),3,2042.0
+calibrated,Band percentile,test,FAR (%),3,3.873873873873874
+calibrated,Band percentile,test,Sensitivity (%),3,4.9079754601226995
+calibrated,Band percentile,test,Sensitivity - FAR (points),3,1.0341015862488256
+calibrated,Band percentile,test,"Lead time, 25th percentile (days)",3,33.0
+calibrated,Band percentile,test,"Lead time, median (days)",3,79.0
+calibrated,Band percentile,test,"Lead time, 75th percentile (days)",3,161.0
+calibrated,Band percentile,test,Caught failures (n),3,160.0
+calibrated,Band percentile,test,Failures (n),3,3260.0
+calibrated,Band percentile,test,Survivors (n),3,1110.0
+calibrated,Band fixed,train,FAR (%),3,0.14691478942213515
+calibrated,Band fixed,train,Sensitivity (%),3,0.20177562550443903
+calibrated,Band fixed,train,Sensitivity - FAR (points),3,0.05486083608230389
+calibrated,Band fixed,train,"Lead time, 25th percentile (days)",3,49.0
+calibrated,Band fixed,train,"Lead time, median (days)",3,66.0
+calibrated,Band fixed,train,"Lead time, 75th percentile (days)",3,106.5
+calibrated,Band fixed,train,Caught failures (n),3,15.0
+calibrated,Band fixed,train,Failures (n),3,7434.0
+calibrated,Band fixed,train,Survivors (n),3,2042.0
+calibrated,Band fixed,test,FAR (%),3,0.0
+calibrated,Band fixed,test,Sensitivity (%),3,0.15337423312883436
+calibrated,Band fixed,test,Sensitivity - FAR (points),3,0.15337423312883436
+calibrated,Band fixed,test,"Lead time, 25th percentile (days)",3,14.0
+calibrated,Band fixed,test,"Lead time, median (days)",3,24.0
+calibrated,Band fixed,test,"Lead time, 75th percentile (days)",3,79.0
+calibrated,Band fixed,test,Caught failures (n),3,5.0
+calibrated,Band fixed,test,Failures (n),3,3260.0
+calibrated,Band fixed,test,Survivors (n),3,1110.0
+calibrated,All test failures (reference),test,"Lead time, median (days)",3,84.0
+calibrated,Continuous monitor,train,FAR (%),4,12.944162436548224
+calibrated,Continuous monitor,train,Sensitivity (%),4,6.235932741956838
+calibrated,Continuous monitor,train,Sensitivity - FAR (points),4,-6.708229694591385
+calibrated,Continuous monitor,train,"Lead time, 25th percentile (days)",4,35.0
+calibrated,Continuous monitor,train,"Lead time, median (days)",4,70.0
+calibrated,Continuous monitor,train,"Lead time, 75th percentile (days)",4,146.0
+calibrated,Continuous monitor,train,Caught failures (n),4,471.0
+calibrated,Continuous monitor,train,Failures (n),4,7553.0
+calibrated,Continuous monitor,train,Survivors (n),4,2758.0
+calibrated,Continuous monitor,test,FAR (%),4,16.191562143671607
+calibrated,Continuous monitor,test,Sensitivity (%),4,5.937311633514166
+calibrated,Continuous monitor,test,Sensitivity - FAR (points),4,-10.254250510157444
+calibrated,Continuous monitor,test,"Lead time, 25th percentile (days)",4,30.0
+calibrated,Continuous monitor,test,"Lead time, median (days)",4,84.0
+calibrated,Continuous monitor,test,"Lead time, 75th percentile (days)",4,138.0
+calibrated,Continuous monitor,test,Caught failures (n),4,197.0
+calibrated,Continuous monitor,test,Failures (n),4,3318.0
+calibrated,Continuous monitor,test,Survivors (n),4,877.0
+calibrated,Cox,train,FAR (%),4,12.944162436548224
+calibrated,Cox,train,Sensitivity (%),4,16.602674433999734
+calibrated,Cox,train,Sensitivity - FAR (points),4,3.6585119974515106
+calibrated,Cox,train,"Lead time, 25th percentile (days)",4,36.0
+calibrated,Cox,train,"Lead time, median (days)",4,84.0
+calibrated,Cox,train,"Lead time, 75th percentile (days)",4,147.0
+calibrated,Cox,train,Caught failures (n),4,1254.0
+calibrated,Cox,train,Failures (n),4,7553.0
+calibrated,Cox,train,Survivors (n),4,2758.0
+calibrated,Cox,test,FAR (%),4,13.797035347776509
+calibrated,Cox,test,Sensitivity (%),4,18.05304400241109
+calibrated,Cox,test,Sensitivity - FAR (points),4,4.2560086546345826
+calibrated,Cox,test,"Lead time, 25th percentile (days)",4,30.0
+calibrated,Cox,test,"Lead time, median (days)",4,77.0
+calibrated,Cox,test,"Lead time, 75th percentile (days)",4,154.0
+calibrated,Cox,test,Caught failures (n),4,599.0
+calibrated,Cox,test,Failures (n),4,3318.0
+calibrated,Cox,test,Survivors (n),4,877.0
+calibrated,RSF,train,FAR (%),4,12.944162436548224
+calibrated,RSF,train,Sensitivity (%),4,35.78710446180326
+calibrated,RSF,train,Sensitivity - FAR (points),4,22.842942025255038
+calibrated,RSF,train,"Lead time, 25th percentile (days)",4,34.5
+calibrated,RSF,train,"Lead time, median (days)",4,70.0
+calibrated,RSF,train,"Lead time, 75th percentile (days)",4,133.0
+calibrated,RSF,train,Caught failures (n),4,2703.0
+calibrated,RSF,train,Failures (n),4,7553.0
+calibrated,RSF,train,Survivors (n),4,2758.0
+calibrated,RSF,test,FAR (%),4,26.45381984036488
+calibrated,RSF,test,Sensitivity (%),4,30.892103676913802
+calibrated,RSF,test,Sensitivity - FAR (points),4,4.438283836548923
+calibrated,RSF,test,"Lead time, 25th percentile (days)",4,30.0
+calibrated,RSF,test,"Lead time, median (days)",4,82.0
+calibrated,RSF,test,"Lead time, 75th percentile (days)",4,154.0
+calibrated,RSF,test,Caught failures (n),4,1025.0
+calibrated,RSF,test,Failures (n),4,3318.0
+calibrated,RSF,test,Survivors (n),4,877.0
+calibrated,Continuous,train,FAR (%),4,12.944162436548224
+calibrated,Continuous,train,Sensitivity (%),4,13.160333642261355
+calibrated,Continuous,train,Sensitivity - FAR (points),4,0.21617120571313098
+calibrated,Continuous,train,"Lead time, 25th percentile (days)",4,35.0
+calibrated,Continuous,train,"Lead time, median (days)",4,86.0
+calibrated,Continuous,train,"Lead time, 75th percentile (days)",4,161.0
+calibrated,Continuous,train,Caught failures (n),4,994.0
+calibrated,Continuous,train,Failures (n),4,7553.0
+calibrated,Continuous,train,Survivors (n),4,2758.0
+calibrated,Continuous,test,FAR (%),4,14.02508551881414
+calibrated,Continuous,test,Sensitivity (%),4,13.381555153707053
+calibrated,Continuous,test,Sensitivity - FAR (points),4,-0.6435303651070867
+calibrated,Continuous,test,"Lead time, 25th percentile (days)",4,29.0
+calibrated,Continuous,test,"Lead time, median (days)",4,73.5
+calibrated,Continuous,test,"Lead time, 75th percentile (days)",4,154.0
+calibrated,Continuous,test,Caught failures (n),4,444.0
+calibrated,Continuous,test,Failures (n),4,3318.0
+calibrated,Continuous,test,Survivors (n),4,877.0
+calibrated,Band percentile,train,FAR (%),4,5.257432922407541
+calibrated,Band percentile,train,Sensitivity (%),4,4.96491460346882
+calibrated,Band percentile,train,Sensitivity - FAR (points),4,-0.2925183189387212
+calibrated,Band percentile,train,"Lead time, 25th percentile (days)",4,35.0
+calibrated,Band percentile,train,"Lead time, median (days)",4,86.0
+calibrated,Band percentile,train,"Lead time, 75th percentile (days)",4,164.0
+calibrated,Band percentile,train,Caught failures (n),4,375.0
+calibrated,Band percentile,train,Failures (n),4,7553.0
+calibrated,Band percentile,train,Survivors (n),4,2758.0
+calibrated,Band percentile,test,FAR (%),4,5.131128848346636
+calibrated,Band percentile,test,Sensitivity (%),4,4.249547920433996
+calibrated,Band percentile,test,Sensitivity - FAR (points),4,-0.8815809279126396
+calibrated,Band percentile,test,"Lead time, 25th percentile (days)",4,30.0
+calibrated,Band percentile,test,"Lead time, median (days)",4,82.0
+calibrated,Band percentile,test,"Lead time, 75th percentile (days)",4,176.0
+calibrated,Band percentile,test,Caught failures (n),4,141.0
+calibrated,Band percentile,test,Failures (n),4,3318.0
+calibrated,Band percentile,test,Survivors (n),4,877.0
+calibrated,Band fixed,train,FAR (%),4,0.21754894851341552
+calibrated,Band fixed,train,Sensitivity (%),4,0.06619886137958426
+calibrated,Band fixed,train,Sensitivity - FAR (points),4,-0.15135008713383125
+calibrated,Band fixed,train,"Lead time, 25th percentile (days)",4,57.0
+calibrated,Band fixed,train,"Lead time, median (days)",4,59.0
+calibrated,Band fixed,train,"Lead time, 75th percentile (days)",4,91.0
+calibrated,Band fixed,train,Caught failures (n),4,5.0
+calibrated,Band fixed,train,Failures (n),4,7553.0
+calibrated,Band fixed,train,Survivors (n),4,2758.0
+calibrated,Band fixed,test,FAR (%),4,0.11402508551881414
+calibrated,Band fixed,test,Sensitivity (%),4,0.12055455093429776
+calibrated,Band fixed,test,Sensitivity - FAR (points),4,0.006529465415483623
+calibrated,Band fixed,test,"Lead time, 25th percentile (days)",4,25.25
+calibrated,Band fixed,test,"Lead time, median (days)",4,55.5
+calibrated,Band fixed,test,"Lead time, 75th percentile (days)",4,86.0
+calibrated,Band fixed,test,Caught failures (n),4,4.0
+calibrated,Band fixed,test,Failures (n),4,3318.0
+calibrated,Band fixed,test,Survivors (n),4,877.0
+calibrated,All test failures (reference),test,"Lead time, median (days)",4,82.0
+calibrated,Continuous monitor,train,FAR (%),5,14.874411302982733
+calibrated,Continuous monitor,train,Sensitivity (%),5,5.871886120996441
+calibrated,Continuous monitor,train,Sensitivity - FAR (points),5,-9.00252518198629
+calibrated,Continuous monitor,train,"Lead time, 25th percentile (days)",5,31.0
+calibrated,Continuous monitor,train,"Lead time, median (days)",5,71.0
+calibrated,Continuous monitor,train,"Lead time, 75th percentile (days)",5,147.0
+calibrated,Continuous monitor,train,Caught failures (n),5,429.0
+calibrated,Continuous monitor,train,Failures (n),5,7306.0
+calibrated,Continuous monitor,train,Survivors (n),5,2548.0
+calibrated,Continuous monitor,test,FAR (%),5,13.56255969436485
+calibrated,Continuous monitor,test,Sensitivity (%),5,6.568407561678949
+calibrated,Continuous monitor,test,Sensitivity - FAR (points),5,-6.994152132685902
+calibrated,Continuous monitor,test,"Lead time, 25th percentile (days)",5,35.0
+calibrated,Continuous monitor,test,"Lead time, median (days)",5,65.0
+calibrated,Continuous monitor,test,"Lead time, 75th percentile (days)",5,119.0
+calibrated,Continuous monitor,test,Caught failures (n),5,205.0
+calibrated,Continuous monitor,test,Failures (n),5,3121.0
+calibrated,Continuous monitor,test,Survivors (n),5,1047.0
+calibrated,Cox,train,FAR (%),5,14.874411302982733
+calibrated,Cox,train,Sensitivity (%),5,19.230769230769234
+calibrated,Cox,train,Sensitivity - FAR (points),5,4.3563579277865
+calibrated,Cox,train,"Lead time, 25th percentile (days)",5,30.0
+calibrated,Cox,train,"Lead time, median (days)",5,69.0
+calibrated,Cox,train,"Lead time, 75th percentile (days)",5,154.0
+calibrated,Cox,train,Caught failures (n),5,1405.0
+calibrated,Cox,train,Failures (n),5,7306.0
+calibrated,Cox,train,Survivors (n),5,2548.0
+calibrated,Cox,test,FAR (%),5,15.377268385864372
+calibrated,Cox,test,Sensitivity (%),5,19.769304710028837
+calibrated,Cox,test,Sensitivity - FAR (points),5,4.392036324164464
+calibrated,Cox,test,"Lead time, 25th percentile (days)",5,53.0
+calibrated,Cox,test,"Lead time, median (days)",5,90.0
+calibrated,Cox,test,"Lead time, 75th percentile (days)",5,161.0
+calibrated,Cox,test,Caught failures (n),5,617.0
+calibrated,Cox,test,Failures (n),5,3121.0
+calibrated,Cox,test,Survivors (n),5,1047.0
+calibrated,RSF,train,FAR (%),5,14.874411302982733
+calibrated,RSF,train,Sensitivity (%),5,41.62332329592116
+calibrated,RSF,train,Sensitivity - FAR (points),5,26.748911992938428
+calibrated,RSF,train,"Lead time, 25th percentile (days)",5,26.0
+calibrated,RSF,train,"Lead time, median (days)",5,59.0
+calibrated,RSF,train,"Lead time, 75th percentile (days)",5,142.0
+calibrated,RSF,train,Caught failures (n),5,3041.0
+calibrated,RSF,train,Failures (n),5,7306.0
+calibrated,RSF,train,Survivors (n),5,2548.0
+calibrated,RSF,test,FAR (%),5,29.703915950334288
+calibrated,RSF,test,Sensitivity (%),5,35.40531880807434
+calibrated,RSF,test,Sensitivity - FAR (points),5,5.701402857740051
+calibrated,RSF,test,"Lead time, 25th percentile (days)",5,53.0
+calibrated,RSF,test,"Lead time, median (days)",5,89.0
+calibrated,RSF,test,"Lead time, 75th percentile (days)",5,161.0
+calibrated,RSF,test,Caught failures (n),5,1105.0
+calibrated,RSF,test,Failures (n),5,3121.0
+calibrated,RSF,test,Survivors (n),5,1047.0
+calibrated,Continuous,train,FAR (%),5,14.874411302982733
+calibrated,Continuous,train,Sensitivity (%),5,14.221188064604434
+calibrated,Continuous,train,Sensitivity - FAR (points),5,-0.6532232383782977
+calibrated,Continuous,train,"Lead time, 25th percentile (days)",5,31.0
+calibrated,Continuous,train,"Lead time, median (days)",5,69.0
+calibrated,Continuous,train,"Lead time, 75th percentile (days)",5,163.0
+calibrated,Continuous,train,Caught failures (n),5,1039.0
+calibrated,Continuous,train,Failures (n),5,7306.0
+calibrated,Continuous,train,Survivors (n),5,2548.0
+calibrated,Continuous,test,FAR (%),5,14.326647564469914
+calibrated,Continuous,test,Sensitivity (%),5,13.585389298301825
+calibrated,Continuous,test,Sensitivity - FAR (points),5,-0.7412582661680878
+calibrated,Continuous,test,"Lead time, 25th percentile (days)",5,54.0
+calibrated,Continuous,test,"Lead time, median (days)",5,89.0
+calibrated,Continuous,test,"Lead time, 75th percentile (days)",5,161.0
+calibrated,Continuous,test,Caught failures (n),5,424.0
+calibrated,Continuous,test,Failures (n),5,3121.0
+calibrated,Continuous,test,Survivors (n),5,1047.0
+calibrated,Band percentile,train,FAR (%),5,4.9058084772370485
+calibrated,Band percentile,train,Sensitivity (%),5,4.927456884752258
+calibrated,Band percentile,train,Sensitivity - FAR (points),5,0.021648407515209578
+calibrated,Band percentile,train,"Lead time, 25th percentile (days)",5,30.25
+calibrated,Band percentile,train,"Lead time, median (days)",5,84.0
+calibrated,Band percentile,train,"Lead time, 75th percentile (days)",5,179.75
+calibrated,Band percentile,train,Caught failures (n),5,360.0
+calibrated,Band percentile,train,Failures (n),5,7306.0
+calibrated,Band percentile,train,Survivors (n),5,2548.0
+calibrated,Band percentile,test,FAR (%),5,5.730659025787966
+calibrated,Band percentile,test,Sensitivity (%),5,4.197372636975329
+calibrated,Band percentile,test,Sensitivity - FAR (points),5,-1.5332863888126373
+calibrated,Band percentile,test,"Lead time, 25th percentile (days)",5,53.0
+calibrated,Band percentile,test,"Lead time, median (days)",5,89.0
+calibrated,Band percentile,test,"Lead time, 75th percentile (days)",5,126.5
+calibrated,Band percentile,test,Caught failures (n),5,131.0
+calibrated,Band percentile,test,Failures (n),5,3121.0
+calibrated,Band percentile,test,Survivors (n),5,1047.0
+calibrated,Band fixed,train,FAR (%),5,0.03924646781789639
+calibrated,Band fixed,train,Sensitivity (%),5,0.13687380235422938
+calibrated,Band fixed,train,Sensitivity - FAR (points),5,0.09762733453633302
+calibrated,Band fixed,train,"Lead time, 25th percentile (days)",5,17.0
+calibrated,Band fixed,train,"Lead time, median (days)",5,33.0
+calibrated,Band fixed,train,"Lead time, 75th percentile (days)",5,138.75
+calibrated,Band fixed,train,Caught failures (n),5,10.0
+calibrated,Band fixed,train,Failures (n),5,7306.0
+calibrated,Band fixed,train,Survivors (n),5,2548.0
+calibrated,Band fixed,test,FAR (%),5,0.28653295128939826
+calibrated,Band fixed,test,Sensitivity (%),5,0.06408202499198974
+calibrated,Band fixed,test,Sensitivity - FAR (points),5,-0.2224509262974085
+calibrated,Band fixed,test,"Lead time, 25th percentile (days)",5,41.5
+calibrated,Band fixed,test,"Lead time, median (days)",5,79.0
+calibrated,Band fixed,test,"Lead time, 75th percentile (days)",5,116.5
+calibrated,Band fixed,test,Caught failures (n),5,2.0
+calibrated,Band fixed,test,Failures (n),5,3121.0
+calibrated,Band fixed,test,Survivors (n),5,1047.0
+calibrated,All test failures (reference),test,"Lead time, median (days)",5,89.0

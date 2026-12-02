@@ -1,0 +1,7 @@
+config,endpoint,input,mean,sd,n_seeds
+positive_control,event_any,"Cox, fitted features",0.6167105256640729,0.007114772585905699,5
+positive_control,event_any,Oracle Cox (truth),0.6403966707262814,0.008757908558329919,5
+original_mix,event_any,"Cox, fitted features",0.5051548085521935,0.012179358939270253,5
+original_mix,event_any,Oracle Cox (truth),0.5110502425008769,0.009986789812555625,5
+original_mix,event_slow,"Cox, fitted features",0.5421425544960541,0.014047428362167439,5
+original_mix,event_slow,Oracle Cox (truth),0.5515321746513598,0.011259072986603691,5

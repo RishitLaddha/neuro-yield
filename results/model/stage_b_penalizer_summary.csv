@@ -1,0 +1,7 @@
+config,endpoint,mean,sd,n_seeds
+original_mix,event_any,0.0,0.0,5
+original_mix,event_slow,0.0,0.0,5
+calibrated,event_any,0.0,0.0,5
+calibrated,event_slow,0.0,0.0,5
+positive_control,event_any,0.0,0.0,5
+positive_control_strong,event_any,0.0,0.0,5

@@ -1,0 +1,221 @@
+config,seed,quantity,value
+original_mix,1,Train median of day-30 Z (kOhm),697.9897766113281
+original_mix,1,Band percentile: lower limit (kOhm),334.3961608886719
+original_mix,1,Band percentile: upper limit (kOhm),1489.0484832763677
+original_mix,1,Band percentile: test channels flagged (%),5.199568500539374
+original_mix,1,Band percentile: test channels below the lower limit (n),108.0
+original_mix,1,Band percentile: test channels above the upper limit (n),133.0
+original_mix,1,Band fixed: lower limit (kOhm),50.0
+original_mix,1,Band fixed: upper limit (kOhm),3000.0
+original_mix,1,Band fixed: test channels flagged (%),0.15102481121898598
+original_mix,1,Band fixed: test channels below the lower limit (n),0.0
+original_mix,1,Band fixed: test channels above the upper limit (n),7.0
+original_mix,2,Train median of day-30 Z (kOhm),702.8812866210938
+original_mix,2,Band percentile: lower limit (kOhm),334.3297546386719
+original_mix,2,Band percentile: upper limit (kOhm),1510.4379638671871
+original_mix,2,Band percentile: test channels flagged (%),4.699977184576774
+original_mix,2,Band percentile: test channels below the lower limit (n),109.0
+original_mix,2,Band percentile: test channels above the upper limit (n),97.0
+original_mix,2,Band fixed: lower limit (kOhm),50.0
+original_mix,2,Band fixed: upper limit (kOhm),3000.0
+original_mix,2,Band fixed: test channels flagged (%),0.22815423226100845
+original_mix,2,Band fixed: test channels below the lower limit (n),0.0
+original_mix,2,Band fixed: test channels above the upper limit (n),10.0
+original_mix,3,Train median of day-30 Z (kOhm),704.6607666015625
+original_mix,3,Band percentile: lower limit (kOhm),338.5170333862305
+original_mix,3,Band percentile: upper limit (kOhm),1514.7602630615231
+original_mix,3,Band percentile: test channels flagged (%),4.608491572434393
+original_mix,3,Band percentile: test channels below the lower limit (n),116.0
+original_mix,3,Band percentile: test channels above the upper limit (n),100.0
+original_mix,3,Band fixed: lower limit (kOhm),50.0
+original_mix,3,Band fixed: upper limit (kOhm),3000.0
+original_mix,3,Band fixed: test channels flagged (%),0.10667804565820355
+original_mix,3,Band fixed: test channels below the lower limit (n),0.0
+original_mix,3,Band fixed: test channels above the upper limit (n),5.0
+original_mix,4,Train median of day-30 Z (kOhm),706.7371215820312
+original_mix,4,Band percentile: lower limit (kOhm),337.96668395996096
+original_mix,4,Band percentile: upper limit (kOhm),1500.6125244140626
+original_mix,4,Band percentile: test channels flagged (%),4.665694646948553
+original_mix,4,Band percentile: test channels below the lower limit (n),110.0
+original_mix,4,Band percentile: test channels above the upper limit (n),114.0
+original_mix,4,Band fixed: lower limit (kOhm),50.0
+original_mix,4,Band fixed: upper limit (kOhm),3000.0
+original_mix,4,Band fixed: test channels flagged (%),0.10414496979795876
+original_mix,4,Band fixed: test channels below the lower limit (n),0.0
+original_mix,4,Band fixed: test channels above the upper limit (n),5.0
+original_mix,5,Train median of day-30 Z (kOhm),701.5363159179688
+original_mix,5,Band percentile: lower limit (kOhm),334.00071105957034
+original_mix,5,Band percentile: upper limit (kOhm),1488.8578613281243
+original_mix,5,Band percentile: test channels flagged (%),4.565312363477501
+original_mix,5,Band percentile: test channels below the lower limit (n),105.0
+original_mix,5,Band percentile: test channels above the upper limit (n),104.0
+original_mix,5,Band fixed: lower limit (kOhm),50.0
+original_mix,5,Band fixed: upper limit (kOhm),3000.0
+original_mix,5,Band fixed: test channels flagged (%),0.109217999126256
+original_mix,5,Band fixed: test channels below the lower limit (n),0.0
+original_mix,5,Band fixed: test channels above the upper limit (n),5.0
+calibrated,1,Train median of day-30 Z (kOhm),697.4037170410156
+calibrated,1,Band percentile: lower limit (kOhm),334.31962966918945
+calibrated,1,Band percentile: upper limit (kOhm),1487.6648986816406
+calibrated,1,Band percentile: test channels flagged (%),5.20293609671848
+calibrated,1,Band percentile: test channels below the lower limit (n),108.0
+calibrated,1,Band percentile: test channels above the upper limit (n),133.0
+calibrated,1,Band fixed: lower limit (kOhm),50.0
+calibrated,1,Band fixed: upper limit (kOhm),3000.0
+calibrated,1,Band fixed: test channels flagged (%),0.15112262521588948
+calibrated,1,Band fixed: test channels below the lower limit (n),0.0
+calibrated,1,Band fixed: test channels above the upper limit (n),7.0
+calibrated,2,Train median of day-30 Z (kOhm),702.134765625
+calibrated,2,Band percentile: lower limit (kOhm),334.26439208984374
+calibrated,2,Band percentile: upper limit (kOhm),1511.4212951660147
+calibrated,2,Band percentile: test channels flagged (%),4.686785550983082
+calibrated,2,Band percentile: test channels below the lower limit (n),109.0
+calibrated,2,Band percentile: test channels above the upper limit (n),96.0
+calibrated,2,Band fixed: lower limit (kOhm),50.0
+calibrated,2,Band fixed: upper limit (kOhm),3000.0
+calibrated,2,Band fixed: test channels flagged (%),0.205761316872428
+calibrated,2,Band fixed: test channels below the lower limit (n),0.0
+calibrated,2,Band fixed: test channels above the upper limit (n),9.0
+calibrated,3,Train median of day-30 Z (kOhm),703.8412780761719
+calibrated,3,Band percentile: lower limit (kOhm),338.49963226318357
+calibrated,3,Band percentile: upper limit (kOhm),1509.113638305664
+calibrated,3,Band percentile: test channels flagged (%),4.7028644719965795
+calibrated,3,Band percentile: test channels below the lower limit (n),117.0
+calibrated,3,Band percentile: test channels above the upper limit (n),103.0
+calibrated,3,Band fixed: lower limit (kOhm),50.0
+calibrated,3,Band fixed: upper limit (kOhm),3000.0
+calibrated,3,Band fixed: test channels flagged (%),0.10688328345446774
+calibrated,3,Band fixed: test channels below the lower limit (n),0.0
+calibrated,3,Band fixed: test channels above the upper limit (n),5.0
+calibrated,4,Train median of day-30 Z (kOhm),706.4335327148438
+calibrated,4,Band percentile: lower limit (kOhm),337.9212051391602
+calibrated,4,Band percentile: upper limit (kOhm),1500.433111572266
+calibrated,4,Band percentile: test channels flagged (%),4.688476765992915
+calibrated,4,Band percentile: test channels below the lower limit (n),111.0
+calibrated,4,Band percentile: test channels above the upper limit (n),114.0
+calibrated,4,Band fixed: lower limit (kOhm),50.0
+calibrated,4,Band fixed: upper limit (kOhm),3000.0
+calibrated,4,Band fixed: test channels flagged (%),0.10418837257762034
+calibrated,4,Band fixed: test channels below the lower limit (n),0.0
+calibrated,4,Band fixed: test channels above the upper limit (n),5.0
+calibrated,5,Train median of day-30 Z (kOhm),700.766845703125
+calibrated,5,Band percentile: lower limit (kOhm),334.0099822998047
+calibrated,5,Band percentile: upper limit (kOhm),1488.5075805664062
+calibrated,5,Band percentile: test channels flagged (%),4.5921714410671335
+calibrated,5,Band percentile: test channels below the lower limit (n),105.0
+calibrated,5,Band percentile: test channels above the upper limit (n),105.0
+calibrated,5,Band fixed: lower limit (kOhm),50.0
+calibrated,5,Band fixed: upper limit (kOhm),3000.0
+calibrated,5,Band fixed: test channels flagged (%),0.10933741526350316
+calibrated,5,Band fixed: test channels below the lower limit (n),0.0
+calibrated,5,Band fixed: test channels above the upper limit (n),5.0
+positive_control,1,Train median of day-30 Z (kOhm),690.2124938964844
+positive_control,1,Band percentile: lower limit (kOhm),337.4068969726562
+positive_control,1,Band percentile: upper limit (kOhm),1478.3238037109375
+positive_control,1,Band percentile: test channels flagged (%),5.081337963809176
+positive_control,1,Band percentile: test channels below the lower limit (n),141.0
+positive_control,1,Band percentile: test channels above the upper limit (n),137.0
+positive_control,1,Band fixed: lower limit (kOhm),50.0
+positive_control,1,Band fixed: upper limit (kOhm),3000.0
+positive_control,1,Band fixed: test channels flagged (%),0.14622555291537195
+positive_control,1,Band fixed: test channels below the lower limit (n),0.0
+positive_control,1,Band fixed: test channels above the upper limit (n),8.0
+positive_control,2,Train median of day-30 Z (kOhm),690.886962890625
+positive_control,2,Band percentile: lower limit (kOhm),330.7600067138672
+positive_control,2,Band percentile: upper limit (kOhm),1471.06690673828
+positive_control,2,Band percentile: test channels flagged (%),4.809437386569873
+positive_control,2,Band percentile: test channels below the lower limit (n),138.0
+positive_control,2,Band percentile: test channels above the upper limit (n),127.0
+positive_control,2,Band fixed: lower limit (kOhm),50.0
+positive_control,2,Band fixed: upper limit (kOhm),3000.0
+positive_control,2,Band fixed: test channels flagged (%),0.07259528130671505
+positive_control,2,Band fixed: test channels below the lower limit (n),0.0
+positive_control,2,Band fixed: test channels above the upper limit (n),4.0
+positive_control,3,Train median of day-30 Z (kOhm),704.2364501953125
+positive_control,3,Band percentile: lower limit (kOhm),339.1966117858887
+positive_control,3,Band percentile: upper limit (kOhm),1480.081674194336
+positive_control,3,Band percentile: test channels flagged (%),5.041398344066237
+positive_control,3,Band percentile: test channels below the lower limit (n),136.0
+positive_control,3,Band percentile: test channels above the upper limit (n),138.0
+positive_control,3,Band fixed: lower limit (kOhm),50.0
+positive_control,3,Band fixed: upper limit (kOhm),3000.0
+positive_control,3,Band fixed: test channels flagged (%),0.1655933762649494
+positive_control,3,Band fixed: test channels below the lower limit (n),0.0
+positive_control,3,Band fixed: test channels above the upper limit (n),9.0
+positive_control,4,Train median of day-30 Z (kOhm),704.5135498046875
+positive_control,4,Band percentile: lower limit (kOhm),339.1547218322754
+positive_control,4,Band percentile: upper limit (kOhm),1490.456546020508
+positive_control,4,Band percentile: test channels flagged (%),5.160932297447281
+positive_control,4,Band percentile: test channels below the lower limit (n),148.0
+positive_control,4,Band percentile: test channels above the upper limit (n),131.0
+positive_control,4,Band fixed: lower limit (kOhm),50.0
+positive_control,4,Band fixed: upper limit (kOhm),3000.0
+positive_control,4,Band fixed: test channels flagged (%),0.20347761746207915
+positive_control,4,Band fixed: test channels below the lower limit (n),0.0
+positive_control,4,Band fixed: test channels above the upper limit (n),11.0
+positive_control,5,Train median of day-30 Z (kOhm),699.9827575683594
+positive_control,5,Band percentile: lower limit (kOhm),337.6763259887695
+positive_control,5,Band percentile: upper limit (kOhm),1489.8756622314456
+positive_control,5,Band percentile: test channels flagged (%),5.210420841683367
+positive_control,5,Band percentile: test channels below the lower limit (n),165.0
+positive_control,5,Band percentile: test channels above the upper limit (n),121.0
+positive_control,5,Band fixed: lower limit (kOhm),50.0
+positive_control,5,Band fixed: upper limit (kOhm),3000.0
+positive_control,5,Band fixed: test channels flagged (%),0.1093095281472035
+positive_control,5,Band fixed: test channels below the lower limit (n),0.0
+positive_control,5,Band fixed: test channels above the upper limit (n),6.0
+positive_control_strong,1,Train median of day-30 Z (kOhm),608.125244140625
+positive_control_strong,1,Band percentile: lower limit (kOhm),319.49521484375
+positive_control_strong,1,Band percentile: upper limit (kOhm),1071.9154541015625
+positive_control_strong,1,Band percentile: test channels flagged (%),5.812484205205965
+positive_control_strong,1,Band percentile: test channels below the lower limit (n),100.0
+positive_control_strong,1,Band percentile: test channels above the upper limit (n),130.0
+positive_control_strong,1,Band fixed: lower limit (kOhm),50.0
+positive_control_strong,1,Band fixed: upper limit (kOhm),3000.0
+positive_control_strong,1,Band fixed: test channels flagged (%),0.10108668182966893
+positive_control_strong,1,Band fixed: test channels below the lower limit (n),0.0
+positive_control_strong,1,Band fixed: test channels above the upper limit (n),4.0
+positive_control_strong,2,Train median of day-30 Z (kOhm),607.900390625
+positive_control_strong,2,Band percentile: lower limit (kOhm),313.8341468811035
+positive_control_strong,2,Band percentile: upper limit (kOhm),1111.935461425781
+positive_control_strong,2,Band percentile: test channels flagged (%),5.36779324055666
+positive_control_strong,2,Band percentile: test channels below the lower limit (n),105.0
+positive_control_strong,2,Band percentile: test channels above the upper limit (n),111.0
+positive_control_strong,2,Band fixed: lower limit (kOhm),50.0
+positive_control_strong,2,Band fixed: upper limit (kOhm),3000.0
+positive_control_strong,2,Band fixed: test channels flagged (%),0.049701789264413515
+positive_control_strong,2,Band fixed: test channels below the lower limit (n),0.0
+positive_control_strong,2,Band fixed: test channels above the upper limit (n),2.0
+positive_control_strong,3,Train median of day-30 Z (kOhm),614.964599609375
+positive_control_strong,3,Band percentile: lower limit (kOhm),321.68042907714846
+positive_control_strong,3,Band percentile: upper limit (kOhm),1104.6142089843754
+positive_control_strong,3,Band percentile: test channels flagged (%),5.148005148005148
+positive_control_strong,3,Band percentile: test channels below the lower limit (n),93.0
+positive_control_strong,3,Band percentile: test channels above the upper limit (n),107.0
+positive_control_strong,3,Band fixed: lower limit (kOhm),50.0
+positive_control_strong,3,Band fixed: upper limit (kOhm),3000.0
+positive_control_strong,3,Band fixed: test channels flagged (%),0.10296010296010295
+positive_control_strong,3,Band fixed: test channels below the lower limit (n),0.0
+positive_control_strong,3,Band fixed: test channels above the upper limit (n),4.0
+positive_control_strong,4,Train median of day-30 Z (kOhm),614.151123046875
+positive_control_strong,4,Band percentile: lower limit (kOhm),318.8448089599609
+positive_control_strong,4,Band percentile: upper limit (kOhm),1103.1020751953122
+positive_control_strong,4,Band percentile: test channels flagged (%),4.89891135303266
+positive_control_strong,4,Band percentile: test channels below the lower limit (n),102.0
+positive_control_strong,4,Band percentile: test channels above the upper limit (n),87.0
+positive_control_strong,4,Band fixed: lower limit (kOhm),50.0
+positive_control_strong,4,Band fixed: upper limit (kOhm),3000.0
+positive_control_strong,4,Band fixed: test channels flagged (%),0.02592016588906169
+positive_control_strong,4,Band fixed: test channels below the lower limit (n),0.0
+positive_control_strong,4,Band fixed: test channels above the upper limit (n),1.0
+positive_control_strong,5,Train median of day-30 Z (kOhm),617.0741882324219
+positive_control_strong,5,Band percentile: lower limit (kOhm),320.0792335510254
+positive_control_strong,5,Band percentile: upper limit (kOhm),1105.7770568847654
+positive_control_strong,5,Band percentile: test channels flagged (%),4.770273663068039
+positive_control_strong,5,Band percentile: test channels below the lower limit (n),115.0
+positive_control_strong,5,Band percentile: test channels above the upper limit (n),75.0
+positive_control_strong,5,Band fixed: lower limit (kOhm),50.0
+positive_control_strong,5,Band fixed: upper limit (kOhm),3000.0
+positive_control_strong,5,Band fixed: test channels flagged (%),0.05021340697966357
+positive_control_strong,5,Band fixed: test channels below the lower limit (n),0.0
+positive_control_strong,5,Band fixed: test channels above the upper limit (n),2.0

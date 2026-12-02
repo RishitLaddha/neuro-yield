@@ -1,0 +1,95 @@
+original_mix seed 1: 67 s
+original_mix seed 2: 63 s
+original_mix seed 3: 74 s
+original_mix seed 4: 74 s
+original_mix seed 5: 82 s
+calibrated seed 1: 69 s
+calibrated seed 2: 66 s
+calibrated seed 3: 69 s
+calibrated seed 4: 73 s
+calibrated seed 5: 95 s
+Harrell C reproduces Stage B exactly (within floating-point tolerance)
+## Stage C: metrics on test arrays
+
+**Primary config: original_mix. Sensitivity config: calibrated.** Seeds [1, 2, 3, 4, 5], mean +/- SD. **Any failure is the headline endpoint.** The secondary endpoint models the cause-specific hazard of slow failure; abrupt failures are competing events and are censored. Harrell C was checked against Stage B and matches.
+
+### Discrimination
+
+Uno C is truncated at 334 days, with censoring weights from train arrays. AUC is cumulative/dynamic, at days after the day-30 landmark. **The requested 365 days after the landmark is past the end of follow-up (335 days), so 334 is used.** The original plan's 60 and 152 days (implant days 90 and 182) are in the CSV files. For the AUC only, failures after day 334 count as still working at day 334. The weights assume censoring unrelated to risk; for the secondary endpoint this includes abrupt failures.
+
+| Config | Endpoint | Model | Harrell C | Uno C | AUC at 90 d | AUC at 180 d | AUC at 334 d |
+|---|---|---|---|---|---|---|---|
+| original_mix | any failure (primary) | Cox | 0.509 +/- 0.011 | 0.509 +/- 0.011 | 0.507 +/- 0.020 | 0.514 +/- 0.018 | 0.528 +/- 0.013 |
+| original_mix | any failure (primary) | RSF | 0.509 +/- 0.006 | 0.509 +/- 0.006 | 0.511 +/- 0.010 | 0.513 +/- 0.008 | 0.518 +/- 0.011 |
+| original_mix | any failure (primary) | Band percentile | 0.499 +/- 0.002 | 0.499 +/- 0.002 | 0.499 +/- 0.002 | 0.498 +/- 0.003 | 0.498 +/- 0.005 |
+| original_mix | any failure (primary) | Band fixed | 0.500 +/- 0.000 | 0.500 +/- 0.000 | 0.500 +/- 0.001 | 0.500 +/- 0.001 | 0.500 +/- 0.001 |
+| original_mix | any failure (primary) | Continuous | 0.498 +/- 0.005 | 0.498 +/- 0.005 | 0.499 +/- 0.004 | 0.497 +/- 0.012 | 0.500 +/- 0.009 |
+| original_mix | slow failure (secondary) | Cox | 0.547 +/- 0.012 | 0.543 +/- 0.010 | 0.560 +/- 0.019 | 0.554 +/- 0.016 | 0.554 +/- 0.007 |
+| original_mix | slow failure (secondary) | RSF | 0.534 +/- 0.012 | 0.529 +/- 0.011 | 0.551 +/- 0.016 | 0.536 +/- 0.019 | 0.534 +/- 0.014 |
+| original_mix | slow failure (secondary) | Band percentile | 0.502 +/- 0.007 | 0.501 +/- 0.007 | 0.505 +/- 0.010 | 0.501 +/- 0.009 | 0.500 +/- 0.008 |
+| original_mix | slow failure (secondary) | Band fixed | 0.500 +/- 0.001 | 0.500 +/- 0.000 | 0.500 +/- 0.001 | 0.501 +/- 0.001 | 0.500 +/- 0.001 |
+| original_mix | slow failure (secondary) | Continuous | 0.504 +/- 0.011 | 0.502 +/- 0.013 | 0.505 +/- 0.010 | 0.502 +/- 0.021 | 0.504 +/- 0.016 |
+| calibrated | any failure (primary) | Cox | 0.519 +/- 0.008 | 0.519 +/- 0.008 | 0.518 +/- 0.013 | 0.529 +/- 0.011 | 0.545 +/- 0.010 |
+| calibrated | any failure (primary) | RSF | 0.517 +/- 0.006 | 0.517 +/- 0.006 | 0.518 +/- 0.012 | 0.526 +/- 0.007 | 0.534 +/- 0.007 |
+| calibrated | any failure (primary) | Band percentile | 0.500 +/- 0.002 | 0.500 +/- 0.002 | 0.500 +/- 0.003 | 0.500 +/- 0.003 | 0.498 +/- 0.005 |
+| calibrated | any failure (primary) | Band fixed | 0.500 +/- 0.000 | 0.500 +/- 0.000 | 0.500 +/- 0.001 | 0.500 +/- 0.001 | 0.500 +/- 0.001 |
+| calibrated | any failure (primary) | Continuous | 0.499 +/- 0.005 | 0.499 +/- 0.005 | 0.500 +/- 0.005 | 0.499 +/- 0.013 | 0.498 +/- 0.009 |
+| calibrated | slow failure (secondary) | Cox | 0.572 +/- 0.010 | 0.564 +/- 0.009 | 0.592 +/- 0.016 | 0.583 +/- 0.008 | 0.577 +/- 0.005 |
+| calibrated | slow failure (secondary) | RSF | 0.560 +/- 0.011 | 0.553 +/- 0.010 | 0.580 +/- 0.013 | 0.565 +/- 0.016 | 0.562 +/- 0.008 |
+| calibrated | slow failure (secondary) | Band percentile | 0.504 +/- 0.006 | 0.502 +/- 0.006 | 0.506 +/- 0.011 | 0.504 +/- 0.007 | 0.500 +/- 0.007 |
+| calibrated | slow failure (secondary) | Band fixed | 0.500 +/- 0.001 | 0.500 +/- 0.000 | 0.501 +/- 0.001 | 0.501 +/- 0.001 | 0.500 +/- 0.001 |
+| calibrated | slow failure (secondary) | Continuous | 0.505 +/- 0.011 | 0.502 +/- 0.012 | 0.510 +/- 0.012 | 0.506 +/- 0.021 | 0.501 +/- 0.015 |
+
+**RSF's edge over the continuous threshold on any failure (primary config) is statistically clear but practically negligible** (Harrell C about +0.011, with RSF only about 0.51).
+
+### Calibration at day 365 (Cox and RSF only)
+
+The static baselines give no probability, so they are excluded.
+
+| Config | Endpoint | Model | Mean predicted risk by day 365 (%) | Observed, Kaplan-Meier (%) | Mean |predicted - observed| over deciles (points) | Predicted risk, top minus bottom decile (points) | Observed risk, top minus bottom decile (points) |
+|---|---|---|---|---|---|---|---|
+| original_mix | any failure (primary) | Cox | 70.7 +/- 3.4 | 71.9 +/- 1.9 | 3.0 +/- 2.9 | 8.8 +/- 1.8 | 7.0 +/- 2.5 |
+| original_mix | any failure (primary) | RSF | 71.0 +/- 3.3 | 71.9 +/- 1.9 | 4.0 +/- 2.4 | 16.1 +/- 1.6 | 5.6 +/- 3.4 |
+| original_mix | slow failure (secondary) | Cox | 47.5 +/- 4.4 | 45.2 +/- 4.1 | 6.4 +/- 2.7 | 15.3 +/- 1.0 | 15.5 +/- 1.3 |
+| original_mix | slow failure (secondary) | RSF | 47.8 +/- 4.4 | 45.2 +/- 4.1 | 6.9 +/- 2.6 | 23.8 +/- 1.1 | 11.5 +/- 1.9 |
+| calibrated | any failure (primary) | Cox | 70.6 +/- 3.4 | 72.1 +/- 1.9 | 3.6 +/- 2.7 | 11.8 +/- 2.1 | 10.0 +/- 3.0 |
+| calibrated | any failure (primary) | RSF | 70.9 +/- 3.4 | 72.1 +/- 1.9 | 3.6 +/- 2.7 | 18.3 +/- 1.8 | 9.1 +/- 1.7 |
+| calibrated | slow failure (secondary) | Cox | 47.4 +/- 4.1 | 45.6 +/- 4.2 | 6.6 +/- 2.2 | 21.9 +/- 1.9 | 21.5 +/- 3.1 |
+| calibrated | slow failure (secondary) | RSF | 47.6 +/- 4.2 | 45.6 +/- 4.2 | 6.7 +/- 2.8 | 28.3 +/- 1.4 | 16.2 +/- 3.3 |
+
+### Lead time at matched false-alarm rate (any failure)
+
+**Continuous monitor:** reads every reading after day 30 and flags at the second consecutive reading outside the train percentile band. A flag on or after the failure day is a miss. **FAR** is the share of channels still working after day 365 that get flagged by day 365. Cox, RSF and the continuous baseline flag at day 30, with a cut-off set on train survivors to match the monitor's train FAR. The two static bands use their own rule (outside the band), so **their FAR is not matched**.
+
+Monitor FAR (%):
+
+| Config | train | test |
+|---|---|---|
+| original_mix | 15.1 +/- 1.0 | 14.7 +/- 2.1 |
+| calibrated | 13.6 +/- 1.0 | 14.2 +/- 1.3 |
+
+Results on test arrays:
+
+| Config | Method | FAR (%) | Sensitivity (%) | Sensitivity - FAR (points) | Lead time, 25th percentile (days) | Lead time, median (days) | Lead time, 75th percentile (days) | Caught failures (n) |
+|---|---|---|---|---|---|---|---|---|
+| original_mix | Continuous monitor | 14.7 +/- 2.1 | 6.6 +/- 0.6 | -8.1 +/- 2.0 | 35 +/- 7 | 74 +/- 13 | 134 +/- 11 | 210 +/- 16 |
+| original_mix | Cox | 15.3 +/- 1.3 | 18.0 +/- 1.3 | 2.7 +/- 1.1 | 42 +/- 16 | 91 +/- 18 | 164 +/- 11 | 572 +/- 39 |
+| original_mix | RSF | 31.5 +/- 5.1 | 33.9 +/- 4.5 | 2.4 +/- 1.9 | 43 +/- 15 | 90 +/- 16 | 165 +/- 11 | 1082 +/- 144 |
+| original_mix | Continuous | 14.6 +/- 1.0 | 14.3 +/- 0.8 | -0.3 +/- 0.9 | 42 +/- 16 | 92 +/- 20 | 169 +/- 13 | 455 +/- 21 |
+| original_mix | Band percentile | 5.0 +/- 0.8 | 4.6 +/- 0.4 | -0.4 +/- 1.0 | 41 +/- 16 | 92 +/- 21 | 167 +/- 28 | 146 +/- 13 |
+| original_mix | Band fixed | 0.1 +/- 0.1 | 0.2 +/- 0.1 | 0.0 +/- 0.2 | 43 +/- 26 | 84 +/- 44 | 115 +/- 28 | 5 +/- 2 |
+| calibrated | Continuous monitor | 14.2 +/- 1.3 | 6.4 +/- 0.5 | -7.9 +/- 1.4 | 34 +/- 9 | 74 +/- 14 | 130 +/- 12 | 203 +/- 10 |
+| calibrated | Cox | 13.4 +/- 1.4 | 17.6 +/- 1.5 | 4.2 +/- 0.3 | 40 +/- 14 | 88 +/- 18 | 160 +/- 11 | 562 +/- 46 |
+| calibrated | RSF | 26.6 +/- 2.9 | 30.8 +/- 3.7 | 4.2 +/- 1.2 | 43 +/- 15 | 91 +/- 18 | 161 +/- 13 | 984 +/- 122 |
+| calibrated | Continuous | 12.9 +/- 2.0 | 12.8 +/- 0.9 | -0.1 +/- 1.1 | 42 +/- 16 | 90 +/- 20 | 162 +/- 15 | 408 +/- 28 |
+| calibrated | Band percentile | 5.0 +/- 0.7 | 4.6 +/- 0.4 | -0.4 +/- 1.0 | 40 +/- 17 | 87 +/- 23 | 155 +/- 29 | 148 +/- 13 |
+| calibrated | Band fixed | 0.1 +/- 0.1 | 0.1 +/- 0.1 | 0.0 +/- 0.1 | 36 +/- 25 | 77 +/- 46 | 115 +/- 32 | 5 +/- 2 |
+
+**How to read lead time:** flagging random channels at day 30 would give sensitivity equal to FAR, and a lead time close to the usual time to failure after day 30 (below). A long lead time is only useful if sensitivity is well above FAR.
+
+| Config | Lead time, median (days) |
+|---|---|
+| original_mix | 91 +/- 18 |
+| calibrated | 90 +/- 18 |
+
+Stage C total: 12.2 min

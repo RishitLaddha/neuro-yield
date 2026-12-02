@@ -1,0 +1,121 @@
+quantity,seed,value
+Landmark channels (n),1,15226.0
+Landmark arrays (n),1,166.0
+Train arrays (n),1,116.0
+Test arrays (n),1,50.0
+Train channels (n),1,10594.0
+Test channels (n),1,4632.0
+Primary events: any failure (n),1,10060.0
+Primary events on test arrays (n),1,3089.0
+Secondary events: slow failure (n),1,4422.0
+Secondary events on test arrays (n),1,1126.0
+Failed: abrupt_array (n),1,5489.0
+Failed: abrupt_channel (n),1,149.0
+Failed: slow (n),1,4422.0
+Censored: day_365 (n),1,3906.0
+Censored: end_of_followup (n),1,1249.0
+Censored: array_retired (n),1,11.0
+Fit failure rate (%),1,0.0
+tau_at_bound rate (%),1,1.3857874688033627
+"tau_at_bound, lower bound (%)",1,0.7487192959411533
+"tau_at_bound, upper bound (%)",1,0.6370681728622094
+Median fit rmse (kOhm),1,38.089594212049384
+99.9th percentile of |A_hat| (kOhm),1,4898.770737110205
+Channels with A_hat < 0 (%),1,0.4597399185603573
+Feature extraction time (s),1,9.30822820798494
+Landmark channels (n),2,14489.0
+Landmark arrays (n),2,159.0
+Train arrays (n),2,111.0
+Test arrays (n),2,48.0
+Train channels (n),2,10115.0
+Test channels (n),2,4374.0
+Primary events: any failure (n),2,9674.0
+Primary events on test arrays (n),2,3186.0
+Secondary events: slow failure (n),2,4406.0
+Secondary events on test arrays (n),2,1221.0
+Failed: abrupt_array (n),2,5112.0
+Failed: abrupt_channel (n),2,156.0
+Failed: slow (n),2,4406.0
+Censored: day_365 (n),2,3808.0
+Censored: end_of_followup (n),2,995.0
+Censored: array_retired (n),2,12.0
+Fit failure rate (%),2,0.0069017875629788115
+tau_at_bound rate (%),2,1.2147146110842708
+"tau_at_bound, lower bound (%)",2,0.6487680309200083
+"tau_at_bound, upper bound (%)",2,0.5659465801642626
+Median fit rmse (kOhm),2,38.88345623620268
+99.9th percentile of |A_hat| (kOhm),2,4336.58885424099
+Channels with A_hat < 0 (%),2,0.4279108289046863
+Feature extraction time (s),2,8.042486416990869
+Landmark channels (n),3,15448.0
+Landmark arrays (n),3,170.0
+Train arrays (n),3,119.0
+Test arrays (n),3,51.0
+Train channels (n),3,10770.0
+Test channels (n),3,4678.0
+Primary events: any failure (n),3,10694.0
+Primary events on test arrays (n),3,3260.0
+Secondary events: slow failure (n),3,4487.0
+Secondary events on test arrays (n),3,1152.0
+Failed: abrupt_array (n),3,6080.0
+Failed: abrupt_channel (n),3,127.0
+Failed: slow (n),3,4487.0
+Censored: day_365 (n),3,3152.0
+Censored: end_of_followup (n),3,1590.0
+Censored: array_retired (n),3,12.0
+Fit failure rate (%),3,0.01294665976178146
+tau_at_bound rate (%),3,1.4435525634386328
+"tau_at_bound, lower bound (%)",3,0.7962195753495598
+"tau_at_bound, upper bound (%)",3,0.647332988089073
+Median fit rmse (kOhm),3,38.819323059417115
+99.9th percentile of |A_hat| (kOhm),3,4649.791998206529
+Channels with A_hat < 0 (%),3,0.49197307094769555
+Feature extraction time (s),3,9.003333542030305
+Landmark channels (n),4,15766.0
+Landmark arrays (n),4,173.0
+Train arrays (n),4,121.0
+Test arrays (n),4,52.0
+Train channels (n),4,10967.0
+Test channels (n),4,4799.0
+Primary events: any failure (n),4,10871.0
+Primary events on test arrays (n),4,3318.0
+Secondary events: slow failure (n),4,5020.0
+Secondary events on test arrays (n),4,1395.0
+Failed: abrupt_array (n),4,5703.0
+Failed: abrupt_channel (n),4,148.0
+Failed: slow (n),4,5020.0
+Censored: day_365 (n),4,3635.0
+Censored: end_of_followup (n),4,1252.0
+Censored: array_retired (n),4,8.0
+Fit failure rate (%),4,0.006342762907522516
+tau_at_bound rate (%),4,1.300266396042116
+"tau_at_bound, lower bound (%)",4,0.6469618165672968
+"tau_at_bound, upper bound (%)",4,0.6533045794748192
+Median fit rmse (kOhm),4,39.12662475280011
+99.9th percentile of |A_hat| (kOhm),4,4064.4817206399766
+Channels with A_hat < 0 (%),4,0.45667892934162124
+Feature extraction time (s),4,9.174187666969374
+Landmark channels (n),5,15090.0
+Landmark arrays (n),5,165.0
+Train arrays (n),5,115.0
+Test arrays (n),5,50.0
+Train channels (n),5,10517.0
+Test channels (n),5,4573.0
+Primary events: any failure (n),5,10427.0
+Primary events on test arrays (n),5,3121.0
+Secondary events: slow failure (n),5,4007.0
+Secondary events on test arrays (n),5,1298.0
+Failed: abrupt_array (n),5,6295.0
+Failed: abrupt_channel (n),5,125.0
+Failed: slow (n),5,4007.0
+Censored: day_365 (n),5,3595.0
+Censored: end_of_followup (n),5,1052.0
+Censored: array_retired (n),5,16.0
+Fit failure rate (%),5,0.0
+tau_at_bound rate (%),5,1.325381047051027
+"tau_at_bound, lower bound (%)",5,0.8217362491716368
+"tau_at_bound, upper bound (%)",5,0.5036447978793903
+Median fit rmse (kOhm),5,38.6592066442141
+99.9th percentile of |A_hat| (kOhm),5,4131.043089340697
+Channels with A_hat < 0 (%),5,0.4307488402915839
+Feature extraction time (s),5,9.720408666995354
