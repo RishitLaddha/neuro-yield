@@ -1,0 +1,359 @@
+{
+  "n_arrays": {
+    "value": 200,
+    "unit": "arrays",
+    "source": "Project brief (design choice)",
+    "note": "Number of simulated arrays"
+  },
+  "n_channels": {
+    "value": 96,
+    "unit": "channels",
+    "source": "Project brief (design choice)",
+    "note": "Recording channels per Utah array"
+  },
+  "horizon_days": {
+    "value": 2200,
+    "unit": "days",
+    "source": "Project brief (design choice)",
+    "note": "Last simulated day"
+  },
+  "early_window_days": {
+    "value": 30,
+    "unit": "days",
+    "source": "Project brief (design choice)",
+    "note": "End of the dense early schedule (and of the later model's input window)"
+  },
+  "early_step_days": {
+    "value": 3,
+    "unit": "days",
+    "source": "Project brief (design choice)",
+    "note": "Measurement interval up to early_window_days"
+  },
+  "late_step_days": {
+    "value": 7,
+    "unit": "days",
+    "source": "Project brief (design choice)",
+    "note": "Measurement interval afterwards"
+  },
+  "eval_seeds": {
+    "value": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "unit": "-",
+    "source": "Project brief (design choice)",
+    "note": "Seeds used for the reported calibration table"
+  },
+  "tuning_seeds": {
+    "value": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    "unit": "-",
+    "source": "Project brief (design choice)",
+    "note": "Seeds used only while tuning, kept separate from eval_seeds"
+  },
+  "followup_min_days": {
+    "value": 30,
+    "unit": "days",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Shortest planned follow-up. Planned follow-up ~ Uniform(min, max), i.e. staggered implant dates"
+  },
+  "followup_max_days": {
+    "value": 2104,
+    "unit": "days",
+    "source": "Barrese et al. 2013",
+    "note": "Longest recording duration reported. Only the maximum is sourced; the uniform shape is a PLACEHOLDER"
+  },
+  "snr_threshold": {
+    "value": 1.5,
+    "unit": "ratio",
+    "source": "Sponheim et al. 2021",
+    "note": "A channel is good when SNR >= this value"
+  },
+  "n_consecutive": {
+    "value": 2,
+    "unit": "measurements",
+    "source": "Project brief (design choice)",
+    "note": "Consecutive sub-threshold measurements that make a slow failure"
+  },
+  "array_fail_viable_frac": {
+    "value": 0.05,
+    "unit": "fraction",
+    "source": "Project brief (design choice)",
+    "note": "Array fails when its viable fraction drops below this (approximates Barrese's definition)"
+  },
+  "yield_good_frac": {
+    "value": 0.4,
+    "unit": "fraction",
+    "source": "Sponheim et al. 2021",
+    "note": "An array counts as good when at least this fraction of channels is above threshold"
+  },
+  "abrupt_hazard_scale": {
+    "value": 0.0,
+    "unit": "x",
+    "source": "assumed: positive control setting (not a literature value)",
+    "note": "Multiplies the whole abrupt array hazard"
+  },
+  "abrupt_early_rate": {
+    "value": 0.0055,
+    "unit": "1/day",
+    "source": "PLACEHOLDER, needs citation (tuned to calibration targets)",
+    "note": "Extra abrupt hazard at day 0 (surgical/early-connector phase)"
+  },
+  "abrupt_early_tau_days": {
+    "value": 120.0,
+    "unit": "days",
+    "source": "PLACEHOLDER, needs citation (tuned to calibration targets)",
+    "note": "Decay time of the early abrupt hazard"
+  },
+  "abrupt_late_rate": {
+    "value": 0.0002,
+    "unit": "1/day",
+    "source": "PLACEHOLDER, needs citation (tuned to calibration targets)",
+    "note": "Constant later abrupt hazard"
+  },
+  "array_frailty_sd": {
+    "value": 0.9,
+    "unit": "log-sd",
+    "source": "PLACEHOLDER, needs citation (tuned to calibration targets)",
+    "note": "Array-level lognormal frailty (median 1). Multiplies mechanism decay rates and the wire-break hazard; independent of impedance and of abrupt array failure"
+  },
+  "channel_abrupt_rate": {
+    "value": 0.0,
+    "unit": "1/day",
+    "source": "assumed: positive control setting (not a literature value)",
+    "note": "Per-channel broken-wire hazard, before frailty"
+  },
+  "w_encapsulation": {
+    "value": 1.0,
+    "unit": "fraction",
+    "source": "assumed: positive control setting (not a literature value)",
+    "note": "Share of channels with the encapsulation mechanism"
+  },
+  "w_insulation_leak": {
+    "value": 0.0,
+    "unit": "fraction",
+    "source": "assumed: positive control setting (not a literature value)",
+    "note": "Share of channels with the insulation-leak mechanism"
+  },
+  "w_neural_loss": {
+    "value": 0.0,
+    "unit": "fraction",
+    "source": "assumed: positive control setting (not a literature value)",
+    "note": "Share of channels with the neural-loss mechanism"
+  },
+  "z0_median_kohm": {
+    "value": 276.0,
+    "unit": "kOhm",
+    "source": "Derived from Barrese et al. 2013, J Neural Eng 10:066014 (author manuscript nihms764578; Rhesus, Utah, 1 kHz, 26 arrays, 29,280 points), Sec. 4.6.1: median set so the population MEAN Z0 is 305 kOhm, the pre-implant mean (manufacturer values, used as a day-0 proxy)",
+    "note": "Median impedance at implant"
+  },
+  "z0_array_sd": {
+    "value": 0.2,
+    "unit": "log-sd",
+    "source": "assumed: array-to-array part of a total log-SD of 0.45",
+    "note": "Array-to-array spread of Z0"
+  },
+  "z0_channel_sd": {
+    "value": 0.4,
+    "unit": "log-sd",
+    "source": "assumed: with z0_array_sd 0.2 this gives a total log-SD of 0.45",
+    "note": "Channel-to-channel spread of Z0"
+  },
+  "a_median_kohm": {
+    "value": 395.0,
+    "unit": "kOhm",
+    "source": "Derived from Barrese et al. 2013, J Neural Eng 10:066014 (author manuscript nihms764578; Rhesus, Utah, 1 kHz, 26 arrays, 29,280 points), Sec. 4.6.1: median set on tuning seeds 101-120 so the mean measured impedance near day 14 is about 755 kOhm (2.48x rise within 2 weeks)",
+    "note": "Median size A of the early impedance rise"
+  },
+  "a_sd": {
+    "value": 0.5,
+    "unit": "log-sd",
+    "source": "assumed: no published channel-to-channel spread used",
+    "note": "Spread of A"
+  },
+  "tau_median_days": {
+    "value": 3.0,
+    "unit": "days",
+    "source": "Derived by the author from Barrese et al. 2013, J Neural Eng 10:066014 (author manuscript nihms764578; Rhesus, Utah, 1 kHz, 26 arrays, 29,280 points), Fig. 10 caption: about three-fold rise in the first ten days",
+    "note": "Median time constant tau of the early rise"
+  },
+  "tau_sd": {
+    "value": 0.4,
+    "unit": "log-sd",
+    "source": "assumed: no published channel-to-channel spread used",
+    "note": "Spread of tau"
+  },
+  "z_wander_sd": {
+    "value": 0.05,
+    "unit": "log-sd",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Slow biological wander of impedance (stationary OU process on log Z; a bounded stand-in for sigma*W(t))"
+  },
+  "z_wander_tau_days": {
+    "value": 30.0,
+    "unit": "days",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Correlation time of the wander"
+  },
+  "z_meas_noise_sd": {
+    "value": 0.1,
+    "unit": "log-sd",
+    "source": "assumed: 10% measurement noise (project design choice)",
+    "note": "Multiplicative measurement noise (~10%)"
+  },
+  "z_outlier_prob": {
+    "value": 0.01,
+    "unit": "probability",
+    "source": "Project brief (design choice)",
+    "note": "Chance that a reading is an outlier"
+  },
+  "z_outlier_min_factor": {
+    "value": 2.0,
+    "unit": "x",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Smallest outlier factor (applied up or down at random)"
+  },
+  "z_outlier_max_factor": {
+    "value": 5.0,
+    "unit": "x",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Largest outlier factor"
+  },
+  "leak_onset_median_days": {
+    "value": 118.0,
+    "unit": "days",
+    "source": "PLACEHOLDER, needs citation (tuned to calibration targets)",
+    "note": "Median leak onset t_leak"
+  },
+  "leak_onset_sd": {
+    "value": 0.8,
+    "unit": "log-sd",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Spread of t_leak (most onsets fall after day 30)"
+  },
+  "leak_z_rate": {
+    "value": 0.003,
+    "unit": "1/day",
+    "source": "assumed: tuned on seeds 101-120 towards the -0.23 kOhm/day slope over days 150-2000 in Barrese et al. 2013, J Neural Eng 10:066014 (author manuscript nihms764578; Rhesus, Utah, 1 kHz, 26 arrays, 29,280 points), Sec. 4.6.1, Fig. 9/13 linear fit (our interpretation of that regression). The target is NOT reached",
+    "note": "Median rate of impedance decline after t_leak"
+  },
+  "leak_z_rate_sd": {
+    "value": 0.4,
+    "unit": "log-sd",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Spread of the impedance decline rate"
+  },
+  "leak_z_floor_frac": {
+    "value": 0.3,
+    "unit": "fraction",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Impedance falls towards this fraction of its pre-leak value"
+  },
+  "leak_noise_rate": {
+    "value": 0.0003,
+    "unit": "1/day",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Extra noise decline after t_leak"
+  },
+  "amp_mean_uv": {
+    "value": 104.0,
+    "unit": "uV",
+    "source": "Barrese et al. 2013",
+    "note": "Mean starting amplitude. Reported near day 30, used here at day 0; the gap is checked as C1"
+  },
+  "amp_sd": {
+    "value": 0.5,
+    "unit": "log-sd",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Channel-to-channel spread of amplitude"
+  },
+  "amp_session_sd": {
+    "value": 0.12,
+    "unit": "log-sd",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Session-to-session variation of measured amplitude"
+  },
+  "amp_base_rate": {
+    "value": 0.00015,
+    "unit": "1/day",
+    "source": "PLACEHOLDER, needs citation (tuned to calibration targets)",
+    "note": "Background amplitude decline on every channel. Hand-set equal to noise_rate so SNR stays flat until a mechanism acts; its size was chosen by hand against C2"
+  },
+  "amp_decay_scale": {
+    "value": 1.378,
+    "unit": "x",
+    "source": "PLACEHOLDER, needs citation (tuned to calibration targets)",
+    "note": "Multiplies all three mechanism-specific decay rates"
+  },
+  "encap_rate": {
+    "value": 0.002,
+    "unit": "1/day",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Encapsulation amplitude decay when A equals its median"
+  },
+  "encap_gamma": {
+    "value": 1.0,
+    "unit": "exponent",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Strength of the A link: rate = encap_rate * (A / A_median)^gamma"
+  },
+  "leak_rate": {
+    "value": 0.004,
+    "unit": "1/day",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Amplitude decay after t_leak (signal shunting)"
+  },
+  "neural_rate": {
+    "value": 0.002,
+    "unit": "1/day",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Neural-loss amplitude decay, unrelated to impedance"
+  },
+  "rate_sd": {
+    "value": 0.5,
+    "unit": "log-sd",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Channel-to-channel spread of mechanism decay rates"
+  },
+  "noise_median_uv": {
+    "value": 20.0,
+    "unit": "uV",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Median noise floor at day 0"
+  },
+  "noise_sd": {
+    "value": 0.25,
+    "unit": "log-sd",
+    "source": "PLACEHOLDER, needs citation",
+    "note": "Channel-to-channel spread of noise"
+  },
+  "noise_rate": {
+    "value": 0.00015,
+    "unit": "1/day",
+    "source": "PLACEHOLDER, needs citation (tuned to calibration targets)",
+    "note": "Slow noise decline, hand-set equal to amp_base_rate. Only the direction (noise falls) is from Barrese"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "threshold_band_kohm": [
+    50,
+    3000
+  ],
+  "threshold_band_kohm_source": "Lower 50 kOhm: adapted from Barrese et al. 2013 (J Neural Eng 10:066014), Fig. 13, a population-level 'shunted to ground' value used here per channel. Upper 3000 kOhm: Chen et al. 2023 (J Neural Eng 20:036039), Sec. 3.6, where above 3000 kOhm is the authors' stated assumption for a nonfunctional channel (their electrode tips were iridium oxide)."
+}

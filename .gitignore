@@ -1,0 +1,8 @@
+# Environments (rebuild from requirements*.txt)
+.venv/
+.venv-model/
+__pycache__/
+.pytest_cache/
+.DS_Store
+# Simulated datasets regenerate from the seeds (about 300 MB)
+data/

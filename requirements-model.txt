@@ -1,0 +1,13 @@
+# Modelling environment (.venv-model). Kept apart from .venv because lifelines needs
+# pandas < 3, while the simulator's pinned environment uses pandas 3.1.2.
+# numpy, scipy and pyarrow match requirements.txt, so simulated values are the same.
+numpy==2.4.6
+scipy==1.17.1
+pyarrow==26.0.1
+matplotlib==3.11.2
+pytest==9.2.0
+pandas==2.3.3
+lifelines==0.30.3
+scikit-learn==1.9.1
+scikit-survival==0.28.0
+joblib==1.6.0
